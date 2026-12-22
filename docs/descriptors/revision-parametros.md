@@ -8,4 +8,4 @@ Esta revisión incorpora información del manual sin asumir que una conversión 
 - En el JD-08 se incorporan valores especiales documentados para velocity REAL, gate tie, canal OFF, LFO delay REL y aftertouch. No se asignan equivalencias MIDI o SVD sin pruebas.
 - En el D-110 se mantiene pendiente la lectura precisa de los extremos de frecuencia de Master Tune por la calidad del escaneo.
 
-Los tres archivos siguen siendo borradores. Esta revisión no agota el cotejo de todos los parámetros pendientes y no comprende las tablas EFX completas ni una comprobación física. Las pruebas necesarias y el alcance previo se conservan en [los catálogos](catalogos.md).
+Los tres archivos siguen siendo borradores. Esta revisión inicial no agotó el cotejo ni incluyó una comprobación física. Para el trabajo posterior, véanse [EFX del JV-2080](../../models/roland/jv-2080/EFX.md) y [cotejo del D-110 y JD-08](cotejo-d110-jd08.md). Las pruebas necesarias y el alcance previo se conservan en [los catálogos](catalogos.md).
