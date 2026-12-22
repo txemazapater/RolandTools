@@ -1,0 +1,4455 @@
+{
+  "formatVersion": "0.1",
+  "identity": "roland.jv-2080.efx",
+  "status": "draft",
+  "sources": [
+    {
+      "id": "manual",
+      "title": "JV-2080 Owner’s Manual",
+      "locator": "pp. 168–172, 189–190"
+    }
+  ],
+  "note": "Presentation domains from manual. MIDI slots and mappings are unknown. All access requires validation.",
+  "algorithms": [
+    {
+      "displayNumber": 1,
+      "name": "STEREO-EQ",
+      "midiTypeCandidate": 0,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Low Freq",
+          "displayDomain": "200,400 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "P1 Freq",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "P1 Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "P1 Q",
+          "displayDomain": "0.5,1.0,2.0,4.0,8.0",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Freq",
+          "displayDomain": "4000,8000 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "P2 Freq",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "P2 Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "P2 Q",
+          "displayDomain": "0.5,1.0,2.0,4.0,8.0",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 2,
+      "name": "OVER-DRIVE",
+      "midiTypeCandidate": 1,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Amp Type",
+          "displayDomain": "SMALL,BUILT-IN,2-STACK,3-STACK",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 3,
+      "name": "DISTORTION",
+      "midiTypeCandidate": 2,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Amp Type",
+          "displayDomain": "SMALL,BUILT-IN,2-STACK,3-STACK",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 4,
+      "name": "PHASER",
+      "midiTypeCandidate": 3,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Manual",
+          "displayDomain": "100..8000 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Resonance",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Mix",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 5,
+      "name": "SPECTRUM",
+      "midiTypeCandidate": 4,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Band1",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band2",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band3",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band4",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band5",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band6",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band7",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Band8",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Q",
+          "displayDomain": "0.5,1.0,2.0,4.0,8.0",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 6,
+      "name": "ENHANCER",
+      "midiTypeCandidate": 5,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Sens",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Mix",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 7,
+      "name": "AUTO-WAH",
+      "midiTypeCandidate": 6,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Filter Type",
+          "displayDomain": "LPF,BPF",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Sens",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Manual",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Peak",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 8,
+      "name": "ROTARY",
+      "midiTypeCandidate": 7,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Low Slow Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Fast Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Acceleration",
+          "displayDomain": "0..15",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Speed",
+          "displayDomain": "SLOW,FAST",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Slow Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Fast Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Acceleration",
+          "displayDomain": "0..15",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Separation",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 9,
+      "name": "COMPRESSOR",
+      "midiTypeCandidate": 8,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 168"
+      },
+      "parameters": [
+        {
+          "name": "Attack",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Sustain",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Post Gain",
+          "displayDomain": "0,+6,+12,+18 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 10,
+      "name": "LIMITER",
+      "midiTypeCandidate": 9,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Threshold",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Ratio",
+          "displayDomain": "1.5:1,2:1,4:1,100:1",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Release",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Post Gain",
+          "displayDomain": "0,+6,+12,+18 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 11,
+      "name": "HEXA-CHORUS",
+      "midiTypeCandidate": 10,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pre Delay Deviation",
+          "displayDomain": "0..20",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth Deviation",
+          "displayDomain": "-20..+20",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan Deviation",
+          "displayDomain": "0..20",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 12,
+      "name": "TREMOLO-CHORUS",
+      "midiTypeCandidate": 11,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Tremolo Phase",
+          "displayDomain": "0..180 degree",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Tremolo Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Tremolo Separation",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 13,
+      "name": "SPACE-D",
+      "midiTypeCandidate": 12,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase",
+          "displayDomain": "0..180 degree",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 14,
+      "name": "STEREO-CHORUS",
+      "midiTypeCandidate": 13,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase",
+          "displayDomain": "0..180 degree",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Filter Type",
+          "displayDomain": "OFF,LPF,HPF",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Cutoff Freq",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 15,
+      "name": "STEREO-FLANGER",
+      "midiTypeCandidate": 14,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase",
+          "displayDomain": "0..180 degree",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Filter Type",
+          "displayDomain": "OFF,LPF,HPF",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Cutoff Freq",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "15..+15 dB [printed, verify]",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Manual table prints 15..+15; sign disputed, verify original and detailed section"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "15..+15 dB [printed, verify]",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Manual table prints 15..+15; sign disputed, verify original and detailed section"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 16,
+      "name": "STEP-FLANGER",
+      "midiTypeCandidate": 15,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase",
+          "displayDomain": "0..180 degree",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Step Rate",
+          "displayDomain": "0.10..20.00 Hz or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 17,
+      "name": "STEREO-DELAY",
+      "midiTypeCandidate": 16,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Delay Left",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Right",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase Left",
+          "displayDomain": "NORMAL,INVERT",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase Right",
+          "displayDomain": "NORMAL,INVERT",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback Mode",
+          "displayDomain": "NORMAL,CROSS",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 18,
+      "name": "MODULATION-DELAY",
+      "midiTypeCandidate": 17,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 169"
+      },
+      "parameters": [
+        {
+          "name": "Delay Left",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Right",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback Mode",
+          "displayDomain": "NORMAL,CROSS",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Phase",
+          "displayDomain": "0..180 degree",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 19,
+      "name": "TRIPLE-TAP-DELAY",
+      "midiTypeCandidate": 18,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Delay Center",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Left",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Right",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Center Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Left Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Right Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 20,
+      "name": "QUADRUPLE-TAP-DELAY",
+      "midiTypeCandidate": 19,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Delay 1",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay 2",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay 3",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay 4",
+          "displayDomain": "200..1000 ms or note",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level 1",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level 2",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level 3",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level 4",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 21,
+      "name": "TIME-CONTROL-DELAY",
+      "midiTypeCandidate": 20,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Delay",
+          "displayDomain": "200..1000 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Acceleration",
+          "displayDomain": "0..15",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 22,
+      "name": "2VOICE-PITCH-SHIFTER",
+      "midiTypeCandidate": 21,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Coarse A",
+          "displayDomain": "-24..+12 semitone",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Fine A",
+          "displayDomain": "-100..+100 cent",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan A",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pre Delay A",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level Balance",
+          "displayDomain": "A100:0B..A0:100B",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Mode",
+          "displayDomain": "1,2,3,4,5",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Coarse B",
+          "displayDomain": "-24..+12 semitone",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Fine B",
+          "displayDomain": "-100..+100 cent",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan B",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pre Delay B",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 23,
+      "name": "FBK-PITCH-SHIFTER",
+      "midiTypeCandidate": 22,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Coarse",
+          "displayDomain": "-24..+12 semitone",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Fine",
+          "displayDomain": "-100..+100 cent",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Mode",
+          "displayDomain": "1,2,3,4,5",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 24,
+      "name": "REVERB",
+      "midiTypeCandidate": 23,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Type",
+          "displayDomain": "ROOM1,ROOM2,STAGE1,STAGE2,HALL1,HALL2",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Time",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 25,
+      "name": "GATE-REVERB",
+      "midiTypeCandidate": 24,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "Type",
+          "displayDomain": "NORMAL,REVERSE,SWEEP1,SWEEP2",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Gate Time",
+          "displayDomain": "5..500 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Low Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "High Gain",
+          "displayDomain": "-15..+15 dB",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Balance",
+          "displayDomain": "DRY100:0WET..DRY0:100WET",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 26,
+      "name": "OVERDRIVE → CHORUS",
+      "midiTypeCandidate": 25,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "OD Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "OD Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 27,
+      "name": "OVERDRIVE → FLANGER",
+      "midiTypeCandidate": 26,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 170"
+      },
+      "parameters": [
+        {
+          "name": "OD Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "OD Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 28,
+      "name": "OVERDRIVE → DELAY",
+      "midiTypeCandidate": 27,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "OD Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "OD Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 29,
+      "name": "DISTORTION → CHORUS",
+      "midiTypeCandidate": 28,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "DIST Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "DIST Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 30,
+      "name": "DISTORTION → FLANGER",
+      "midiTypeCandidate": 29,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "DIST Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "DIST Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 31,
+      "name": "DISTORTION → DELAY",
+      "midiTypeCandidate": 30,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "DIST Drive",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "DIST Pan",
+          "displayDomain": "L64..0..63R",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 32,
+      "name": "ENHANCER → CHORUS",
+      "midiTypeCandidate": 31,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "Enhancer Sens",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Enhancer Mix",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 33,
+      "name": "ENHANCER → FLANGER",
+      "midiTypeCandidate": 32,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "Enhancer Sens",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Enhancer Mix",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 34,
+      "name": "ENHANCER → DELAY",
+      "midiTypeCandidate": 33,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "Enhancer Sens",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Enhancer Mix",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 35,
+      "name": "CHORUS → DELAY",
+      "midiTypeCandidate": 34,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 36,
+      "name": "FLANGER → DELAY",
+      "midiTypeCandidate": 35,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 171"
+      },
+      "parameters": [
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 37,
+      "name": "CHORUS → FLANGER",
+      "midiTypeCandidate": 36,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 172"
+      },
+      "parameters": [
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 38,
+      "name": "CHORUS/DELAY",
+      "midiTypeCandidate": 37,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 172"
+      },
+      "parameters": [
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 39,
+      "name": "FLANGER/DELAY",
+      "midiTypeCandidate": 38,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 172"
+      },
+      "parameters": [
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Time",
+          "displayDomain": "0.0..500.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay HF Damp",
+          "displayDomain": {
+            "values": [
+              200,
+              250,
+              315,
+              400,
+              500,
+              630,
+              800,
+              1000,
+              1250,
+              1600,
+              2000,
+              2500,
+              3150,
+              4000,
+              5000,
+              6300,
+              8000,
+              "BYPASS"
+            ],
+            "unit": "Hz, except BYPASS"
+          },
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Delay Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    },
+    {
+      "displayNumber": 40,
+      "name": "CHORUS/FLANGER",
+      "midiTypeCandidate": 39,
+      "typeMappingStatus": "derived: raw 0–39 and display 1–40; confirm device",
+      "source": {
+        "source": "manual",
+        "locator": "p. 172"
+      },
+      "parameters": [
+        {
+          "name": "Chorus Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Chorus Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Pre Delay",
+          "displayDomain": "0.0..100.0 ms",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Rate",
+          "displayDomain": "0.05..10.00 Hz",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Depth",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Feedback",
+          "displayDomain": "-98..+98%",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "FLNG Balance",
+          "displayDomain": "D100:0W..D0:100W",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        },
+        {
+          "name": "Level",
+          "displayDomain": "0..127",
+          "midiSlot": null,
+          "midiEncoding": "unknown",
+          "verification": {
+            "status": "pending",
+            "reason": "Display value documented; MIDI slot and encoding not established"
+          }
+        }
+      ],
+      "slotMappingStatus": "unknown; display order does not establish MIDI slot",
+      "hardwareVerified": false
+    }
+  ]
+}

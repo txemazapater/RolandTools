@@ -6,6 +6,8 @@
 
 **Identidad** roland.jv-2080. Serie JV. Implementación MIDI 1.00 del 30 de octubre de 1996. Ficha parcial, sin verificación física.
 
+[Catálogo EFX y estado de verificación](EFX.md) · [Descriptor EFX](efx.descriptor.json)
+
 ## Entidades y áreas
 
 Patch contiene Common y cuatro tonos. Performance contiene Common y 16 partes. En el mapa temporal de Performance, la parte 10 corresponde a Rhythm Setup, con teclas 35–98. El perfil del modo decide si una selección de programa modifica Performance, Patch o Rhythm Set. Los bancos requieren también MSB y LSB.
