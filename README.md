@@ -17,6 +17,7 @@ This repository currently contains documentation and research for three Roland i
 - [SysEx test plan and synthetic traces (Spanish)](docs/descriptors/pruebas-trazas-sysex.md)
 - [MIDI test environment and execution template (Spanish)](docs/descriptors/entorno-laboratorio-midi.md)
 - [MIDI trace and simulator scenario formats (Spanish)](docs/descriptors/formato-trazas-escenarios-midi.md)
+- [Lazarus bindable controls and designed surfaces (Spanish)](docs/descriptors/componentes-vinculables-lazarus.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |

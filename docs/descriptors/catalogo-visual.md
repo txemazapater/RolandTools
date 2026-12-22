@@ -1,6 +1,6 @@
 # Catálogo visual inicial · Superficies de control
 
-[Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Diseño LCL y estados](lcl-presentacion-estados-bindings.md) · [Páginas TVF](presentation-tvf.md)
+[Componentes vinculables Lazarus](componentes-vinculables-lazarus.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Diseño LCL y estados](lcl-presentacion-estados-bindings.md) · [Páginas TVF](presentation-tvf.md)
 
 Este catálogo es una propuesta de diseño. Separa la función musical del control, su interacción y su apariencia. Los nombres de componentes y variantes no son un compromiso de implementación ni afirman que el hardware original tenga esa apariencia.
 
