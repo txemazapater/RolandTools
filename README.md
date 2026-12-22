@@ -12,6 +12,7 @@ This repository currently contains documentation and research for three Roland i
 - [Expanded parameter catalogs and review status (Spanish)](docs/descriptors/catalogos.md)
 - [TVF presentation design for the three models (Spanish)](docs/descriptors/presentation-tvf.md)
 - [Container, views, sessions and MIDI transport (Spanish)](docs/descriptors/contenedor-vistas-sesiones-transporte.md)
+- [Shared MIDI ports, queues and device identity (Spanish)](docs/descriptors/puertos-colas-identidad-midi.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |

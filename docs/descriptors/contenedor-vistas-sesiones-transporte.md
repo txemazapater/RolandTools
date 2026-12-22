@@ -1,6 +1,6 @@
 # Contenedor, vistas, sesiones y transporte · Borrador
 
-[Presentación LCL y estados](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Presentaciones TVF](presentation-tvf.md)
+[Puertos, colas e identidad MIDI](puertos-colas-identidad-midi.md) · [Presentación LCL y estados](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Presentaciones TVF](presentation-tvf.md)
 
 Esta propuesta desarrolla el contenedor de representaciones de instrumento. El formulario principal actual de apps está vacío. El documento no define clases Pascal ni modifica la aplicación. La elección entre TForm, TFrame u otra composición de LCL queda abierta hasta probar alojamiento, foco, ciclo de vida y edición en el diseñador.
 
