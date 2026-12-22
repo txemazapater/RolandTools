@@ -1,6 +1,6 @@
 # Componentes vinculables y superficies Lazarus · Borrador
 
-[Catálogo visual](catalogo-visual.md) · [Presentaciones TVF](presentation-tvf.md) · [LCL, estado y bindings](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md)
+[Resolución de vínculos en ejecución](resolucion-vinculos-ejecucion.md) · [Catálogo visual](catalogo-visual.md) · [Presentaciones TVF](presentation-tvf.md) · [LCL, estado y bindings](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md)
 
 Esta propuesta define cómo podrían diseñarse superficies editables en Lazarus y vincular sus elementos a los descriptores. Las propiedades y componentes mencionados son nombres conceptuales. No existen todavía como componentes del proyecto. El archivo apps/frmmain.lfm actual se conserva intacto.
 

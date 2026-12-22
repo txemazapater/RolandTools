@@ -1,6 +1,6 @@
 # Borrador de presentación · Página TVF
 
-[Diseño LCL y resolución de bindings](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Catálogo visual](catalogo-visual.md) · [Descriptor de parámetros](parameters.md) · [Comparativa del cutoff](cutoff.md)
+[Vínculos visuales en ejecución](resolucion-vinculos-ejecucion.md) · [Diseño LCL y resolución de bindings](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Catálogo visual](catalogo-visual.md) · [Descriptor de parámetros](parameters.md) · [Comparativa del cutoff](cutoff.md)
 
 Este borrador propone cómo describir una página de edición a partir de los parámetros existentes. La sintaxis es provisional. Las tres fichas son datos de diseño y no requieren modificar la aplicación Lazarus.
 
