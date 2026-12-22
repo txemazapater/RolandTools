@@ -1,0 +1,8 @@
+object Form1: TForm1
+  Left = 389
+  Height = 503
+  Top = 144
+  Width = 809
+  Caption = 'RolandTools'
+  LCLVersion = '4.8.0.0'
+end
