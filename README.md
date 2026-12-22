@@ -20,6 +20,7 @@ This repository currently contains documentation and research for three Roland i
 - [Lazarus bindable controls and designed surfaces (Spanish)](docs/descriptors/componentes-vinculables-lazarus.md)
 - [Runtime resolution of visual bindings (Spanish)](docs/descriptors/resolucion-vinculos-ejecucion.md)
 - [View subscriptions and session state synchronization (Spanish)](docs/descriptors/suscripciones-sincronizacion-sesiones.md)
+- [Concurrent edits and conflict resolution (Spanish)](docs/descriptors/ediciones-concurrentes-conflictos.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |

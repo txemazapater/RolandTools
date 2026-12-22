@@ -1,6 +1,6 @@
 # Suscripciones y sincronización entre vistas y sesiones · Propuesta TVF
 
-[Resolución de vínculos en ejecución](resolucion-vinculos-ejecucion.md) · [Componentes vinculables](componentes-vinculables-lazarus.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Presentaciones TVF](presentation-tvf.md)
+[Ediciones concurrentes y conflictos](ediciones-concurrentes-conflictos.md) · [Resolución de vínculos en ejecución](resolucion-vinculos-ejecucion.md) · [Componentes vinculables](componentes-vinculables-lazarus.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Presentaciones TVF](presentation-tvf.md)
 
 Esta propuesta define el comportamiento observable que necesitamos al conectar vistas LCL con sesiones. Los nombres de estados, mensajes y mecanismos son de diseño, sin clases ni código implementados. La terminología «instantánea» de esta propuesta designa una copia coherente del estado de la sesión. En el caso del JD-08, una instantánea procedente de SVD es además una copia de un archivo y tiene su propia procedencia.
 

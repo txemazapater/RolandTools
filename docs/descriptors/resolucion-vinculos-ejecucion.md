@@ -1,6 +1,6 @@
 # Resolución de vínculos visuales en ejecución · Propuesta TVF
 
-[Suscripciones y sincronización](suscripciones-sincronizacion-sesiones.md) · [Componentes vinculables](componentes-vinculables-lazarus.md) · [LCL, estado y bindings](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Páginas TVF](presentation-tvf.md)
+[Ediciones concurrentes y conflictos](ediciones-concurrentes-conflictos.md) · [Suscripciones y sincronización](suscripciones-sincronizacion-sesiones.md) · [Componentes vinculables](componentes-vinculables-lazarus.md) · [LCL, estado y bindings](lcl-presentacion-estados-bindings.md) · [Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Páginas TVF](presentation-tvf.md)
 
 Esta propuesta describe el comportamiento de una futura aplicación LCL. Los nombres de piezas, estados y mensajes de la siguiente explicación son conceptos de diseño, no clases ni métodos existentes. Las presentaciones JSON 0.1 publicadas no implementan todavía el contrato de condiciones 0.2. No se modifican la aplicación, los descriptores ni las presentaciones.
 
