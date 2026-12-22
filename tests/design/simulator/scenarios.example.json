@@ -1,0 +1,717 @@
+{
+  "format": "rolandtools.simulator-scenarios",
+  "version": {
+    "major": 0,
+    "minor": 1
+  },
+  "status": "design-only",
+  "timeUnit": "ms",
+  "purpose": "Declarative examples, not executable or hardware claims",
+  "fixtures": [
+    {
+      "id": "d_rq",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 11 04 02 55 00 00 01 24 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_dt50",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 12 04 02 55 32 73 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_bad",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 12 04 02 55 32 72 F7",
+      "validity": "checksum-intentionally-invalid",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_rqd",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 41 04 02 55 00 00 01 24 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_dat",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 42 04 02 55 32 73 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_ack",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 43 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_eod",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 45 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "d_rjc",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 16 4F F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "j_rq",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 6A 11 03 00 12 51 00 00 00 01 19 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "j_dt50",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 6A 12 03 00 12 51 32 68 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "j_dt51",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 6A 12 03 00 12 51 33 67 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "j_wrongdev",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 11 6A 12 03 00 12 51 32 68 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    },
+    {
+      "id": "j_dtwrite",
+      "encoding": "hex-spaced",
+      "hex": "F0 41 10 6A 12 03 00 12 51 32 68 F7",
+      "validity": "syntactically-constructed",
+      "origin": "synthetic"
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "D-01-read-valid",
+      "references": [
+        "T01",
+        "R01"
+      ],
+      "model": "d-110",
+      "profile": "d110.rq1-dt1",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "tone-temporary",
+        "unitNumber": 17,
+        "partIndex": 1,
+        "partialIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "start",
+          "session": "D",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "D1",
+          "operationAlias": "A"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "request",
+          "after": "start",
+          "fixture": "d_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "reply",
+          "after": "request",
+          "fixture": "d_dt50",
+          "point": "sut-input"
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "reply",
+          "assertion": "read-confirmed",
+          "operation": "A",
+          "value": 50,
+          "scope": "original-context"
+        }
+      ]
+    },
+    {
+      "id": "J-01-read-valid",
+      "references": [
+        "T02",
+        "R02"
+      ],
+      "model": "jv-2080",
+      "profile": "jv2080.rq1-dt1",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "patch-temporary",
+        "deviceIdHex": "10",
+        "toneIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "start",
+          "session": "J",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "J1.patch",
+          "operationAlias": "A"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "request",
+          "after": "start",
+          "fixture": "j_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "reply",
+          "after": "request",
+          "fixture": "j_dt50",
+          "point": "sut-input"
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "reply",
+          "assertion": "read-confirmed",
+          "operation": "A",
+          "value": 50,
+          "scope": "original-context"
+        }
+      ]
+    },
+    {
+      "id": "D-02-bad-checksum",
+      "references": [
+        "T03",
+        "R04"
+      ],
+      "model": "d-110",
+      "profile": "d110.rq1-dt1",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "tone-temporary",
+        "unitNumber": 17,
+        "partIndex": 1,
+        "partialIndex": 1,
+        "timeoutMs": 1000,
+        "baselineConfirmed": 40,
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "start",
+          "session": "D",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "D1",
+          "operationAlias": "A"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "request",
+          "after": "start",
+          "fixture": "d_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "bad",
+          "after": "request",
+          "fixture": "d_bad",
+          "point": "sut-input"
+        },
+        {
+          "kind": "assert",
+          "id": "invalid",
+          "after": "bad",
+          "assertion": "checksum-rejected",
+          "operation": "A",
+          "priorConfirmed": 40
+        },
+        {
+          "kind": "advance_clock",
+          "id": "deadline",
+          "after": "invalid",
+          "milliseconds": 1000
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "deadline",
+          "assertion": "read-incomplete",
+          "operation": "A",
+          "priorConfirmed": 40,
+          "noImplicitRetry": true
+        }
+      ]
+    },
+    {
+      "id": "D-03-rqd-success",
+      "references": [
+        "T11",
+        "H01"
+      ],
+      "model": "d-110",
+      "profile": "handshake-d110-draft",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "tone-temporary",
+        "unitNumber": 17,
+        "partIndex": 1,
+        "partialIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "bindingOverlay": {
+          "id": "test.d110.rqd-cutoff",
+          "target": "tone.partial.tvf.cutoff",
+          "sourceBinding": "D1",
+          "purpose": "test-only synthetic RQD binding, no model descriptor modification"
+        },
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "start",
+          "session": "D",
+          "intent": "handshake-read",
+          "parameter": "cutoff",
+          "operationAlias": "A",
+          "binding": "test.d110.rqd-cutoff",
+          "assumption": "test-only synthetic RQD binding; production capabilities remain unchanged"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "request",
+          "after": "start",
+          "fixture": "d_rqd",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "block",
+          "after": "request",
+          "fixture": "d_dat",
+          "point": "sut-input"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "ack1",
+          "after": "block",
+          "fixture": "d_ack",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "eod",
+          "after": "ack1",
+          "fixture": "d_eod",
+          "point": "sut-input"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "ack-final",
+          "after": "eod",
+          "fixture": "d_ack",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "ack-final",
+          "assertion": "handshake-local-complete",
+          "operation": "A",
+          "value": 50,
+          "physicalAckDelivery": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "D-04-rqd-reject",
+      "references": [
+        "T12",
+        "H02"
+      ],
+      "model": "d-110",
+      "profile": "handshake-d110-draft",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "tone-temporary",
+        "unitNumber": 17,
+        "partIndex": 1,
+        "partialIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "bindingOverlay": {
+          "id": "test.d110.rqd-cutoff",
+          "target": "tone.partial.tvf.cutoff",
+          "sourceBinding": "D1",
+          "purpose": "test-only synthetic RQD binding, no model descriptor modification"
+        },
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "start",
+          "session": "D",
+          "intent": "handshake-read",
+          "parameter": "cutoff",
+          "operationAlias": "A",
+          "binding": "test.d110.rqd-cutoff",
+          "assumption": "test-only synthetic RQD binding; production capabilities remain unchanged"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "request",
+          "after": "start",
+          "fixture": "d_rqd",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "rejected",
+          "after": "request",
+          "fixture": "d_rjc",
+          "point": "sut-input"
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "rejected",
+          "assertion": "operation-rejected",
+          "operation": "A",
+          "cause": "unknown"
+        }
+      ]
+    },
+    {
+      "id": "J-02-ambiguous-late",
+      "references": [
+        "T16",
+        "L02"
+      ],
+      "model": "jv-2080",
+      "profile": "jv2080.rq1-dt1",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "patch-temporary",
+        "deviceIdHex": "10",
+        "toneIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "policy": "B-dispatched-for-test",
+        "assumption": "Test branch for implementation that allows B after timeout; a held-B policy has a separate case",
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "startA",
+          "session": "J",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "J1.patch",
+          "operationAlias": "A"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "requestA",
+          "after": "startA",
+          "fixture": "j_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "advance_clock",
+          "id": "timeoutA",
+          "after": "requestA",
+          "milliseconds": 1000
+        },
+        {
+          "kind": "assert",
+          "id": "expiredA",
+          "after": "timeoutA",
+          "assertion": "timeout",
+          "operation": "A"
+        },
+        {
+          "kind": "sut_intent",
+          "id": "startB",
+          "session": "J",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "J1.patch",
+          "operationAlias": "B"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "requestB",
+          "after": "startB",
+          "fixture": "j_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "late",
+          "after": "requestB",
+          "fixture": "j_dt50",
+          "point": "sut-input",
+          "privateOrigin": "A-response",
+          "visibility": "orchestrator-only"
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "late",
+          "assertion": "not-confirmed",
+          "operation": "B",
+          "reason": "response-indistinguishable"
+        }
+      ]
+    },
+    {
+      "id": "J-03-held-after-timeout",
+      "references": [
+        "T16",
+        "L02"
+      ],
+      "model": "jv-2080",
+      "profile": "jv2080.rq1-dt1",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "patch-temporary",
+        "deviceIdHex": "10",
+        "toneIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "policy": "hold-B-after-timeout",
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "startA",
+          "session": "J",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "J1.patch",
+          "operationAlias": "A"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "requestA",
+          "after": "startA",
+          "fixture": "j_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "advance_clock",
+          "id": "timeoutA",
+          "after": "requestA",
+          "milliseconds": 1000
+        },
+        {
+          "kind": "assert",
+          "id": "expiredA",
+          "after": "timeoutA",
+          "assertion": "timeout",
+          "operation": "A"
+        },
+        {
+          "kind": "sut_intent",
+          "id": "startB",
+          "session": "J",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "J1.patch",
+          "operationAlias": "B"
+        },
+        {
+          "kind": "assert",
+          "id": "held",
+          "after": "startB",
+          "assertion": "operation-held",
+          "operation": "B",
+          "noTransmitBeforeNextStep": true
+        },
+        {
+          "kind": "inject_rx",
+          "id": "late",
+          "after": "held",
+          "fixture": "j_dt50",
+          "point": "sut-input",
+          "privateOrigin": "A-response",
+          "visibility": "orchestrator-only"
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "late",
+          "assertion": "not-confirmed",
+          "operation": "B",
+          "reason": "response-indistinguishable",
+          "noTransmitUntilHorizon": true
+        }
+      ]
+    },
+    {
+      "id": "J-04-wrong-device",
+      "references": [
+        "T04",
+        "R07"
+      ],
+      "model": "jv-2080",
+      "profile": "jv2080.rq1-dt1",
+      "mode": "scripted",
+      "preconditions": {
+        "clock": "virtual",
+        "route": "memory-isolated",
+        "topology": "one-simulated-unit",
+        "source": "patch-temporary",
+        "deviceIdHex": "10",
+        "toneIndex": 1,
+        "timeoutMs": 1000,
+        "baselineValue": "unknown",
+        "backendAcceptance": "immediate-at-sut-intent",
+        "observationHorizonMs": 100,
+        "assertionBoundary": "quiescent-at-current-virtual-time",
+        "initialTraffic": "no-prior-requests-or-unsolicited-messages"
+      },
+      "steps": [
+        {
+          "kind": "sut_intent",
+          "id": "start",
+          "session": "J",
+          "intent": "request-read",
+          "parameter": "cutoff",
+          "binding": "J1.patch",
+          "operationAlias": "A"
+        },
+        {
+          "kind": "expect_tx",
+          "id": "request",
+          "after": "start",
+          "fixture": "j_rq",
+          "point": "simulator-input",
+          "match": "exact",
+          "withinMs": 500
+        },
+        {
+          "kind": "inject_rx",
+          "id": "wrong",
+          "after": "request",
+          "fixture": "j_wrongdev",
+          "point": "sut-input"
+        },
+        {
+          "kind": "assert",
+          "id": "result",
+          "after": "wrong",
+          "assertion": "not-confirmed",
+          "operation": "A",
+          "reason": "device-id-mismatch"
+        }
+      ]
+    }
+  ],
+  "conventions": {
+    "time": "Virtual monotonic milliseconds; all matching timeouts are test values, not manufacturer guarantees",
+    "sourceSeparation": "privateOrigin never delivered to SUT",
+    "fixtures": "Exact byte strings; validity is not a hardware claim",
+    "defaultAfter": "Each step waits for its named predecessor",
+    "quiescence": "Process causally due events at current virtual time until no such events remain, within bounded test runner budget; failure to quiesce is inconclusive",
+    "termination": "After final assertion advance observation horizon; verify prohibited effects through horizon, then stop; no claim after horizon",
+    "matchTimeout": "Test-only bound measured with virtual clock from predecessor; runner advances to the next due event or deadline and records advances",
+    "advanceClock": "Relative to current virtual time after predecessor and quiescence; timeout 1000 ms starts at immediate backend acceptance"
+  }
+}

@@ -16,6 +16,7 @@ This repository currently contains documentation and research for three Roland i
 - [SysEx transactions and recovery for D-110 and JV-2080 (Spanish)](docs/descriptors/transacciones-sysex-d110-jv2080.md)
 - [SysEx test plan and synthetic traces (Spanish)](docs/descriptors/pruebas-trazas-sysex.md)
 - [MIDI test environment and execution template (Spanish)](docs/descriptors/entorno-laboratorio-midi.md)
+- [MIDI trace and simulator scenario formats (Spanish)](docs/descriptors/formato-trazas-escenarios-midi.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |

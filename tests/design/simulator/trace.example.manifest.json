@@ -1,0 +1,64 @@
+{
+  "format": "rolandtools.trace-manifest",
+  "version": {
+    "major": 0,
+    "minor": 1
+  },
+  "runId": "illustration-d01",
+  "status": "planned",
+  "evidenceKind": "synthetic",
+  "scenario": {
+    "id": "D-01-read-valid",
+    "catalog": "scenarios.example.json",
+    "revision": null,
+    "hash": null
+  },
+  "environment": {
+    "level": "isolated",
+    "sut": "hypothetical",
+    "simulator": "scripted hypothetical",
+    "backend": "memory-isolated",
+    "hardware": null
+  },
+  "sources": [
+    {
+      "id": "orchestrator",
+      "type": "synthetic-illustration"
+    }
+  ],
+  "clocks": [
+    {
+      "id": "virtual",
+      "unit": "ms",
+      "resolution": 1,
+      "point": "orchestrator",
+      "kind": "virtual"
+    }
+  ],
+  "routes": [
+    {
+      "id": "mem-D",
+      "output": "synthetic-out",
+      "input": "synthetic-in",
+      "topology": "one-simulated-unit"
+    }
+  ],
+  "streams": [
+    {
+      "id": "example",
+      "sourceId": "orchestrator",
+      "path": "trace.example.jsonl"
+    }
+  ],
+  "result": {
+    "status": "not-run",
+    "limitations": [
+      "Illustrative data only; no test was executed",
+      "No physical MIDI capture"
+    ]
+  },
+  "privacy": {
+    "classification": "synthetic-public",
+    "review": "no personal or instrument data"
+  }
+}
