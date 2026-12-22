@@ -1,0 +1,264 @@
+{
+  "formatVersion": "0.1-draft",
+  "status": "design-only",
+  "descriptorFile": "model.descriptor.json",
+  "page": {
+    "id": "tvf",
+    "title": "TVF / Filter"
+  },
+  "policy": {
+    "domainSource": "parameter.domain",
+    "transport": "resolve-from-intent-context-area-and-binding",
+    "editable": "only if selected binding permits requested intent and mapping is known",
+    "valueStates": [
+      "unknown",
+      "imported-snapshot",
+      "observed",
+      "requested",
+      "confirmed",
+      "invalid",
+      "conflict"
+    ],
+    "neverInferHzOrPercent": true,
+    "automaticSendOnSelection": false,
+    "pendingVisible": true
+  },
+  "limitations": [
+    "Visual layout and control types are proposals",
+    "Not an executable schema or UI implementation",
+    "Hardware validation remains pending"
+  ],
+  "identity": {
+    "manufacturerId": "roland",
+    "modelId": "jv-2080"
+  },
+  "selectors": [
+    {
+      "id": "source",
+      "kind": "area",
+      "allowed": [
+        "patch-temporary",
+        "performance-patch-temporary",
+        "user-patch"
+      ],
+      "required": true
+    },
+    {
+      "id": "part",
+      "entity": "part",
+      "requiredWhen": "performance-patch-temporary",
+      "excludedIndices": [
+        9
+      ],
+      "note": "Performance part 10 uses Rhythm Setup and a key, outside this Patch view"
+    },
+    {
+      "id": "patch-slot",
+      "entity": "patch-slot",
+      "requiredWhen": "user-patch"
+    },
+    {
+      "id": "tone",
+      "entity": "tone",
+      "required": true
+    },
+    {
+      "id": "receiver-channel",
+      "entity": "receiver-channel",
+      "requiredWhen": "performance-control",
+      "note": "Required only for CC 74; independent of tone"
+    }
+  ],
+  "groups": [
+    {
+      "id": "filter",
+      "title": "Filtro",
+      "controls": [
+        {
+          "parameter": "patch.tone.filter.type",
+          "label": "Filter Type",
+          "control": "select"
+        },
+        {
+          "parameter": "patch.tone.filter.cutoff",
+          "label": "Cutoff",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.resonance",
+          "label": "Resonance",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.cutoff.keyfollow",
+          "label": "Cutoff Key Follow",
+          "control": "select"
+        },
+        {
+          "parameter": "patch.tone.resonance.velocity.sens",
+          "label": "Resonance Velocity Sens",
+          "control": "auto"
+        }
+      ]
+    },
+    {
+      "id": "env-control",
+      "title": "Envolvente · sensibilidad",
+      "controls": [
+        {
+          "parameter": "patch.tone.filter.envelope.depth",
+          "label": "Depth",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.velocity.curve",
+          "label": "Velocity Curve",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.velocity.sens",
+          "label": "Velocity Sens",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.velocity.time.1",
+          "label": "Velocity Time 1",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.velocity.time.4",
+          "label": "Velocity Time 4",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.time.keyfollow",
+          "label": "Time Key Follow",
+          "control": "auto"
+        }
+      ]
+    },
+    {
+      "id": "env-time",
+      "title": "Envolvente · tiempos",
+      "controls": [
+        {
+          "parameter": "patch.tone.filter.envelope.time.1",
+          "label": "Time 1",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.time.2",
+          "label": "Time 2",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.time.3",
+          "label": "Time 3",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.time.4",
+          "label": "Time 4",
+          "control": "slider"
+        }
+      ]
+    },
+    {
+      "id": "env-level",
+      "title": "Envolvente · niveles",
+      "controls": [
+        {
+          "parameter": "patch.tone.filter.envelope.level.1",
+          "label": "Level 1",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.level.2",
+          "label": "Level 2",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.level.3",
+          "label": "Level 3",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.filter.envelope.level.4",
+          "label": "Level 4",
+          "control": "slider"
+        }
+      ]
+    },
+    {
+      "id": "modulation",
+      "title": "Modulación",
+      "controls": [
+        {
+          "parameter": "patch.tone.filter.lfo1.depth",
+          "label": "LFO 1 Depth",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.filter.lfo2.depth",
+          "label": "LFO 2 Depth",
+          "control": "auto"
+        }
+      ]
+    },
+    {
+      "id": "performance-control",
+      "title": "Interpretación por canal",
+      "controls": [
+        {
+          "parameter": "part.soundController5",
+          "label": "Cutoff Offset · CC 74",
+          "control": "slider",
+          "intent": "performance-control",
+          "bindingPreference": "J2",
+          "note": "Separate channel state; not a tone base value; no request or confirmation documented"
+        }
+      ],
+      "note": "Requires separate receiver-channel; no implication about selected tone."
+    }
+  ],
+  "cases": [
+    {
+      "id": "j-patch",
+      "selection": {
+        "source": "patch-temporary",
+        "tone": 1
+      },
+      "parameter": "patch.tone.filter.cutoff",
+      "binding": "J1.patch",
+      "expected": "Resolve 03 00 12 51"
+    },
+    {
+      "id": "j-performance",
+      "selection": {
+        "source": "performance-patch-temporary",
+        "part": 1,
+        "tone": 1
+      },
+      "parameter": "patch.tone.filter.cutoff",
+      "binding": "J1.performance",
+      "expected": "Resolve 02 01 12 51"
+    },
+    {
+      "id": "j-rhythm",
+      "selection": {
+        "source": "performance-patch-temporary",
+        "part": 9
+      },
+      "expected": "Block Patch controls; offer separate Rhythm Setup view requiring a key"
+    },
+    {
+      "id": "j-cc",
+      "base": 50,
+      "cc74": 70,
+      "expected": "Retain base 50; requested offset +6, not confirmed by CC"
+    }
+  ],
+  "outOfScope": [
+    "Rhythm Setup TVF page, including rhythm.note.filter.type and rhythm.note.cutoff.frequency, requires a dedicated selection and view"
+  ]
+}

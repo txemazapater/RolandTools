@@ -1,0 +1,265 @@
+{
+  "formatVersion": "0.1-draft",
+  "status": "design-only",
+  "descriptorFile": "model.descriptor.json",
+  "page": {
+    "id": "tvf",
+    "title": "TVF / Filter"
+  },
+  "policy": {
+    "domainSource": "parameter.domain",
+    "transport": "resolve-from-intent-context-area-and-binding",
+    "editable": "only if selected binding permits requested intent and mapping is known",
+    "valueStates": [
+      "unknown",
+      "imported-snapshot",
+      "observed",
+      "requested",
+      "confirmed",
+      "invalid",
+      "conflict"
+    ],
+    "neverInferHzOrPercent": true,
+    "automaticSendOnSelection": false,
+    "pendingVisible": true
+  },
+  "limitations": [
+    "Visual layout and control types are proposals",
+    "Not an executable schema or UI implementation",
+    "Hardware validation remains pending"
+  ],
+  "identity": {
+    "manufacturerId": "roland",
+    "modelId": "jd-08"
+  },
+  "selectors": [
+    {
+      "id": "workMode",
+      "kind": "workspace",
+      "allowed": [
+        "svd-snapshot",
+        "midi-part-monitor"
+      ],
+      "required": true
+    },
+    {
+      "id": "patch",
+      "entity": "patch",
+      "requiredWhen": "svd-snapshot"
+    },
+    {
+      "id": "tone",
+      "entity": "tone",
+      "requiredWhen": "svd-snapshot"
+    },
+    {
+      "id": "part",
+      "entity": "part",
+      "requiredWhen": "midi-part-monitor"
+    },
+    {
+      "id": "channelRouting",
+      "kind": "session",
+      "requiredWhen": "midi-part-monitor",
+      "note": "CH.A and CH.B can coincide; preserve ambiguous destination"
+    }
+  ],
+  "groups": [
+    {
+      "id": "filter",
+      "title": "Filtro",
+      "controls": [
+        {
+          "parameter": "patch.tone.tvf.filterMode",
+          "label": "Filter Mode",
+          "control": "select"
+        },
+        {
+          "parameter": "patch.tone.tvf.cutoffFreq",
+          "label": "Cutoff",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.tvf.resonance",
+          "label": "Resonance",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.tvf.keyFollow",
+          "label": "Key Follow",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvf.envDepth",
+          "label": "Envelope Depth",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvf.lfoSelect",
+          "label": "LFO Select",
+          "control": "select"
+        },
+        {
+          "parameter": "patch.tone.tvf.lfoDepth",
+          "label": "LFO Depth",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvf.aTouchSens",
+          "label": "Aftertouch Sens",
+          "control": "auto"
+        }
+      ],
+      "visibleWhen": {
+        "workMode": "svd-snapshot"
+      }
+    },
+    {
+      "id": "env-control",
+      "title": "Envolvente · sensibilidad",
+      "controls": [
+        {
+          "parameter": "patch.tone.tvfEnv.timeKF",
+          "label": "Time Key Follow",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.velo",
+          "label": "Velocity Sens",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.timeVelo",
+          "label": "Velocity Time Sens",
+          "control": "auto"
+        }
+      ],
+      "visibleWhen": {
+        "workMode": "svd-snapshot"
+      }
+    },
+    {
+      "id": "env-time",
+      "title": "Envolvente · tiempos",
+      "controls": [
+        {
+          "parameter": "patch.tone.tvfEnv.time1",
+          "label": "Time 1",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.time2",
+          "label": "Time 2",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.time3",
+          "label": "Time 3",
+          "control": "slider"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.time4",
+          "label": "Time 4",
+          "control": "slider"
+        }
+      ],
+      "visibleWhen": {
+        "workMode": "svd-snapshot"
+      }
+    },
+    {
+      "id": "env-level",
+      "title": "Envolvente · niveles",
+      "controls": [
+        {
+          "parameter": "patch.tone.tvfEnv.level1",
+          "label": "Level 1",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.level2",
+          "label": "Level 2",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.sustainLevel",
+          "label": "Sustain Level",
+          "control": "auto"
+        },
+        {
+          "parameter": "patch.tone.tvfEnv.level4",
+          "label": "Level 4",
+          "control": "auto"
+        }
+      ],
+      "visibleWhen": {
+        "workMode": "svd-snapshot"
+      }
+    },
+    {
+      "id": "midi-monitor",
+      "title": "Monitor de parte · datos MIDI",
+      "controls": [
+        {
+          "parameter": "part.tvf.cutoff",
+          "label": "CC 3 · Cutoff",
+          "control": "raw-midi",
+          "intent": "observe-raw",
+          "bindingPreference": "B2",
+          "note": "Raw 0–127, no inferred tone value"
+        },
+        {
+          "parameter": "part.cc.tvf.resonanse",
+          "label": "CC 9 · Resonance",
+          "control": "raw-midi",
+          "intent": "observe-raw",
+          "bindingPreference": "cc.9",
+          "note": "Candidate relationship only"
+        }
+      ],
+      "visibleWhen": {
+        "workMode": "midi-part-monitor"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "b-file",
+      "selection": {
+        "workMode": "svd-snapshot",
+        "patch": 0,
+        "tone": 0
+      },
+      "parameter": "patch.tone.tvf.cutoffFreq",
+      "binding": "B1",
+      "expected": "Imported snapshot, read conditional; editing disabled pending validation"
+    },
+    {
+      "id": "b-cc",
+      "selection": {
+        "workMode": "midi-part-monitor",
+        "part": 0
+      },
+      "cc3": 64,
+      "expected": "Display raw observation; do not infer tone cutoff or scale"
+    },
+    {
+      "id": "b-ambiguous",
+      "selection": {
+        "workMode": "midi-part-monitor",
+        "channelRouting": "CH.A=CH.B"
+      },
+      "expected": "Show ambiguous destination; do not infer selected tone"
+    },
+    {
+      "id": "b-conflict",
+      "parameter": "patch.tone.tvf.cutoffFreq",
+      "expected": "Show conflicting SVD components; preserve both without repair"
+    }
+  ],
+  "notes": [
+    "No live-state request or SysEx is asserted",
+    "SVD field bindings can be read-disabled even when a panel range is documented",
+    "Visible controls are disabled when no usable binding exists; raw monitor is observation only"
+  ]
+}

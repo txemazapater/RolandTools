@@ -1,0 +1,201 @@
+{
+  "formatVersion": "0.1-draft",
+  "status": "design-only",
+  "descriptorFile": "model.descriptor.json",
+  "page": {
+    "id": "tvf",
+    "title": "TVF / Filter"
+  },
+  "policy": {
+    "domainSource": "parameter.domain",
+    "transport": "resolve-from-intent-context-area-and-binding",
+    "editable": "only if selected binding permits requested intent and mapping is known",
+    "valueStates": [
+      "unknown",
+      "imported-snapshot",
+      "observed",
+      "requested",
+      "confirmed",
+      "invalid",
+      "conflict"
+    ],
+    "neverInferHzOrPercent": true,
+    "automaticSendOnSelection": false,
+    "pendingVisible": true
+  },
+  "limitations": [
+    "Visual layout and control types are proposals",
+    "Not an executable schema or UI implementation",
+    "Hardware validation remains pending"
+  ],
+  "identity": {
+    "manufacturerId": "roland",
+    "modelId": "d-110"
+  },
+  "selectors": [
+    {
+      "id": "source",
+      "kind": "area",
+      "allowed": [
+        "tone-temporary",
+        "tone-basic",
+        "tone-memory"
+      ],
+      "required": true
+    },
+    {
+      "id": "part",
+      "entity": "part",
+      "requiredWhen": "tone-temporary"
+    },
+    {
+      "id": "receiver-channel",
+      "entity": "receiver-channel",
+      "requiredWhen": "tone-basic"
+    },
+    {
+      "id": "tone-slot",
+      "entity": "tone-slot",
+      "requiredWhen": "tone-memory"
+    },
+    {
+      "id": "partial",
+      "entity": "partial",
+      "required": true
+    }
+  ],
+  "groups": [
+    {
+      "id": "filter",
+      "title": "Filtro",
+      "controls": [
+        {
+          "parameter": "tone.partial.tvf.cutoff",
+          "label": "Cutoff",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.resonance",
+          "label": "Resonance",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.keyfollow",
+          "label": "Key Follow",
+          "control": "auto"
+        },
+        {
+          "parameter": "tone.partial.tvf.bias.point.dir",
+          "label": "Bias Point / Direction",
+          "control": "auto"
+        },
+        {
+          "parameter": "tone.partial.tvf.bias.level",
+          "label": "Bias Level",
+          "control": "slider"
+        }
+      ]
+    },
+    {
+      "id": "env-control",
+      "title": "Envolvente · sensibilidad",
+      "controls": [
+        {
+          "parameter": "tone.partial.tvf.env.depth",
+          "label": "Depth",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.velo.sens",
+          "label": "Velocity Sens",
+          "control": "auto"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.depth.keyf",
+          "label": "Depth Key Follow",
+          "control": "auto"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.time.keyf",
+          "label": "Time Key Follow",
+          "control": "auto"
+        }
+      ]
+    },
+    {
+      "id": "env-time",
+      "title": "Envolvente · tiempos",
+      "controls": [
+        {
+          "parameter": "tone.partial.tvf.env.time.1",
+          "label": "Time 1",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.time.2",
+          "label": "Time 2",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.time.3",
+          "label": "Time 3",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.time.4",
+          "label": "Time 4",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.time.5",
+          "label": "Time 5",
+          "control": "slider"
+        }
+      ]
+    },
+    {
+      "id": "env-level",
+      "title": "Envolvente · niveles",
+      "controls": [
+        {
+          "parameter": "tone.partial.tvf.env.level.1",
+          "label": "Level 1",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.level.2",
+          "label": "Level 2",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.level.3",
+          "label": "Level 3",
+          "control": "slider"
+        },
+        {
+          "parameter": "tone.partial.tvf.env.sustain.level",
+          "label": "Sustain Level",
+          "control": "slider"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "id": "d-selection",
+      "selection": {
+        "source": "tone-temporary",
+        "part": 1,
+        "partial": 1
+      },
+      "parameter": "tone.partial.tvf.cutoff",
+      "binding": "D1",
+      "expected": "Resolve address 04 02 55; no write on selection"
+    },
+    {
+      "id": "d-unverified",
+      "parameter": "tone.partial.tvf.keyfollow",
+      "expected": "Show pending mapping; no numeric write until resolved"
+    }
+  ]
+}
