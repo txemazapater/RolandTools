@@ -1,6 +1,6 @@
 # Entorno de pruebas MIDI, simulador y captura · Diseño
 
-[Formato de trazas y escenarios](formato-trazas-escenarios-midi.md) · [Plan de validación](pruebas-trazas-sysex.md) · [Vectores y trazas sintéticas](trazas-sysex-d110-jv2080.md) · [Transacciones SysEx](transacciones-sysex-d110-jv2080.md) · [Plantilla de ejecución y trazas](plantilla-laboratorio-midi.md)
+[Formato de trazas y escenarios](formato-trazas-escenarios-midi.md) · [Primer prototipo TVF simulado](primer-prototipo-tvf-simulado.md) · [Plan de validación](pruebas-trazas-sysex.md) · [Vectores y trazas sintéticas](trazas-sysex-d110-jv2080.md) · [Transacciones SysEx](transacciones-sysex-d110-jv2080.md) · [Plantilla de ejecución y trazas](plantilla-laboratorio-midi.md)
 
 Este documento describe cómo preparar un laboratorio futuro para el D-110 y el JV-2080. No selecciona ni instala un backend o controlador MIDI. No presupone la existencia de simulador, puertos virtuales, arnés, capturas ni equipos conectados. Los dos perfiles y sus dudas permanecen en los descriptores y documentos existentes.
 

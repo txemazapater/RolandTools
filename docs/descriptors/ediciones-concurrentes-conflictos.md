@@ -1,6 +1,6 @@
 # Ediciones concurrentes y resolución de conflictos · Propuesta TVF
 
-[Suscripciones y sincronización](suscripciones-sincronizacion-sesiones.md) · [Resolución de vínculos en ejecución](resolucion-vinculos-ejecucion.md) · [Transacciones SysEx](transacciones-sysex-d110-jv2080.md) · [Puertos y colas](puertos-colas-identidad-midi.md) · [Páginas TVF](presentation-tvf.md)
+[Primer prototipo TVF simulado](primer-prototipo-tvf-simulado.md) · [Suscripciones y sincronización](suscripciones-sincronizacion-sesiones.md) · [Resolución de vínculos en ejecución](resolucion-vinculos-ejecucion.md) · [Transacciones SysEx](transacciones-sysex-d110-jv2080.md) · [Puertos y colas](puertos-colas-identidad-midi.md) · [Páginas TVF](presentation-tvf.md)
 
 Esta propuesta aborda varias vistas de una misma sesión. También contempla observaciones externas y archivos que puedan modificar el estado mostrado. Sus estados y mecanismos son de diseño; no existen todavía como código ni se han probado en la aplicación o en los instrumentos.
 
