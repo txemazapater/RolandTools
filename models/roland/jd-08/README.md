@@ -1,6 +1,6 @@
 # Roland Boutique JD-08 · Ficha 0.1
 
-[Referencia MIDI completa](Roland_JD-08_MIDI_Implementation.docx) · JD-08_reference_eng01_W.pdf, pp. 32, 50 y 59–62 · [Contrato común](../../../docs/descriptors/format.md)
+[Referencia MIDI completa](Roland_JD-08_MIDI_Implementation.docx) · JD-08_reference_eng01_W.pdf, pp. 3, 10, 32, 50 y 59–62 · [Contrato común](../../../docs/descriptors/format.md) · [Cutoff en detalle](../../../docs/descriptors/cutoff.md)
 
 **Identidad** roland.jd-08. Etiquetas JD y Boutique. Implementación MIDI 1.00 del 13 de octubre de 2021. Ficha parcial. El mapa de archivo se deriva de investigación externa y está pendiente de validación física.
 
@@ -15,6 +15,8 @@
 Hay 85 CC en la tabla Part. El módulo reconoce 81 y transmite 67. De ellos, 63 son bidireccionales, 18 solo RX y 4 solo TX. Los CC 68–71 de Tone Palette solo se transmiten. El ajuste CC del panel afecta a la emisión. Las dos tablas marcan SysEx como no admitido. Se excluyen RQ1 y DT1. El modo de almacenamiento USB se trata como intercambio de archivos fuera de línea.
 
 ## Ejemplo de enlace y evidencia
+
+El control CUTOFF FREQ del panel tiene un dominio documentado de 0 a 100 (p. 10). La selección de la capa se describe en la p. 3. La correspondencia del CC 3 con ese dominio y su efecto sobre tonos individuales quedan pendientes de medición.
 
 | Propiedad | MIDI | Archivo |
 |---|---|---|

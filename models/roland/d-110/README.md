@@ -1,6 +1,6 @@
 # Roland D-110 · Ficha 0.1
 
-[Referencia MIDI completa](Roland_D-110_MIDI_Implementation.docx) · D-110_OM.pdf, PDF 114–120 · [Contrato común](../../../docs/descriptors/format.md)
+[Referencia MIDI completa](Roland_D-110_MIDI_Implementation.docx) · D-110_OM.pdf, PDF 114–120 · [Contrato común](../../../docs/descriptors/format.md) · [Cutoff en detalle](../../../docs/descriptors/cutoff.md)
 
 **Identidad** roland.d-110. Serie D. Implementación MIDI 1.00 del 1 de marzo de 1988. Ficha parcial, sin verificación física.
 

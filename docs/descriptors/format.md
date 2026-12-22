@@ -33,12 +33,16 @@ Una ficha parcial declara su cobertura. Un parámetro sin acceso documentado pue
 
 ## 2. Parámetro musical
 
+[Contrato detallado de parámetros, tipos y enlaces](parameters.md) · [Aplicación al cutoff en los tres modelos](cutoff.md)
+
+
 | Campo | Regla |
 |---|---|
 | id | Identificador nativo estable, único dentro del modelo. No contiene posiciones de dispositivos conectados |
 | nativeName | Etiqueta original del manual. Conservar erratas si ayudan a localizar la fuente |
 | concept | Alias semántico opcional. No implica identidad de unidad, escala o curva |
 | owner | Entidad que posee el parámetro. Sus índices se resuelven al seleccionar una instancia |
+| role | Valor base, ajuste de interpretación, selector, control por determinar o representación derivada |
 | valueKind | Entero, decimal de precisión declarada, booleano, enumeración, máscara, texto o bytes opacos |
 | domain | Mínimo, máximo, paso, unidad, valores especiales y reservados cuando se conozcan. Un valor desconocido no equivale a cero |
 | display | Etiqueta, escala y orden de la enumeración. Puede diferir del valor binario y del valor MIDI |
@@ -54,6 +58,8 @@ Las colecciones se indexan desde cero internamente. La etiqueta física se conse
 | id, target | Identidad del enlace y referencia a un parámetro u operación |
 | profile, context, area | Perfil exacto, modo, rol de canal y área cuando corresponda |
 | selector | Índices requeridos, estado de selección y posible efecto sobre varios elementos |
+| effect | Cambio o información que aporta el enlace |
+| consistency | Condiciones entre componentes que se deben preservar o actualizar juntos |
 | locator | CC decimal, dirección SysEx por bytes, campo de un registro o relación con otra operación |
 | encoding | Anchura en bytes, signo, orden, máscara, bits útiles y valores reservados. Conservar los bits no editados |
 | mapping | Identidad, desplazamiento, enumeración o tabla versionada. Declarar los sentidos conocidos y si la conversión pierde información |

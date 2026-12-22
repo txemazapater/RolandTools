@@ -6,6 +6,8 @@ Apps for managing Roland’s universe of rack-mount and desktop (Boutique) synth
 This repository currently contains documentation and research for three Roland instruments. The design is under review. Hardware validation is pending.
 
 - [Descriptor format and design decisions (Spanish)](docs/descriptors/format.md)
+- [Parameters, data types and bindings (Spanish)](docs/descriptors/parameters.md)
+- [Filter cutoff across three instruments (Spanish)](docs/descriptors/cutoff.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |

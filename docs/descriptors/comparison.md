@@ -1,6 +1,6 @@
 # Un concepto, tres instrumentos
 
-[Formato 0.1](format.md) · [D-110](../../models/roland/d-110/README.md) · [JV-2080](../../models/roland/jv-2080/README.md) · [JD-08](../../models/roland/jd-08/README.md)
+[Formato 0.1](format.md) · [Parámetros y tipos](parameters.md) · [Cutoff en detalle](cutoff.md) · [D-110](../../models/roland/d-110/README.md) · [JV-2080](../../models/roland/jv-2080/README.md) · [JD-08](../../models/roland/jd-08/README.md)
 
 ## Decisión de catálogo
 
