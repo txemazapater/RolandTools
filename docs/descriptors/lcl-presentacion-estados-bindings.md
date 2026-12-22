@@ -1,6 +1,6 @@
 # Presentación LCL, estado y resolución de bindings · Borrador
 
-[Presentaciones TVF](presentation-tvf.md) · [Parámetros y bindings](parameters.md) · [Formato general](format.md)
+[Condiciones y compatibilidad](condiciones-compatibilidad.md) · [Catálogo visual](catalogo-visual.md) · [Presentaciones TVF](presentation-tvf.md) · [Parámetros y bindings](parameters.md) · [Formato general](format.md)
 
 ## 1. Alcance y estructura
 
