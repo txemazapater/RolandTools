@@ -2,6 +2,8 @@
 
 [Referencia MIDI completa](Roland_D-110_MIDI_Implementation.docx) · D-110_OM.pdf, PDF 114–120 · [Contrato común](../../../docs/descriptors/format.md) · [Cutoff en detalle](../../../docs/descriptors/cutoff.md)
 
+[Descriptor JSON de ejemplo (cutoff)](cutoff.descriptor.json) · [Convenciones de los ejemplos](../../../docs/descriptors/examples.md)
+
 **Identidad** roland.d-110. Serie D. Implementación MIDI 1.00 del 1 de marzo de 1988. Ficha parcial, sin verificación física.
 
 ## Entidades y áreas

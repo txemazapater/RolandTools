@@ -1,6 +1,6 @@
 # Cutoff en los tres Roland · Fichas de decisión
 
-[Parámetros y enlaces](parameters.md) · [Casos generales](comparison.md)
+[Parámetros y enlaces](parameters.md) · [Casos generales](comparison.md) · [Descriptores JSON de ejemplo](examples.md)
 
 **Pregunta de diseño.** Al mover un control llamado Cutoff, ¿qué estado cambia, en qué elemento y cómo podremos saberlo? Los tres modelos comparten el concepto `filter.cutoff`. Las fichas siguientes describen el destino y el efecto antes de elegir un mensaje.
 

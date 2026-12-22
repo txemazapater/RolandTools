@@ -1,0 +1,563 @@
+{
+  "formatVersion": "0.1",
+  "identity": {
+    "manufacturerId": "roland",
+    "modelId": "jd-08",
+    "panelName": "JD-08",
+    "revision": "0.1",
+    "series": [
+      "JD",
+      "Boutique"
+    ]
+  },
+  "status": "draft",
+  "coverage": {
+    "parameters": "cutoff and CC 3 observation",
+    "contexts": "Part MIDI and SVD patch inspection",
+    "excluded": [
+      "SysEx",
+      "SVD write and restore",
+      "Calibrated MIDI cutoff editing"
+    ],
+    "hardwareVerified": false
+  },
+  "sources": [
+    {
+      "id": "manual",
+      "title": "JD-08 Reference Manual",
+      "referenceFile": "Roland_JD-08_MIDI_Implementation.docx",
+      "locator": "pp. 3, 10, 32, 50, 59–62"
+    },
+    {
+      "id": "jdtools",
+      "title": "JDTools 0.20",
+      "revision": "1c5cb4edba43655849398944239794dcaf277de7",
+      "url": "https://github.com/sagamusix/JDTools/tree/1c5cb4edba43655849398944239794dcaf277de7",
+      "note": "Converter evidence; hardware validation pending"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "part-midi",
+      "conditions": [
+        "Resolve CH.A and CH.B",
+        "Panel CC switch affects TX",
+        "Target tone(s) and scale unknown"
+      ],
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 32, 50, 59–62"
+      }
+    },
+    {
+      "id": "svd-offline",
+      "conditions": [
+        "SVD5 directory valid",
+        "PATa section compatible with DD07",
+        "Section bounds and record count validated"
+      ],
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "part",
+      "cardinality": 2,
+      "indexBase": 0,
+      "labels": [
+        "A",
+        "B"
+      ]
+    },
+    {
+      "id": "patch",
+      "cardinality": "container-record-count",
+      "instances": "One patch per selected record; active patch selection separate"
+    },
+    {
+      "id": "tone",
+      "parent": "patch",
+      "cardinality": 4,
+      "indexBase": 0,
+      "labels": [
+        "A",
+        "B",
+        "C",
+        "D"
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "svd-patches",
+      "context": "svd-offline",
+      "persistent": true,
+      "medium": "file",
+      "recordBytes": 2048,
+      "sectionHeaderBytes": 16,
+      "section": "PATa",
+      "indexStride": {
+        "selector": "patch",
+        "bytes": 2048
+      },
+      "base": "resolved section start + section header",
+      "addressUnit": "byte",
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+      },
+      "persistenceScope": "offline-file"
+    }
+  ],
+  "profiles": [
+    {
+      "id": "midi.cc",
+      "revision": "0.1",
+      "kind": "midi-control-change",
+      "channelRange": [
+        1,
+        16
+      ],
+      "channelEncoding": "zero-based",
+      "dataBits": 7,
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 59–62"
+      }
+    },
+    {
+      "id": "jd08.svd",
+      "revision": "0.1",
+      "kind": "file",
+      "signature": "SVD5",
+      "section": "PATa",
+      "variant": "DD07",
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "id": "patch.tone.tvf.cutoffFreq",
+      "nativeName": "CUTOFF FREQ",
+      "concept": "filter.cutoff",
+      "owner": "tone",
+      "role": "base",
+      "valueKind": "integer",
+      "domain": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "origin": 0,
+        "unit": "index"
+      },
+      "display": {
+        "label": "CUTOFF FREQ"
+      },
+      "evidence": {
+        "identity": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 3, 10"
+        },
+        "domain": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 3, 10"
+        }
+      }
+    },
+    {
+      "id": "part.tvf.cutoff",
+      "nativeName": "TVF CUTOFF",
+      "concept": "filter.cutoff",
+      "owner": "part",
+      "role": "undetermined-control",
+      "valueKind": "integer",
+      "domain": {
+        "min": null,
+        "max": null,
+        "step": null,
+        "origin": null,
+        "unit": null
+      },
+      "display": {
+        "label": "TVF CUTOFF"
+      },
+      "evidence": {
+        "identity": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 32, 50, 59–62"
+        },
+        "domain": {
+          "status": "unknown",
+          "source": "manual",
+          "locator": "CC chart specifies transport, not effective native domain"
+        }
+      },
+      "dependencies": [
+        {
+          "target": "patch.tone.tvf.cutoffFreq",
+          "effect": "candidate-relationship",
+          "status": "hypothesis",
+          "updatesBase": false
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "id": "B1",
+      "target": "patch.tone.tvf.cutoffFreq",
+      "profile": "jd08.svd",
+      "context": [
+        "svd-offline"
+      ],
+      "area": "svd-patches",
+      "selector": [
+        "patch",
+        "tone"
+      ],
+      "effect": "snapshot",
+      "components": [
+        {
+          "locator": {
+            "kind": "record-offset",
+            "origin": "record-start",
+            "baseBytes": 1692,
+            "indexStride": {
+              "selector": "tone",
+              "bytes": 80
+            }
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 1,
+            "usefulBits": 8
+          },
+          "mapping": {
+            "read": {
+              "kind": "identity",
+              "quality": "exact"
+            },
+            "write": {
+              "kind": "identity",
+              "quality": "exact"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "derived",
+              "source": "jdtools",
+              "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+            },
+            "mapping": {
+              "status": "derived",
+              "source": "jdtools",
+              "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+            }
+          },
+          "id": "visible"
+        },
+        {
+          "locator": {
+            "kind": "record-offset",
+            "origin": "record-start",
+            "baseBytes": 256,
+            "indexStride": {
+              "selector": "tone",
+              "bytes": 124
+            }
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 2,
+            "byteOrder": "little-endian",
+            "usefulBits": 16
+          },
+          "mapping": {
+            "read": {
+              "kind": "verify-lookup",
+              "quality": "exact",
+              "table": "cutoff-table",
+              "indexComponent": "visible"
+            },
+            "write": {
+              "kind": "lookup",
+              "quality": "exact",
+              "table": "cutoff-table"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "derived",
+              "source": "jdtools",
+              "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+            },
+            "mapping": {
+              "status": "derived",
+              "source": "jdtools",
+              "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+            }
+          },
+          "id": "precomputed",
+          "transportDomain": {
+            "min": 0,
+            "max": 1023,
+            "step": 1,
+            "origin": 0,
+            "unit": "derived-index"
+          }
+        }
+      ],
+      "capabilities": {
+        "readable": "conditional",
+        "writable": "no",
+        "requestable": "no",
+        "observable": "no",
+        "panelTransmitted": "no",
+        "persistent": "no",
+        "realtimeSafe": "no"
+      },
+      "consistency": {
+        "allOf": [
+          "visible",
+          "precomputed"
+        ],
+        "rule": "precomputed equals cutoff-table[visible]",
+        "onMismatch": "preserve-and-report",
+        "writePolicy": "disabled-pending-hardware-validation",
+        "tableAvailability": "external reference only; full comparison requires the referenced table"
+      },
+      "evidence": {
+        "transport": {
+          "status": "derived",
+          "source": "jdtools",
+          "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+        },
+        "capabilities": {
+          "status": "derived",
+          "source": "jdtools",
+          "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+        }
+      }
+    },
+    {
+      "id": "B2",
+      "target": "part.tvf.cutoff",
+      "profile": "midi.cc",
+      "context": [
+        "part-midi"
+      ],
+      "area": null,
+      "selector": [
+        "part"
+      ],
+      "effect": "observe-event",
+      "components": [
+        {
+          "locator": {
+            "kind": "cc",
+            "number": 3
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 1,
+            "usefulBits": 7
+          },
+          "mapping": {
+            "read": {
+              "kind": "unknown",
+              "quality": "unknown"
+            },
+            "write": {
+              "kind": "unknown",
+              "quality": "unknown"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 32, 50, 59–62"
+            },
+            "mapping": {
+              "status": "unknown",
+              "source": "manual",
+              "locator": "CC table does not define scaling"
+            }
+          },
+          "transportDomain": {
+            "min": 0,
+            "max": 127,
+            "step": 1,
+            "origin": 0,
+            "unit": "midi-data"
+          }
+        }
+      ],
+      "capabilities": {
+        "readable": "no",
+        "writable": "no",
+        "requestable": "no",
+        "observable": "conditional",
+        "panelTransmitted": "conditional",
+        "persistent": "no",
+        "realtimeSafe": "unknown"
+      },
+      "transportSupport": {
+        "instrumentRX": "documented",
+        "instrumentTX": "conditional",
+        "rawObservation": true,
+        "rawSend": "diagnostic only; not a calibrated parameter write"
+      },
+      "evidence": {
+        "transport": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 32, 50, 59–62"
+        },
+        "capabilities": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 32, 50, 59–62"
+        }
+      },
+      "selectorResolution": "match configured CH.A/CH.B; ambiguous if both match; tone scope unknown"
+    }
+  ],
+  "operations": [],
+  "constraints": [
+    {
+      "id": "cutoff-table",
+      "kind": "external-lookup-table",
+      "source": "jdtools",
+      "symbol": "Cutoff",
+      "url": "https://github.com/sagamusix/JDTools/blob/1c5cb4edba43655849398944239794dcaf277de7/JDTools/PrecomputedTablesVST.hpp#L13",
+      "inputDomain": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "origin": 0,
+        "unit": "index"
+      },
+      "outputDomain": {
+        "min": 0,
+        "max": 1023,
+        "step": 1,
+        "origin": 0,
+        "unit": "derived-index"
+      },
+      "examples": [
+        {
+          "input": 0,
+          "output": 0
+        },
+        {
+          "input": 50,
+          "output": 511
+        },
+        {
+          "input": 51,
+          "output": 521
+        },
+        {
+          "input": 100,
+          "output": 1023
+        }
+      ],
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Convert800toVST.cpp, lines 247–259; PrecomputedTablesVST.hpp, Cutoff"
+      }
+    }
+  ],
+  "cases": [
+    {
+      "id": "B1-A-50",
+      "binding": "B1",
+      "selection": {
+        "tone": 0
+      },
+      "value": 50,
+      "expected": {
+        "visible": {
+          "offset": 1692,
+          "hex": "32"
+        },
+        "precomputed": {
+          "offset": 256,
+          "hex": "FF 01"
+        }
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Design acceptance case; not hardware-tested"
+      },
+      "scope": "offset relative to an already resolved patch record"
+    },
+    {
+      "id": "B1-D-51",
+      "binding": "B1",
+      "selection": {
+        "tone": 3
+      },
+      "value": 51,
+      "expected": {
+        "visible": {
+          "offset": 1932,
+          "hex": "33"
+        },
+        "precomputed": {
+          "offset": 628,
+          "hex": "09 02"
+        }
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Design acceptance case; not hardware-tested"
+      },
+      "scope": "offset relative to an already resolved patch record"
+    },
+    {
+      "id": "B1-conflict",
+      "binding": "B1",
+      "value": 50,
+      "precomputed": 521,
+      "expected": "preserve-and-report",
+      "evidence": {
+        "status": "derived",
+        "source": "jdtools",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    },
+    {
+      "id": "B2-raw",
+      "binding": "B2",
+      "dataValues": [
+        64,
+        127
+      ],
+      "expected": "retain raw MIDI observation; no native tone value or inferred mapping",
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    }
+  ]
+}

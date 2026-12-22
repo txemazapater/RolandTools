@@ -1,0 +1,617 @@
+{
+  "formatVersion": "0.1",
+  "identity": {
+    "manufacturerId": "roland",
+    "modelId": "jv-2080",
+    "panelName": "JV-2080",
+    "revision": "0.1",
+    "series": [
+      "JV"
+    ]
+  },
+  "status": "draft",
+  "coverage": {
+    "parameters": "cutoff and Sound Controller 5",
+    "contexts": "Temporary Patch, melodic Performance parts and receiver channel",
+    "excluded": [
+      "GM",
+      "Rhythm Setup",
+      "User Patch write"
+    ],
+    "hardwareVerified": false
+  },
+  "sources": [
+    {
+      "id": "manual",
+      "title": "JV-2080 Owner’s Manual",
+      "referenceFile": "Roland_JV-2080_MIDI_Implementation.docx",
+      "locator": "pp. 184–195"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "patch-mode",
+      "conditions": [
+        "Patch mode",
+        "Rx.Sys.Excl enabled"
+      ],
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 187–190"
+      }
+    },
+    {
+      "id": "performance-mode",
+      "conditions": [
+        "Performance mode",
+        "Rx.Sys.Excl enabled",
+        "Melodic part (part 10 excluded)"
+      ],
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 187–190"
+      }
+    },
+    {
+      "id": "cc-receiver",
+      "conditions": [
+        "Patch or Performance mode within this example",
+        "CC reception enabled for target mode/parts"
+      ],
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 185, 195"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "part",
+      "cardinality": 16,
+      "indexBase": 0,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ]
+    },
+    {
+      "id": "patch",
+      "cardinality": 1,
+      "instances": "Standalone temporary Patch or one Patch in melodic Performance part"
+    },
+    {
+      "id": "tone",
+      "parent": "patch",
+      "cardinality": 4,
+      "indexBase": 0,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    },
+    {
+      "id": "receiver-channel",
+      "cardinality": 16,
+      "indexBase": 0,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8",
+        "9",
+        "10",
+        "11",
+        "12",
+        "13",
+        "14",
+        "15",
+        "16"
+      ],
+      "scope": "Receiving MIDI channel and matching part context"
+    }
+  ],
+  "areas": [
+    {
+      "id": "patch-temporary",
+      "context": "patch-mode",
+      "baseHex": "03 00 00 00",
+      "persistent": false,
+      "addressUnit": "byte",
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 187–190"
+      }
+    },
+    {
+      "id": "performance-patch-temporary",
+      "context": "performance-mode",
+      "baseHex": "02 00 00 00",
+      "indexStride": {
+        "selector": "part",
+        "bytes": 16384
+      },
+      "excludedIndices": [
+        9
+      ],
+      "persistent": false,
+      "addressUnit": "byte",
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 187–190"
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "id": "jv2080.rq1-dt1",
+      "revision": "0.1",
+      "kind": "roland-rq1-dt1",
+      "manufacturerIdHex": "41",
+      "modelIdHex": "6A",
+      "deviceId": "session",
+      "addressBytes": 4,
+      "sizeBytes": 4,
+      "addressRadix": 128,
+      "commandsHex": {
+        "request": "11",
+        "data": "12"
+      },
+      "checksum": {
+        "kind": "roland-mod128",
+        "covers": [
+          "address",
+          "size-or-data"
+        ]
+      },
+      "minMessageIntervalMs": 20,
+      "maxDataBytes": 128,
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 184–195"
+      }
+    },
+    {
+      "id": "midi.cc",
+      "revision": "0.1",
+      "kind": "midi-control-change",
+      "channelRange": [
+        1,
+        16
+      ],
+      "channelEncoding": "zero-based",
+      "dataBits": 7,
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "pp. 184–195"
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "id": "patch.tone.filter.cutoff",
+      "nativeName": "Cutoff Frequency",
+      "concept": "filter.cutoff",
+      "owner": "tone",
+      "role": "base",
+      "valueKind": "integer",
+      "domain": {
+        "min": 0,
+        "max": 127,
+        "step": 1,
+        "origin": 0,
+        "unit": "index"
+      },
+      "display": {
+        "label": "Cutoff Frequency"
+      },
+      "evidence": {
+        "identity": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 187–190"
+        },
+        "domain": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 187–190"
+        }
+      }
+    },
+    {
+      "id": "part.soundController5",
+      "nativeName": "Sound Controller 5",
+      "concept": "filter.cutoff",
+      "owner": "receiver-channel",
+      "role": "performance-offset",
+      "valueKind": "integer",
+      "domain": {
+        "min": -64,
+        "max": 63,
+        "step": 1,
+        "origin": -64,
+        "unit": "offset-index"
+      },
+      "display": {
+        "label": "Sound Controller 5"
+      },
+      "evidence": {
+        "identity": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 185, 195"
+        },
+        "domain": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 185, 195"
+        }
+      },
+      "dependencies": [
+        {
+          "target": "patch.tone.filter.cutoff",
+          "effect": "modifies-interpretation",
+          "updatesBase": false
+        }
+      ]
+    }
+  ],
+  "bindings": [
+    {
+      "id": "J1.patch",
+      "target": "patch.tone.filter.cutoff",
+      "profile": "jv2080.rq1-dt1",
+      "context": [
+        "patch-mode"
+      ],
+      "area": "patch-temporary",
+      "selector": [
+        "tone"
+      ],
+      "effect": "replace-base",
+      "components": [
+        {
+          "locator": {
+            "kind": "sysex-address",
+            "offsetHex": "00 00 00 51",
+            "indexOffsets": {
+              "selector": "tone",
+              "offsetsHex": [
+                "00 00 10 00",
+                "00 00 12 00",
+                "00 00 14 00",
+                "00 00 16 00"
+              ]
+            }
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 1,
+            "usefulBits": 7
+          },
+          "mapping": {
+            "read": {
+              "kind": "identity",
+              "quality": "exact"
+            },
+            "write": {
+              "kind": "identity",
+              "quality": "exact"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 187–190"
+            },
+            "mapping": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 187–190"
+            }
+          }
+        }
+      ],
+      "capabilities": {
+        "readable": "yes",
+        "writable": "conditional",
+        "requestable": "conditional",
+        "observable": "unknown",
+        "panelTransmitted": "unknown",
+        "persistent": "no",
+        "realtimeSafe": "unknown"
+      },
+      "verification": "RQ1 readback and matching DT1",
+      "evidence": {
+        "transport": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 187–190"
+        },
+        "capabilities": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 187–190"
+        }
+      }
+    },
+    {
+      "id": "J1.performance",
+      "target": "patch.tone.filter.cutoff",
+      "profile": "jv2080.rq1-dt1",
+      "context": [
+        "performance-mode"
+      ],
+      "area": "performance-patch-temporary",
+      "selector": [
+        "part",
+        "tone"
+      ],
+      "effect": "replace-base",
+      "components": [
+        {
+          "locator": {
+            "kind": "sysex-address",
+            "offsetHex": "00 00 00 51",
+            "indexOffsets": {
+              "selector": "tone",
+              "offsetsHex": [
+                "00 00 10 00",
+                "00 00 12 00",
+                "00 00 14 00",
+                "00 00 16 00"
+              ]
+            }
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 1,
+            "usefulBits": 7
+          },
+          "mapping": {
+            "read": {
+              "kind": "identity",
+              "quality": "exact"
+            },
+            "write": {
+              "kind": "identity",
+              "quality": "exact"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 187–190"
+            },
+            "mapping": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 187–190"
+            }
+          }
+        }
+      ],
+      "capabilities": {
+        "readable": "yes",
+        "writable": "conditional",
+        "requestable": "conditional",
+        "observable": "unknown",
+        "panelTransmitted": "unknown",
+        "persistent": "no",
+        "realtimeSafe": "unknown"
+      },
+      "verification": "RQ1 readback and matching DT1",
+      "evidence": {
+        "transport": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 187–190"
+        },
+        "capabilities": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 187–190"
+        }
+      }
+    },
+    {
+      "id": "J2",
+      "target": "part.soundController5",
+      "profile": "midi.cc",
+      "context": [
+        "cc-receiver"
+      ],
+      "area": null,
+      "selector": [
+        "receiver-channel"
+      ],
+      "effect": "set-offset",
+      "components": [
+        {
+          "locator": {
+            "kind": "cc",
+            "number": 74
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 1,
+            "usefulBits": 7
+          },
+          "mapping": {
+            "read": {
+              "kind": "bias",
+              "subtract": 64,
+              "quality": "exact",
+              "availability": "no instrument TX"
+            },
+            "write": {
+              "kind": "bias",
+              "add": 64,
+              "quality": "exact"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 185, 195"
+            },
+            "mapping": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "pp. 185, 195"
+            }
+          },
+          "transportDomain": {
+            "min": 0,
+            "max": 127,
+            "step": 1,
+            "origin": 0,
+            "unit": "midi-data"
+          }
+        }
+      ],
+      "capabilities": {
+        "readable": "no",
+        "writable": "conditional",
+        "requestable": "no",
+        "observable": "no",
+        "panelTransmitted": "no",
+        "persistent": "no",
+        "realtimeSafe": "unknown"
+      },
+      "evidence": {
+        "transport": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 185, 195"
+        },
+        "capabilities": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "pp. 185, 195"
+        }
+      }
+    }
+  ],
+  "operations": [],
+  "constraints": [],
+  "cases": [
+    {
+      "id": "J1-patch-address",
+      "binding": "J1.patch",
+      "selection": {
+        "tone": 1
+      },
+      "value": 50,
+      "expected": {
+        "addressHex": "03 00 12 51",
+        "dataHex": "32"
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    },
+    {
+      "id": "J1-performance-address",
+      "binding": "J1.performance",
+      "selection": {
+        "part": 1,
+        "tone": 1
+      },
+      "expected": {
+        "addressHex": "02 01 12 51"
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    },
+    {
+      "id": "J1-percussion-exception",
+      "binding": "J1.performance",
+      "selection": {
+        "part": 9,
+        "tone": 1
+      },
+      "expected": "reject: requires Rhythm Setup",
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    },
+    {
+      "id": "J2-neutral",
+      "binding": "J2",
+      "baseValue": 50,
+      "dataValues": [
+        0,
+        64,
+        127
+      ],
+      "expected": {
+        "offsets": [
+          -64,
+          0,
+          63
+        ],
+        "baseValue": 50
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    },
+    {
+      "id": "J2-repeat",
+      "binding": "J2",
+      "baseValue": 50,
+      "dataValues": [
+        70,
+        70
+      ],
+      "expected": {
+        "offset": 6,
+        "baseValue": 50
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    }
+  ]
+}

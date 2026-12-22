@@ -2,6 +2,8 @@
 
 [Referencia MIDI completa](Roland_JV-2080_MIDI_Implementation.docx) · JV-2080_OM.pdf, pp. 184–195 · [Contrato común](../../../docs/descriptors/format.md) · [Cutoff en detalle](../../../docs/descriptors/cutoff.md)
 
+[Descriptor JSON de ejemplo (cutoff)](cutoff.descriptor.json) · [Convenciones de los ejemplos](../../../docs/descriptors/examples.md)
+
 **Identidad** roland.jv-2080. Serie JV. Implementación MIDI 1.00 del 30 de octubre de 1996. Ficha parcial, sin verificación física.
 
 ## Entidades y áreas

@@ -8,6 +8,7 @@ This repository currently contains documentation and research for three Roland i
 - [Descriptor format and design decisions (Spanish)](docs/descriptors/format.md)
 - [Parameters, data types and bindings (Spanish)](docs/descriptors/parameters.md)
 - [Filter cutoff across three instruments (Spanish)](docs/descriptors/cutoff.md)
+- [Comparable JSON descriptor drafts (cutoff)](docs/descriptors/examples.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |

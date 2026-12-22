@@ -1,0 +1,289 @@
+{
+  "formatVersion": "0.1",
+  "identity": {
+    "manufacturerId": "roland",
+    "modelId": "d-110",
+    "panelName": "D-110",
+    "revision": "0.1",
+    "series": [
+      "D"
+    ]
+  },
+  "status": "draft",
+  "coverage": {
+    "parameters": "cutoff only",
+    "contexts": "Tone Temporary by Unit #",
+    "excluded": [
+      "Basic Channel addressing",
+      "Rhythm",
+      "Tone Memory",
+      "Write Request"
+    ],
+    "hardwareVerified": false
+  },
+  "sources": [
+    {
+      "id": "manual",
+      "title": "D-110 Owner’s Manual",
+      "referenceFile": "Roland_D-110_MIDI_Implementation.docx",
+      "locator": "D-110_OM.pdf, PDF pp. 110, 116–118"
+    }
+  ],
+  "contexts": [
+    {
+      "id": "unit-tone",
+      "conditions": [
+        "SysEx enabled",
+        "Correct Unit # selected"
+      ],
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "PDF pp. 116–118"
+      }
+    }
+  ],
+  "entities": [
+    {
+      "id": "part",
+      "cardinality": 8,
+      "indexBase": 0,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5",
+        "6",
+        "7",
+        "8"
+      ]
+    },
+    {
+      "id": "tone",
+      "parent": "part",
+      "cardinality": 1,
+      "indexBase": 0,
+      "labels": [
+        "Tone"
+      ]
+    },
+    {
+      "id": "partial",
+      "parent": "tone",
+      "cardinality": 4,
+      "indexBase": 0,
+      "labels": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ]
+    }
+  ],
+  "areas": [
+    {
+      "id": "tone-temporary",
+      "context": "unit-tone",
+      "persistent": false,
+      "baseHex": "04 00 00",
+      "indexStride": {
+        "selector": "part",
+        "bytes": 246
+      },
+      "addressUnit": "byte",
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "PDF pp. 116–118"
+      }
+    }
+  ],
+  "profiles": [
+    {
+      "id": "d110.rq1-dt1",
+      "revision": "0.1",
+      "kind": "roland-rq1-dt1",
+      "manufacturerIdHex": "41",
+      "modelIdHex": "16",
+      "deviceId": "session",
+      "addressBytes": 3,
+      "sizeBytes": 3,
+      "addressRadix": 128,
+      "commandsHex": {
+        "request": "11",
+        "data": "12"
+      },
+      "checksum": {
+        "kind": "roland-mod128",
+        "covers": [
+          "address",
+          "size-or-data"
+        ]
+      },
+      "minMessageIntervalMs": 20,
+      "evidence": {
+        "status": "documented",
+        "source": "manual",
+        "locator": "PDF pp. 110, 116–118"
+      }
+    }
+  ],
+  "parameters": [
+    {
+      "id": "tone.partial.tvf.cutoff",
+      "nativeName": "TVF Cutoff Freq",
+      "concept": "filter.cutoff",
+      "owner": "partial",
+      "role": "base",
+      "valueKind": "integer",
+      "domain": {
+        "min": 0,
+        "max": 100,
+        "step": 1,
+        "origin": 0,
+        "unit": "index"
+      },
+      "display": {
+        "label": "TVF Cutoff Freq"
+      },
+      "evidence": {
+        "identity": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "PDF pp. 116–118"
+        },
+        "domain": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "PDF pp. 116–118"
+        }
+      }
+    }
+  ],
+  "bindings": [
+    {
+      "id": "D1",
+      "target": "tone.partial.tvf.cutoff",
+      "profile": "d110.rq1-dt1",
+      "context": [
+        "unit-tone"
+      ],
+      "area": "tone-temporary",
+      "selector": [
+        "part",
+        "partial"
+      ],
+      "effect": "replace-base",
+      "components": [
+        {
+          "locator": {
+            "kind": "sysex-address",
+            "offsetHex": "00 00 17",
+            "indexOffsets": {
+              "selector": "partial",
+              "offsetsHex": [
+                "00 00 0E",
+                "00 00 48",
+                "00 01 02",
+                "00 01 3C"
+              ]
+            }
+          },
+          "encoding": {
+            "kind": "unsigned",
+            "bytes": 1,
+            "usefulBits": 7
+          },
+          "mapping": {
+            "read": {
+              "kind": "identity",
+              "quality": "exact"
+            },
+            "write": {
+              "kind": "identity",
+              "quality": "exact"
+            }
+          },
+          "evidence": {
+            "locator": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "PDF pp. 116–118"
+            },
+            "mapping": {
+              "status": "documented",
+              "source": "manual",
+              "locator": "PDF pp. 116–118"
+            }
+          }
+        }
+      ],
+      "capabilities": {
+        "readable": "yes",
+        "writable": "conditional",
+        "requestable": "conditional",
+        "observable": "unknown",
+        "panelTransmitted": "unknown",
+        "persistent": "no",
+        "realtimeSafe": "unknown"
+      },
+      "verification": "RQ1 readback and matching DT1",
+      "evidence": {
+        "transport": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "PDF pp. 116–118"
+        },
+        "capabilities": {
+          "status": "documented",
+          "source": "manual",
+          "locator": "PDF pp. 116–118"
+        }
+      }
+    }
+  ],
+  "operations": [],
+  "constraints": [],
+  "cases": [
+    {
+      "id": "D1-address",
+      "binding": "D1",
+      "selection": {
+        "part": 1,
+        "partial": 1
+      },
+      "value": 50,
+      "expected": {
+        "addressHex": "04 02 55",
+        "dataHex": "32"
+      },
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "PDF pp. 116–118"
+      }
+    },
+    {
+      "id": "D1-range",
+      "binding": "D1",
+      "inputs": [
+        0,
+        100,
+        101
+      ],
+      "accepted": [
+        0,
+        100
+      ],
+      "rejected": [
+        101
+      ],
+      "evidence": {
+        "status": "derived",
+        "source": "manual",
+        "locator": "Design acceptance case; not hardware-tested"
+      }
+    }
+  ]
+}

@@ -2,6 +2,8 @@
 
 [Referencia MIDI completa](Roland_JD-08_MIDI_Implementation.docx) · JD-08_reference_eng01_W.pdf, pp. 3, 10, 32, 50 y 59–62 · [Contrato común](../../../docs/descriptors/format.md) · [Cutoff en detalle](../../../docs/descriptors/cutoff.md)
 
+[Descriptor JSON de ejemplo (cutoff)](cutoff.descriptor.json) · [Convenciones de los ejemplos](../../../docs/descriptors/examples.md)
+
 **Identidad** roland.jd-08. Etiquetas JD y Boutique. Implementación MIDI 1.00 del 13 de octubre de 2021. Ficha parcial. El mapa de archivo se deriva de investigación externa y está pendiente de validación física.
 
 ## Tres selecciones independientes
