@@ -1,4 +1,2 @@
 # RolandTools
-Apps para manejar el universo de sintetizadores en Rack y de sobremesa (Boutique) de Roland, usando interfaces MIDI y USB.
-El entorno de desarrollo es FPC/Lazarus por ser de código abierto.
-Se intenta abarcar al máximo las posibilidades de edición de cada dispositivo, implementando backups y gestión de patches completa.
+Apps for managing Roland’s universe of rack-mount and desktop (Boutique) synthesizers, using MIDI and USB interfaces. The development environment is FPC/Lazarus, chosen for its open-source nature. The goal is to cover the full range of editing capabilities for each device, including support for backups and comprehensive patch management.
