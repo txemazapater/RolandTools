@@ -1,0 +1,162 @@
+﻿Diferencia;Offset_decimal;Offset_hex;Bytes;Ruta_PatchManager;Tipo_PatchManager;Linea_patchdef;Ruta_JDTools;Tipo_JDTools;Linea_JD08_hpp;Criterio_editor
+Nombre;80;0x0050;1;effectsGroupA.unknown48_5D;uint8_t;420;effectsGroupA.mfxType;uint8_t;457;Contrastar MFX en copia
+Nombre;324;0x0144;1;tonesPrecomputed.common[0].cs5.source;uint8_t;51;tonesPrecomputed.common[0].unknown292_00;uint8_t;133;Preservar sin asignar función CS5
+Nombre;325;0x0145;1;tonesPrecomputed.common[0].cs5.destination1;uint8_t;52;tonesPrecomputed.common[0].unknown293_64;uint8_t;134;Preservar sin asignar función CS5
+Nombre;326;0x0146;1;tonesPrecomputed.common[0].cs5.depth1;uint8_t;53;tonesPrecomputed.common[0].unknown294_00;uint8_t;135;Preservar sin asignar función CS5
+Nombre;327;0x0147;1;tonesPrecomputed.common[0].cs5.destination2;uint8_t;54;tonesPrecomputed.common[0].unknown295_00;uint8_t;136;Preservar sin asignar función CS5
+Nombre;328;0x0148;1;tonesPrecomputed.common[0].cs5.depth2;uint8_t;55;tonesPrecomputed.common[0].unknown296_00;uint8_t;137;Preservar sin asignar función CS5
+Nombre;329;0x0149;1;tonesPrecomputed.common[0].cs5.destination3;uint8_t;56;tonesPrecomputed.common[0].unknown297_00;uint8_t;138;Preservar sin asignar función CS5
+Nombre;330;0x014A;1;tonesPrecomputed.common[0].cs5.depth3;uint8_t;57;tonesPrecomputed.common[0].unknown298_00;uint8_t;139;Preservar sin asignar función CS5
+Nombre;331;0x014B;1;tonesPrecomputed.common[0].cs5.destination4;uint8_t;58;tonesPrecomputed.common[0].unknown299_00;uint8_t;140;Preservar sin asignar función CS5
+Nombre;332;0x014C;1;tonesPrecomputed.common[0].cs5.depth4;uint8_t;59;tonesPrecomputed.common[0].unknown300_00;uint8_t;141;Preservar sin asignar función CS5
+Nombre;333;0x014D;1;tonesPrecomputed.common[0].cs5.unknown253_00;uint8_t;60;tonesPrecomputed.common[0].unknown301_00;uint8_t;142;Preservar sin asignar función CS5
+Nombre;334;0x014E;1;tonesPrecomputed.common[0].cs5.unknown254_00;uint8_t;61;tonesPrecomputed.common[0].unknown302_00;uint8_t;143;Preservar sin asignar función CS5
+Nombre;335;0x014F;1;tonesPrecomputed.common[0].cs5.unknown255_00;uint8_t;62;tonesPrecomputed.common[0].unknown303_00;uint8_t;144;Preservar sin asignar función CS5
+Nombre;448;0x01C0;1;tonesPrecomputed.common[1].cs5.source;uint8_t;51;tonesPrecomputed.common[1].unknown292_00;uint8_t;133;Preservar sin asignar función CS5
+Nombre;449;0x01C1;1;tonesPrecomputed.common[1].cs5.destination1;uint8_t;52;tonesPrecomputed.common[1].unknown293_64;uint8_t;134;Preservar sin asignar función CS5
+Nombre;450;0x01C2;1;tonesPrecomputed.common[1].cs5.depth1;uint8_t;53;tonesPrecomputed.common[1].unknown294_00;uint8_t;135;Preservar sin asignar función CS5
+Nombre;451;0x01C3;1;tonesPrecomputed.common[1].cs5.destination2;uint8_t;54;tonesPrecomputed.common[1].unknown295_00;uint8_t;136;Preservar sin asignar función CS5
+Nombre;452;0x01C4;1;tonesPrecomputed.common[1].cs5.depth2;uint8_t;55;tonesPrecomputed.common[1].unknown296_00;uint8_t;137;Preservar sin asignar función CS5
+Nombre;453;0x01C5;1;tonesPrecomputed.common[1].cs5.destination3;uint8_t;56;tonesPrecomputed.common[1].unknown297_00;uint8_t;138;Preservar sin asignar función CS5
+Nombre;454;0x01C6;1;tonesPrecomputed.common[1].cs5.depth3;uint8_t;57;tonesPrecomputed.common[1].unknown298_00;uint8_t;139;Preservar sin asignar función CS5
+Nombre;455;0x01C7;1;tonesPrecomputed.common[1].cs5.destination4;uint8_t;58;tonesPrecomputed.common[1].unknown299_00;uint8_t;140;Preservar sin asignar función CS5
+Nombre;456;0x01C8;1;tonesPrecomputed.common[1].cs5.depth4;uint8_t;59;tonesPrecomputed.common[1].unknown300_00;uint8_t;141;Preservar sin asignar función CS5
+Nombre;457;0x01C9;1;tonesPrecomputed.common[1].cs5.unknown253_00;uint8_t;60;tonesPrecomputed.common[1].unknown301_00;uint8_t;142;Preservar sin asignar función CS5
+Nombre;458;0x01CA;1;tonesPrecomputed.common[1].cs5.unknown254_00;uint8_t;61;tonesPrecomputed.common[1].unknown302_00;uint8_t;143;Preservar sin asignar función CS5
+Nombre;459;0x01CB;1;tonesPrecomputed.common[1].cs5.unknown255_00;uint8_t;62;tonesPrecomputed.common[1].unknown303_00;uint8_t;144;Preservar sin asignar función CS5
+Nombre;572;0x023C;1;tonesPrecomputed.common[2].cs5.source;uint8_t;51;tonesPrecomputed.common[2].unknown292_00;uint8_t;133;Preservar sin asignar función CS5
+Nombre;573;0x023D;1;tonesPrecomputed.common[2].cs5.destination1;uint8_t;52;tonesPrecomputed.common[2].unknown293_64;uint8_t;134;Preservar sin asignar función CS5
+Nombre;574;0x023E;1;tonesPrecomputed.common[2].cs5.depth1;uint8_t;53;tonesPrecomputed.common[2].unknown294_00;uint8_t;135;Preservar sin asignar función CS5
+Nombre;575;0x023F;1;tonesPrecomputed.common[2].cs5.destination2;uint8_t;54;tonesPrecomputed.common[2].unknown295_00;uint8_t;136;Preservar sin asignar función CS5
+Nombre;576;0x0240;1;tonesPrecomputed.common[2].cs5.depth2;uint8_t;55;tonesPrecomputed.common[2].unknown296_00;uint8_t;137;Preservar sin asignar función CS5
+Nombre;577;0x0241;1;tonesPrecomputed.common[2].cs5.destination3;uint8_t;56;tonesPrecomputed.common[2].unknown297_00;uint8_t;138;Preservar sin asignar función CS5
+Nombre;578;0x0242;1;tonesPrecomputed.common[2].cs5.depth3;uint8_t;57;tonesPrecomputed.common[2].unknown298_00;uint8_t;139;Preservar sin asignar función CS5
+Nombre;579;0x0243;1;tonesPrecomputed.common[2].cs5.destination4;uint8_t;58;tonesPrecomputed.common[2].unknown299_00;uint8_t;140;Preservar sin asignar función CS5
+Nombre;580;0x0244;1;tonesPrecomputed.common[2].cs5.depth4;uint8_t;59;tonesPrecomputed.common[2].unknown300_00;uint8_t;141;Preservar sin asignar función CS5
+Nombre;581;0x0245;1;tonesPrecomputed.common[2].cs5.unknown253_00;uint8_t;60;tonesPrecomputed.common[2].unknown301_00;uint8_t;142;Preservar sin asignar función CS5
+Nombre;582;0x0246;1;tonesPrecomputed.common[2].cs5.unknown254_00;uint8_t;61;tonesPrecomputed.common[2].unknown302_00;uint8_t;143;Preservar sin asignar función CS5
+Nombre;583;0x0247;1;tonesPrecomputed.common[2].cs5.unknown255_00;uint8_t;62;tonesPrecomputed.common[2].unknown303_00;uint8_t;144;Preservar sin asignar función CS5
+Nombre;696;0x02B8;1;tonesPrecomputed.common[3].cs5.source;uint8_t;51;tonesPrecomputed.common[3].unknown292_00;uint8_t;133;Preservar sin asignar función CS5
+Nombre;697;0x02B9;1;tonesPrecomputed.common[3].cs5.destination1;uint8_t;52;tonesPrecomputed.common[3].unknown293_64;uint8_t;134;Preservar sin asignar función CS5
+Nombre;698;0x02BA;1;tonesPrecomputed.common[3].cs5.depth1;uint8_t;53;tonesPrecomputed.common[3].unknown294_00;uint8_t;135;Preservar sin asignar función CS5
+Nombre;699;0x02BB;1;tonesPrecomputed.common[3].cs5.destination2;uint8_t;54;tonesPrecomputed.common[3].unknown295_00;uint8_t;136;Preservar sin asignar función CS5
+Nombre;700;0x02BC;1;tonesPrecomputed.common[3].cs5.depth2;uint8_t;55;tonesPrecomputed.common[3].unknown296_00;uint8_t;137;Preservar sin asignar función CS5
+Nombre;701;0x02BD;1;tonesPrecomputed.common[3].cs5.destination3;uint8_t;56;tonesPrecomputed.common[3].unknown297_00;uint8_t;138;Preservar sin asignar función CS5
+Nombre;702;0x02BE;1;tonesPrecomputed.common[3].cs5.depth3;uint8_t;57;tonesPrecomputed.common[3].unknown298_00;uint8_t;139;Preservar sin asignar función CS5
+Nombre;703;0x02BF;1;tonesPrecomputed.common[3].cs5.destination4;uint8_t;58;tonesPrecomputed.common[3].unknown299_00;uint8_t;140;Preservar sin asignar función CS5
+Nombre;704;0x02C0;1;tonesPrecomputed.common[3].cs5.depth4;uint8_t;59;tonesPrecomputed.common[3].unknown300_00;uint8_t;141;Preservar sin asignar función CS5
+Nombre;705;0x02C1;1;tonesPrecomputed.common[3].cs5.unknown253_00;uint8_t;60;tonesPrecomputed.common[3].unknown301_00;uint8_t;142;Preservar sin asignar función CS5
+Nombre;706;0x02C2;1;tonesPrecomputed.common[3].cs5.unknown254_00;uint8_t;61;tonesPrecomputed.common[3].unknown302_00;uint8_t;143;Preservar sin asignar función CS5
+Nombre;707;0x02C3;1;tonesPrecomputed.common[3].cs5.unknown255_00;uint8_t;62;tonesPrecomputed.common[3].unknown303_00;uint8_t;144;Preservar sin asignar función CS5
+Signo;1657;0x0679;1;tone[0].lfo1.fade;uint8_t;267;tone[0].lfo1.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1665;0x0681;1;tone[0].lfo2.fade;uint8_t;267;tone[0].lfo2.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1671;0x0687;1;tone[0].wg.gain;uint8_t;278;tone[0].wg.gain;int8_t;301;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1672;0x0688;1;tone[0].wg.pitchCoarse;uint8_t;279;tone[0].wg.pitchCoarse;int8_t;302;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1673;0x0689;1;tone[0].wg.pitchFine;uint8_t;280;tone[0].wg.pitchFine;int8_t;303;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1677;0x068D;1;tone[0].wg.aTouchBend;uint8_t;284;tone[0].wg.aTouchBend;int8_t;309;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1678;0x068E;1;tone[0].wg.lfo1Sens;uint8_t;285;tone[0].wg.lfo1Sens;int8_t;310;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1679;0x068F;1;tone[0].wg.lfo2Sens;uint8_t;286;tone[0].wg.lfo2Sens;int8_t;311;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1680;0x0690;1;tone[0].wg.leverSens;uint8_t;287;tone[0].wg.leverSens;int8_t;312;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1681;0x0691;1;tone[0].wg.aTouchModSens;uint8_t;288;tone[0].wg.aTouchModSens;int8_t;313;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1682;0x0692;1;tone[0].pitchEnv.velo;uint8_t;294;tone[0].pitchEnv.velo;int8_t;319;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1683;0x0693;1;tone[0].pitchEnv.timeVelo;uint8_t;295;tone[0].pitchEnv.timeVelo;int8_t;320;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1684;0x0694;1;tone[0].pitchEnv.timeKF;uint8_t;296;tone[0].pitchEnv.timeKF;int8_t;321;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1685;0x0695;1;tone[0].pitchEnv.level0;uint8_t;297;tone[0].pitchEnv.level0;int8_t;322;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1686;0x0696;1;tone[0].pitchEnv.level1;uint8_t;298;tone[0].pitchEnv.level1;int8_t;323;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1687;0x0697;1;tone[0].pitchEnv.level2;uint8_t;299;tone[0].pitchEnv.level2;int8_t;324;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1695;0x069F;1;tone[0].tvf.aTouchSens;uint8_t;312;tone[0].tvf.aTouchSens;int8_t;339;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1697;0x06A1;1;tone[0].tvf.lfoDepth;uint8_t;314;tone[0].tvf.lfoDepth;int8_t;343;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1698;0x06A2;1;tone[0].tvf.envDepth;uint8_t;315;tone[0].tvf.envDepth;int8_t;344;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1699;0x06A3;1;tone[0].tvfEnv.velo;uint8_t;321;tone[0].tvfEnv.velo;int8_t;350;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1700;0x06A4;1;tone[0].tvfEnv.timeVelo;uint8_t;322;tone[0].tvfEnv.timeVelo;int8_t;351;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1701;0x06A5;1;tone[0].tvfEnv.timeKF;uint8_t;323;tone[0].tvfEnv.timeKF;int8_t;352;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1712;0x06B0;1;tone[0].tva.biasLevel;uint8_t;339;tone[0].tva.biasLevel;int8_t;370;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1714;0x06B2;1;tone[0].tva.aTouchSens;uint8_t;341;tone[0].tva.aTouchSens;int8_t;374;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1716;0x06B4;1;tone[0].tva.lfoDepth;uint8_t;343;tone[0].tva.lfoDepth;int8_t;378;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1717;0x06B5;1;tone[0].tvaEnv.velo;uint8_t;349;tone[0].tvaEnv.velo;int8_t;384;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1718;0x06B6;1;tone[0].tvaEnv.timeVelo;uint8_t;350;tone[0].tvaEnv.timeVelo;int8_t;385;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1719;0x06B7;1;tone[0].tvaEnv.timeKF;uint8_t;351;tone[0].tvaEnv.timeKF;int8_t;386;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1737;0x06C9;1;tone[1].lfo1.fade;uint8_t;267;tone[1].lfo1.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1745;0x06D1;1;tone[1].lfo2.fade;uint8_t;267;tone[1].lfo2.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1751;0x06D7;1;tone[1].wg.gain;uint8_t;278;tone[1].wg.gain;int8_t;301;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1752;0x06D8;1;tone[1].wg.pitchCoarse;uint8_t;279;tone[1].wg.pitchCoarse;int8_t;302;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1753;0x06D9;1;tone[1].wg.pitchFine;uint8_t;280;tone[1].wg.pitchFine;int8_t;303;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1757;0x06DD;1;tone[1].wg.aTouchBend;uint8_t;284;tone[1].wg.aTouchBend;int8_t;309;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1758;0x06DE;1;tone[1].wg.lfo1Sens;uint8_t;285;tone[1].wg.lfo1Sens;int8_t;310;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1759;0x06DF;1;tone[1].wg.lfo2Sens;uint8_t;286;tone[1].wg.lfo2Sens;int8_t;311;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1760;0x06E0;1;tone[1].wg.leverSens;uint8_t;287;tone[1].wg.leverSens;int8_t;312;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1761;0x06E1;1;tone[1].wg.aTouchModSens;uint8_t;288;tone[1].wg.aTouchModSens;int8_t;313;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1762;0x06E2;1;tone[1].pitchEnv.velo;uint8_t;294;tone[1].pitchEnv.velo;int8_t;319;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1763;0x06E3;1;tone[1].pitchEnv.timeVelo;uint8_t;295;tone[1].pitchEnv.timeVelo;int8_t;320;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1764;0x06E4;1;tone[1].pitchEnv.timeKF;uint8_t;296;tone[1].pitchEnv.timeKF;int8_t;321;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1765;0x06E5;1;tone[1].pitchEnv.level0;uint8_t;297;tone[1].pitchEnv.level0;int8_t;322;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1766;0x06E6;1;tone[1].pitchEnv.level1;uint8_t;298;tone[1].pitchEnv.level1;int8_t;323;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1767;0x06E7;1;tone[1].pitchEnv.level2;uint8_t;299;tone[1].pitchEnv.level2;int8_t;324;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1775;0x06EF;1;tone[1].tvf.aTouchSens;uint8_t;312;tone[1].tvf.aTouchSens;int8_t;339;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1777;0x06F1;1;tone[1].tvf.lfoDepth;uint8_t;314;tone[1].tvf.lfoDepth;int8_t;343;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1778;0x06F2;1;tone[1].tvf.envDepth;uint8_t;315;tone[1].tvf.envDepth;int8_t;344;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1779;0x06F3;1;tone[1].tvfEnv.velo;uint8_t;321;tone[1].tvfEnv.velo;int8_t;350;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1780;0x06F4;1;tone[1].tvfEnv.timeVelo;uint8_t;322;tone[1].tvfEnv.timeVelo;int8_t;351;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1781;0x06F5;1;tone[1].tvfEnv.timeKF;uint8_t;323;tone[1].tvfEnv.timeKF;int8_t;352;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1792;0x0700;1;tone[1].tva.biasLevel;uint8_t;339;tone[1].tva.biasLevel;int8_t;370;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1794;0x0702;1;tone[1].tva.aTouchSens;uint8_t;341;tone[1].tva.aTouchSens;int8_t;374;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1796;0x0704;1;tone[1].tva.lfoDepth;uint8_t;343;tone[1].tva.lfoDepth;int8_t;378;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1797;0x0705;1;tone[1].tvaEnv.velo;uint8_t;349;tone[1].tvaEnv.velo;int8_t;384;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1798;0x0706;1;tone[1].tvaEnv.timeVelo;uint8_t;350;tone[1].tvaEnv.timeVelo;int8_t;385;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1799;0x0707;1;tone[1].tvaEnv.timeKF;uint8_t;351;tone[1].tvaEnv.timeKF;int8_t;386;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1817;0x0719;1;tone[2].lfo1.fade;uint8_t;267;tone[2].lfo1.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1825;0x0721;1;tone[2].lfo2.fade;uint8_t;267;tone[2].lfo2.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1831;0x0727;1;tone[2].wg.gain;uint8_t;278;tone[2].wg.gain;int8_t;301;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1832;0x0728;1;tone[2].wg.pitchCoarse;uint8_t;279;tone[2].wg.pitchCoarse;int8_t;302;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1833;0x0729;1;tone[2].wg.pitchFine;uint8_t;280;tone[2].wg.pitchFine;int8_t;303;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1837;0x072D;1;tone[2].wg.aTouchBend;uint8_t;284;tone[2].wg.aTouchBend;int8_t;309;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1838;0x072E;1;tone[2].wg.lfo1Sens;uint8_t;285;tone[2].wg.lfo1Sens;int8_t;310;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1839;0x072F;1;tone[2].wg.lfo2Sens;uint8_t;286;tone[2].wg.lfo2Sens;int8_t;311;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1840;0x0730;1;tone[2].wg.leverSens;uint8_t;287;tone[2].wg.leverSens;int8_t;312;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1841;0x0731;1;tone[2].wg.aTouchModSens;uint8_t;288;tone[2].wg.aTouchModSens;int8_t;313;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1842;0x0732;1;tone[2].pitchEnv.velo;uint8_t;294;tone[2].pitchEnv.velo;int8_t;319;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1843;0x0733;1;tone[2].pitchEnv.timeVelo;uint8_t;295;tone[2].pitchEnv.timeVelo;int8_t;320;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1844;0x0734;1;tone[2].pitchEnv.timeKF;uint8_t;296;tone[2].pitchEnv.timeKF;int8_t;321;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1845;0x0735;1;tone[2].pitchEnv.level0;uint8_t;297;tone[2].pitchEnv.level0;int8_t;322;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1846;0x0736;1;tone[2].pitchEnv.level1;uint8_t;298;tone[2].pitchEnv.level1;int8_t;323;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1847;0x0737;1;tone[2].pitchEnv.level2;uint8_t;299;tone[2].pitchEnv.level2;int8_t;324;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1855;0x073F;1;tone[2].tvf.aTouchSens;uint8_t;312;tone[2].tvf.aTouchSens;int8_t;339;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1857;0x0741;1;tone[2].tvf.lfoDepth;uint8_t;314;tone[2].tvf.lfoDepth;int8_t;343;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1858;0x0742;1;tone[2].tvf.envDepth;uint8_t;315;tone[2].tvf.envDepth;int8_t;344;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1859;0x0743;1;tone[2].tvfEnv.velo;uint8_t;321;tone[2].tvfEnv.velo;int8_t;350;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1860;0x0744;1;tone[2].tvfEnv.timeVelo;uint8_t;322;tone[2].tvfEnv.timeVelo;int8_t;351;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1861;0x0745;1;tone[2].tvfEnv.timeKF;uint8_t;323;tone[2].tvfEnv.timeKF;int8_t;352;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1872;0x0750;1;tone[2].tva.biasLevel;uint8_t;339;tone[2].tva.biasLevel;int8_t;370;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1874;0x0752;1;tone[2].tva.aTouchSens;uint8_t;341;tone[2].tva.aTouchSens;int8_t;374;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1876;0x0754;1;tone[2].tva.lfoDepth;uint8_t;343;tone[2].tva.lfoDepth;int8_t;378;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1877;0x0755;1;tone[2].tvaEnv.velo;uint8_t;349;tone[2].tvaEnv.velo;int8_t;384;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1878;0x0756;1;tone[2].tvaEnv.timeVelo;uint8_t;350;tone[2].tvaEnv.timeVelo;int8_t;385;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1879;0x0757;1;tone[2].tvaEnv.timeKF;uint8_t;351;tone[2].tvaEnv.timeKF;int8_t;386;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1897;0x0769;1;tone[3].lfo1.fade;uint8_t;267;tone[3].lfo1.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1905;0x0771;1;tone[3].lfo2.fade;uint8_t;267;tone[3].lfo2.fade;int8_t;288;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1911;0x0777;1;tone[3].wg.gain;uint8_t;278;tone[3].wg.gain;int8_t;301;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1912;0x0778;1;tone[3].wg.pitchCoarse;uint8_t;279;tone[3].wg.pitchCoarse;int8_t;302;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1913;0x0779;1;tone[3].wg.pitchFine;uint8_t;280;tone[3].wg.pitchFine;int8_t;303;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1917;0x077D;1;tone[3].wg.aTouchBend;uint8_t;284;tone[3].wg.aTouchBend;int8_t;309;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1918;0x077E;1;tone[3].wg.lfo1Sens;uint8_t;285;tone[3].wg.lfo1Sens;int8_t;310;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1919;0x077F;1;tone[3].wg.lfo2Sens;uint8_t;286;tone[3].wg.lfo2Sens;int8_t;311;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1920;0x0780;1;tone[3].wg.leverSens;uint8_t;287;tone[3].wg.leverSens;int8_t;312;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1921;0x0781;1;tone[3].wg.aTouchModSens;uint8_t;288;tone[3].wg.aTouchModSens;int8_t;313;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1922;0x0782;1;tone[3].pitchEnv.velo;uint8_t;294;tone[3].pitchEnv.velo;int8_t;319;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1923;0x0783;1;tone[3].pitchEnv.timeVelo;uint8_t;295;tone[3].pitchEnv.timeVelo;int8_t;320;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1924;0x0784;1;tone[3].pitchEnv.timeKF;uint8_t;296;tone[3].pitchEnv.timeKF;int8_t;321;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1925;0x0785;1;tone[3].pitchEnv.level0;uint8_t;297;tone[3].pitchEnv.level0;int8_t;322;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1926;0x0786;1;tone[3].pitchEnv.level1;uint8_t;298;tone[3].pitchEnv.level1;int8_t;323;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1927;0x0787;1;tone[3].pitchEnv.level2;uint8_t;299;tone[3].pitchEnv.level2;int8_t;324;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1935;0x078F;1;tone[3].tvf.aTouchSens;uint8_t;312;tone[3].tvf.aTouchSens;int8_t;339;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1937;0x0791;1;tone[3].tvf.lfoDepth;uint8_t;314;tone[3].tvf.lfoDepth;int8_t;343;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1938;0x0792;1;tone[3].tvf.envDepth;uint8_t;315;tone[3].tvf.envDepth;int8_t;344;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1939;0x0793;1;tone[3].tvfEnv.velo;uint8_t;321;tone[3].tvfEnv.velo;int8_t;350;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1940;0x0794;1;tone[3].tvfEnv.timeVelo;uint8_t;322;tone[3].tvfEnv.timeVelo;int8_t;351;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1941;0x0795;1;tone[3].tvfEnv.timeKF;uint8_t;323;tone[3].tvfEnv.timeKF;int8_t;352;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1952;0x07A0;1;tone[3].tva.biasLevel;uint8_t;339;tone[3].tva.biasLevel;int8_t;370;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1954;0x07A2;1;tone[3].tva.aTouchSens;uint8_t;341;tone[3].tva.aTouchSens;int8_t;374;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1956;0x07A4;1;tone[3].tva.lfoDepth;uint8_t;343;tone[3].tva.lfoDepth;int8_t;378;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1957;0x07A5;1;tone[3].tvaEnv.velo;uint8_t;349;tone[3].tvaEnv.velo;int8_t;384;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1958;0x07A6;1;tone[3].tvaEnv.timeVelo;uint8_t;350;tone[3].tvaEnv.timeVelo;int8_t;385;Conservar byte y mostrar interpretación con signo como candidata
+Signo;1959;0x07A7;1;tone[3].tvaEnv.timeKF;uint8_t;351;tone[3].tvaEnv.timeKF;int8_t;386;Conservar byte y mostrar interpretación con signo como candidata

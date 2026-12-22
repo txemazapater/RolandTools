@@ -1,2 +1,24 @@
 # RolandTools
 Apps for managing Roland’s universe of rack-mount and desktop (Boutique) synthesizers, using MIDI and USB interfaces. The development environment is FPC/Lazarus, chosen for its open-source nature. The goal is to cover the full range of editing capabilities for each device, including support for backups and comprehensive patch management.
+
+## Device descriptors · draft 0.1
+
+This repository currently contains documentation and research for three Roland instruments. The design is under review. Hardware validation is pending.
+
+- [Descriptor format and design decisions (Spanish)](docs/descriptors/format.md)
+- [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
+
+| Model | Device profile | MIDI reference with original appendices |
+|---|---|---|
+| D-110 | [Tone, Timbre and Partial](models/roland/d-110/README.md) | [Word](models/roland/d-110/Roland_D-110_MIDI_Implementation.docx) |
+| JV-2080 | [Patch, Performance and Rhythm](models/roland/jv-2080/README.md) | [Word](models/roland/jv-2080/Roland_JV-2080_MIDI_Implementation.docx) |
+| JD-08 | [Parts, tones and SVD](models/roland/jd-08/README.md) | [Word](models/roland/jd-08/Roland_JD-08_MIDI_Implementation.docx) |
+
+### JD-08 research
+
+- [JDTools review](docs/research/JDTools_Revision_JD08.md) and [SVD record map](models/roland/jd-08/JD08_Mapa_SVD.csv)
+- [JD08PatchManager review](docs/research/JD08PatchManager_Revision.md) and [schema differences](models/roland/jd-08/JD08_Diferencias_Esquemas.csv)
+
+The two reviews are historical research notes, including earlier experiment snippets. The field maps share a source. The CC mappings in the SVD map are hypotheses. No device backups or application sources are included. Keep individual backups, MIDI captures and local port settings out of version control.
+
+The appendices reproduce sections of the Roland manuals credited in each reference. The research notes identify their upstream projects and licensing terms. This is an independent project.

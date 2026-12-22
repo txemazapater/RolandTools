@@ -1,0 +1,1276 @@
+﻿Offset_registro_dec;Offset_hex;Bytes;Ruta;Tipo_almacenamiento;Grupo;Fuente_JDTools_0.20;Linea;CC_hipotesis_dec;Nombre_Roland;TX;RX;Evidencia_CC
+0;0x0000;16;SVD.prefix;bytes;Conservar;SVZ.cpp;491;;;;;
+16;0x0010;16;name;char[16];Patch;JD-08.hpp;569;;;;;
+32;0x0020;1;commonPrecomputed.patchCategory;uint8_t;Precalculado;JD-08.hpp;424;;;;;
+33;0x0021;1;commonPrecomputed.unknown1_00;uint8_t;Conservar;JD-08.hpp;425;;;;;
+34;0x0022;1;commonPrecomputed.unknown2_00;uint8_t;Conservar;JD-08.hpp;426;;;;;
+35;0x0023;1;commonPrecomputed.unknown3_00;uint8_t;Conservar;JD-08.hpp;427;;;;;
+36;0x0024;1;commonPrecomputed.patchCommonLevel;uint8_t;Precalculado;JD-08.hpp;428;;;;;
+37;0x0025;1;commonPrecomputed.unknown5_00;uint8_t;Conservar;JD-08.hpp;429;;;;;
+38;0x0026;1;commonPrecomputed.unknown6_00;uint8_t;Conservar;JD-08.hpp;430;;;;;
+39;0x0027;1;commonPrecomputed.unknown7_00;uint8_t;Conservar;JD-08.hpp;431;;;;;
+40;0x0028;1;commonPrecomputed.unknown8_00;uint8_t;Conservar;JD-08.hpp;432;;;;;
+41;0x0029;1;commonPrecomputed.unknown9_00;uint8_t;Conservar;JD-08.hpp;433;;;;;
+42;0x002A;1;commonPrecomputed.unknown10_00;uint8_t;Conservar;JD-08.hpp;434;;;;;
+43;0x002B;1;commonPrecomputed.unknown11_00;uint8_t;Conservar;JD-08.hpp;435;;;;;
+44;0x002C;1;commonPrecomputed.unknown12_00;uint8_t;Conservar;JD-08.hpp;436;;;;;
+45;0x002D;1;commonPrecomputed.unknown13_00;uint8_t;Conservar;JD-08.hpp;437;;;;;
+46;0x002E;1;commonPrecomputed.soloSW;uint8_t;Precalculado;JD-08.hpp;438;;;;;
+47;0x002F;1;commonPrecomputed.soloLegato;uint8_t;Precalculado;JD-08.hpp;439;;;;;
+48;0x0030;1;commonPrecomputed.unknown16_0D;uint8_t;Conservar;JD-08.hpp;440;;;;;
+49;0x0031;1;commonPrecomputed.portamentoSW;uint8_t;Precalculado;JD-08.hpp;441;;;;;
+50;0x0032;1;commonPrecomputed.portamentoMode;uint8_t;Precalculado;JD-08.hpp;442;;;;;
+51;0x0033;1;commonPrecomputed.unknown19_00;uint8_t;Conservar;JD-08.hpp;443;;;;;
+52;0x0034;1;commonPrecomputed.unknown20_00;uint8_t;Conservar;JD-08.hpp;444;;;;;
+53;0x0035;1;commonPrecomputed.unknown21_00;uint8_t;Conservar;JD-08.hpp;445;;;;;
+54;0x0036;2;commonPrecomputed.portamentoTime;uint16le;Precalculado;JD-08.hpp;447;;;;;
+56;0x0038;1;commonPrecomputed.benderRangeUp;uint8_t;Precalculado;JD-08.hpp;449;;;;;
+57;0x0039;1;commonPrecomputed.benderRangeDown;uint8_t;Precalculado;JD-08.hpp;450;;;;;
+58;0x003A;22;commonPrecomputed.unknown;uint8_t[22];Conservar;JD-08.hpp;451;;;;;
+80;0x0050;1;effectsGroupA.mfxType;uint8_t;Patch;JD-08.hpp;457;;;;;
+81;0x0051;1;effectsGroupA.groupAenabled;uint8_t;Patch;JD-08.hpp;458;;;;;
+82;0x0052;1;effectsGroupA.unknown50_7F;uint8_t;Conservar;JD-08.hpp;459;;;;;
+83;0x0053;1;effectsGroupA.unknown51_7F;uint8_t;Conservar;JD-08.hpp;460;;;;;
+84;0x0054;12;effectsGroupA.unknown52;uint8_t[12];Conservar;JD-08.hpp;461;;;;;
+96;0x0060;2;effectsGroupA.groupAsequence;uint16le;Patch;JD-08.hpp;463;;;;;
+98;0x0062;2;effectsGroupA.distortionEnabled;uint16le;Patch;JD-08.hpp;464;;;;;
+100;0x0064;2;effectsGroupA.distortionType;uint16le;Patch;JD-08.hpp;465;;;;;
+102;0x0066;2;effectsGroupA.distortionDrive;uint16le;Patch;JD-08.hpp;466;;;;;
+104;0x0068;2;effectsGroupA.distortionLevel;uint16le;Patch;JD-08.hpp;467;;;;;
+106;0x006A;2;effectsGroupA.phaserEnabled;uint16le;Patch;JD-08.hpp;468;;;;;
+108;0x006C;2;effectsGroupA.phaserManual;uint16le;Patch;JD-08.hpp;469;;;;;
+110;0x006E;2;effectsGroupA.phaserRate;uint16le;Patch;JD-08.hpp;470;;;;;
+112;0x0070;2;effectsGroupA.phaserDepth;uint16le;Patch;JD-08.hpp;471;;;;;
+114;0x0072;2;effectsGroupA.phaserResonance;uint16le;Patch;JD-08.hpp;472;;;;;
+116;0x0074;2;effectsGroupA.phaserMix;uint16le;Patch;JD-08.hpp;473;;;;;
+118;0x0076;2;effectsGroupA.spectrumEnabled;uint16le;Patch;JD-08.hpp;474;;;;;
+120;0x0078;2;effectsGroupA.spectrumBand1;uint16le;Patch;JD-08.hpp;475;;;;;
+122;0x007A;2;effectsGroupA.spectrumBand2;uint16le;Patch;JD-08.hpp;476;;;;;
+124;0x007C;2;effectsGroupA.spectrumBand3;uint16le;Patch;JD-08.hpp;477;;;;;
+126;0x007E;2;effectsGroupA.spectrumBand4;uint16le;Patch;JD-08.hpp;478;;;;;
+128;0x0080;2;effectsGroupA.spectrumBand5;uint16le;Patch;JD-08.hpp;479;;;;;
+130;0x0082;2;effectsGroupA.spectrumBand6;uint16le;Patch;JD-08.hpp;480;;;;;
+132;0x0084;2;effectsGroupA.spectrumBandwidth;uint16le;Patch;JD-08.hpp;481;;;;;
+134;0x0086;2;effectsGroupA.enhancerEnabled;uint16le;Patch;JD-08.hpp;482;;;;;
+136;0x0088;2;effectsGroupA.enhancerSens;uint16le;Patch;JD-08.hpp;483;;;;;
+138;0x008A;2;effectsGroupA.enhancerMix;uint16le;Patch;JD-08.hpp;484;;;;;
+140;0x008C;2;effectsGroupA.panningGroupA;uint16le;Patch;JD-08.hpp;485;;;;;
+142;0x008E;2;effectsGroupA.effectsLevelGroupA;uint16le;Patch;JD-08.hpp;486;;;;;
+144;0x0090;24;tonesPrecomputed.unknown112;uint8_t[24];Conservar;JD-08.hpp;256;;;;;
+168;0x00A8;1;tonesPrecomputed.layer[0].layerEnabled;uint8_t;Precalculado;JD-08.hpp;33;;;;;
+169;0x00A9;1;tonesPrecomputed.layer[0].unknown137_00;uint8_t;Conservar;JD-08.hpp;34;;;;;
+170;0x00AA;1;tonesPrecomputed.layer[0].unknown138_00;uint8_t;Conservar;JD-08.hpp;35;;;;;
+171;0x00AB;1;tonesPrecomputed.layer[0].unknown139_00;uint8_t;Conservar;JD-08.hpp;36;;;;;
+172;0x00AC;1;tonesPrecomputed.layer[0].lowKey;uint8_t;Precalculado;JD-08.hpp;37;;;;;
+173;0x00AD;1;tonesPrecomputed.layer[0].highKey;uint8_t;Precalculado;JD-08.hpp;38;;;;;
+174;0x00AE;1;tonesPrecomputed.layer[0].unknown142_00;uint8_t;Conservar;JD-08.hpp;39;;;;;
+175;0x00AF;1;tonesPrecomputed.layer[0].unknown143_00;uint8_t;Conservar;JD-08.hpp;40;;;;;
+176;0x00B0;1;tonesPrecomputed.layer[0].lowVelocity;uint8_t;Precalculado;JD-08.hpp;41;;;;;
+177;0x00B1;1;tonesPrecomputed.layer[0].highVelocity;uint8_t;Precalculado;JD-08.hpp;42;;;;;
+178;0x00B2;1;tonesPrecomputed.layer[0].unknown146_00;uint8_t;Conservar;JD-08.hpp;43;;;;;
+179;0x00B3;1;tonesPrecomputed.layer[0].unknown147_00;uint8_t;Conservar;JD-08.hpp;44;;;;;
+180;0x00B4;1;tonesPrecomputed.layer[1].layerEnabled;uint8_t;Precalculado;JD-08.hpp;33;;;;;
+181;0x00B5;1;tonesPrecomputed.layer[1].unknown137_00;uint8_t;Conservar;JD-08.hpp;34;;;;;
+182;0x00B6;1;tonesPrecomputed.layer[1].unknown138_00;uint8_t;Conservar;JD-08.hpp;35;;;;;
+183;0x00B7;1;tonesPrecomputed.layer[1].unknown139_00;uint8_t;Conservar;JD-08.hpp;36;;;;;
+184;0x00B8;1;tonesPrecomputed.layer[1].lowKey;uint8_t;Precalculado;JD-08.hpp;37;;;;;
+185;0x00B9;1;tonesPrecomputed.layer[1].highKey;uint8_t;Precalculado;JD-08.hpp;38;;;;;
+186;0x00BA;1;tonesPrecomputed.layer[1].unknown142_00;uint8_t;Conservar;JD-08.hpp;39;;;;;
+187;0x00BB;1;tonesPrecomputed.layer[1].unknown143_00;uint8_t;Conservar;JD-08.hpp;40;;;;;
+188;0x00BC;1;tonesPrecomputed.layer[1].lowVelocity;uint8_t;Precalculado;JD-08.hpp;41;;;;;
+189;0x00BD;1;tonesPrecomputed.layer[1].highVelocity;uint8_t;Precalculado;JD-08.hpp;42;;;;;
+190;0x00BE;1;tonesPrecomputed.layer[1].unknown146_00;uint8_t;Conservar;JD-08.hpp;43;;;;;
+191;0x00BF;1;tonesPrecomputed.layer[1].unknown147_00;uint8_t;Conservar;JD-08.hpp;44;;;;;
+192;0x00C0;1;tonesPrecomputed.layer[2].layerEnabled;uint8_t;Precalculado;JD-08.hpp;33;;;;;
+193;0x00C1;1;tonesPrecomputed.layer[2].unknown137_00;uint8_t;Conservar;JD-08.hpp;34;;;;;
+194;0x00C2;1;tonesPrecomputed.layer[2].unknown138_00;uint8_t;Conservar;JD-08.hpp;35;;;;;
+195;0x00C3;1;tonesPrecomputed.layer[2].unknown139_00;uint8_t;Conservar;JD-08.hpp;36;;;;;
+196;0x00C4;1;tonesPrecomputed.layer[2].lowKey;uint8_t;Precalculado;JD-08.hpp;37;;;;;
+197;0x00C5;1;tonesPrecomputed.layer[2].highKey;uint8_t;Precalculado;JD-08.hpp;38;;;;;
+198;0x00C6;1;tonesPrecomputed.layer[2].unknown142_00;uint8_t;Conservar;JD-08.hpp;39;;;;;
+199;0x00C7;1;tonesPrecomputed.layer[2].unknown143_00;uint8_t;Conservar;JD-08.hpp;40;;;;;
+200;0x00C8;1;tonesPrecomputed.layer[2].lowVelocity;uint8_t;Precalculado;JD-08.hpp;41;;;;;
+201;0x00C9;1;tonesPrecomputed.layer[2].highVelocity;uint8_t;Precalculado;JD-08.hpp;42;;;;;
+202;0x00CA;1;tonesPrecomputed.layer[2].unknown146_00;uint8_t;Conservar;JD-08.hpp;43;;;;;
+203;0x00CB;1;tonesPrecomputed.layer[2].unknown147_00;uint8_t;Conservar;JD-08.hpp;44;;;;;
+204;0x00CC;1;tonesPrecomputed.layer[3].layerEnabled;uint8_t;Precalculado;JD-08.hpp;33;;;;;
+205;0x00CD;1;tonesPrecomputed.layer[3].unknown137_00;uint8_t;Conservar;JD-08.hpp;34;;;;;
+206;0x00CE;1;tonesPrecomputed.layer[3].unknown138_00;uint8_t;Conservar;JD-08.hpp;35;;;;;
+207;0x00CF;1;tonesPrecomputed.layer[3].unknown139_00;uint8_t;Conservar;JD-08.hpp;36;;;;;
+208;0x00D0;1;tonesPrecomputed.layer[3].lowKey;uint8_t;Precalculado;JD-08.hpp;37;;;;;
+209;0x00D1;1;tonesPrecomputed.layer[3].highKey;uint8_t;Precalculado;JD-08.hpp;38;;;;;
+210;0x00D2;1;tonesPrecomputed.layer[3].unknown142_00;uint8_t;Conservar;JD-08.hpp;39;;;;;
+211;0x00D3;1;tonesPrecomputed.layer[3].unknown143_00;uint8_t;Conservar;JD-08.hpp;40;;;;;
+212;0x00D4;1;tonesPrecomputed.layer[3].lowVelocity;uint8_t;Precalculado;JD-08.hpp;41;;;;;
+213;0x00D5;1;tonesPrecomputed.layer[3].highVelocity;uint8_t;Precalculado;JD-08.hpp;42;;;;;
+214;0x00D6;1;tonesPrecomputed.layer[3].unknown146_00;uint8_t;Conservar;JD-08.hpp;43;;;;;
+215;0x00D7;1;tonesPrecomputed.layer[3].unknown147_00;uint8_t;Conservar;JD-08.hpp;44;;;;;
+216;0x00D8;1;tonesPrecomputed.common[0].tvaLevel;uint8_t;Precalculado;JD-08.hpp;68;;;;;
+217;0x00D9;1;tonesPrecomputed.common[0].unknown185_00;uint8_t;Conservar;JD-08.hpp;69;;;;;
+218;0x00DA;1;tonesPrecomputed.common[0].pitchCoarse;uint8_t;Precalculado;JD-08.hpp;70;;;;;
+219;0x00DB;1;tonesPrecomputed.common[0].pitchFine;uint8_t;Precalculado;JD-08.hpp;71;;;;;
+220;0x00DC;2;tonesPrecomputed.common[0].pitchRandom;uint16le;Precalculado;JD-08.hpp;73;;;;;
+222;0x00DE;1;tonesPrecomputed.common[0].unknown190_00;uint8_t;Conservar;JD-08.hpp;75;;;;;
+223;0x00DF;1;tonesPrecomputed.common[0].unknown191_00;uint8_t;Conservar;JD-08.hpp;76;;;;;
+224;0x00E0;1;tonesPrecomputed.common[0].unknown192_00;uint8_t;Conservar;JD-08.hpp;77;;;;;
+225;0x00E1;1;tonesPrecomputed.common[0].unknown193_00;uint8_t;Conservar;JD-08.hpp;78;;;;;
+226;0x00E2;1;tonesPrecomputed.common[0].unknown194_01;uint8_t;Conservar;JD-08.hpp;79;;;;;
+227;0x00E3;1;tonesPrecomputed.common[0].unknown195_00;uint8_t;Conservar;JD-08.hpp;80;;;;;
+228;0x00E4;1;tonesPrecomputed.common[0].unknown196_00;uint8_t;Conservar;JD-08.hpp;81;;;;;
+229;0x00E5;1;tonesPrecomputed.common[0].unknown197_0C;uint8_t;Conservar;JD-08.hpp;82;;;;;
+230;0x00E6;1;tonesPrecomputed.common[0].unknown198_00;uint8_t;Conservar;JD-08.hpp;83;;;;;
+231;0x00E7;1;tonesPrecomputed.common[0].unknown199_00;uint8_t;Conservar;JD-08.hpp;84;;;;;
+232;0x00E8;1;tonesPrecomputed.common[0].unknown200_00;uint8_t;Conservar;JD-08.hpp;85;;;;;
+233;0x00E9;1;tonesPrecomputed.common[0].unknown201_00;uint8_t;Conservar;JD-08.hpp;86;;;;;
+234;0x00EA;1;tonesPrecomputed.common[0].benderSwitch;uint8_t;Precalculado;JD-08.hpp;87;;;;;
+235;0x00EB;1;tonesPrecomputed.common[0].unknown203_01;uint8_t;Conservar;JD-08.hpp;88;;;;;
+236;0x00EC;1;tonesPrecomputed.common[0].holdControl;uint8_t;Precalculado;JD-08.hpp;89;;;;;
+237;0x00ED;1;tonesPrecomputed.common[0].unknown205_00;uint8_t;Conservar;JD-08.hpp;90;;;;;
+238;0x00EE;1;tonesPrecomputed.common[0].unknown206_01;uint8_t;Conservar;JD-08.hpp;91;;;;;
+239;0x00EF;1;tonesPrecomputed.common[0].unknown207_00;uint8_t;Conservar;JD-08.hpp;92;;;;;
+240;0x00F0;1;tonesPrecomputed.common[0].unknown208_FD;uint8_t;Conservar;JD-08.hpp;93;;;;;
+241;0x00F1;1;tonesPrecomputed.common[0].unknown209_2A;uint8_t;Conservar;JD-08.hpp;94;;;;;
+242;0x00F2;1;tonesPrecomputed.common[0].waveformLSB;uint8_t;Precalculado;JD-08.hpp;95;;;;;
+243;0x00F3;1;tonesPrecomputed.common[0].unknown211_00;uint8_t;Conservar;JD-08.hpp;96;;;;;
+244;0x00F4;1;tonesPrecomputed.common[0].unknown212_00;uint8_t;Conservar;JD-08.hpp;97;;;;;
+245;0x00F5;1;tonesPrecomputed.common[0].unknown213_00;uint8_t;Conservar;JD-08.hpp;98;;;;;
+246;0x00F6;1;tonesPrecomputed.common[0].gain;uint8_t;Precalculado;JD-08.hpp;99;;;;;
+247;0x00F7;1;tonesPrecomputed.common[0].unknown215_00;uint8_t;Conservar;JD-08.hpp;100;;;;;
+248;0x00F8;1;tonesPrecomputed.common[0].unknown216_01;uint8_t;Conservar;JD-08.hpp;101;;;;;
+249;0x00F9;1;tonesPrecomputed.common[0].unknown217_00;uint8_t;Conservar;JD-08.hpp;102;;;;;
+250;0x00FA;2;tonesPrecomputed.common[0].pitchKeyFollow;uint16le;Precalculado;JD-08.hpp;104;;;;;
+252;0x00FC;1;tonesPrecomputed.common[0].unknown220_00;uint8_t;Conservar;JD-08.hpp;106;;;;;
+253;0x00FD;1;tonesPrecomputed.common[0].filterType;uint8_t;Precalculado;JD-08.hpp;107;;;;;
+254;0x00FE;1;tonesPrecomputed.common[0].unknown222_00;uint8_t;Conservar;JD-08.hpp;108;;;;;
+255;0x00FF;1;tonesPrecomputed.common[0].unknown223_00;uint8_t;Conservar;JD-08.hpp;109;;;;;
+256;0x0100;2;tonesPrecomputed.common[0].cutoff;uint16le;Precalculado;JD-08.hpp;111;;;;;
+258;0x0102;2;tonesPrecomputed.common[0].filterKeyFollow;uint16le;Precalculado;JD-08.hpp;112;;;;;
+260;0x0104;2;tonesPrecomputed.common[0].velocityCurveTVF;uint16le;Precalculado;JD-08.hpp;113;;;;;
+262;0x0106;2;tonesPrecomputed.common[0].resonance;uint16le;Precalculado;JD-08.hpp;114;;;;;
+264;0x0108;1;tonesPrecomputed.common[0].unknown232_00;uint8_t;Conservar;JD-08.hpp;116;;;;;
+265;0x0109;1;tonesPrecomputed.common[0].tvaBiasLevel;uint8_t;Precalculado;JD-08.hpp;117;;;;;
+266;0x010A;1;tonesPrecomputed.common[0].tvaBiasPoint;uint8_t;Precalculado;JD-08.hpp;118;;;;;
+267;0x010B;1;tonesPrecomputed.common[0].tvaBiasDirection;uint8_t;Precalculado;JD-08.hpp;119;;;;;
+268;0x010C;1;tonesPrecomputed.common[0].velocityCurveTVA;uint8_t;Precalculado;JD-08.hpp;120;;;;;
+269;0x010D;1;tonesPrecomputed.common[0].tvaVelo;uint8_t;Precalculado;JD-08.hpp;121;;;;;
+270;0x010E;1;tonesPrecomputed.common[0].pitchTimeKF;uint8_t;Precalculado;JD-08.hpp;122;;;;;
+271;0x010F;1;tonesPrecomputed.common[0].tvfTimeKF;uint8_t;Precalculado;JD-08.hpp;123;;;;;
+272;0x0110;1;tonesPrecomputed.common[0].tvaTimeKF;uint8_t;Precalculado;JD-08.hpp;124;;;;;
+273;0x0111;1;tonesPrecomputed.common[0].unknown241_0A;uint8_t;Conservar;JD-08.hpp;125;;;;;
+274;0x0112;1;tonesPrecomputed.common[0].unknown242_00;uint8_t;Conservar;JD-08.hpp;126;;;;;
+275;0x0113;1;tonesPrecomputed.common[0].unknown243_00;uint8_t;Conservar;JD-08.hpp;127;;;;;
+276;0x0114;1;tonesPrecomputed.common[0].cs1.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+277;0x0115;1;tonesPrecomputed.common[0].cs1.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+278;0x0116;1;tonesPrecomputed.common[0].cs1.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+279;0x0117;1;tonesPrecomputed.common[0].cs1.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+280;0x0118;1;tonesPrecomputed.common[0].cs1.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+281;0x0119;1;tonesPrecomputed.common[0].cs1.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+282;0x011A;1;tonesPrecomputed.common[0].cs1.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+283;0x011B;1;tonesPrecomputed.common[0].cs1.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+284;0x011C;1;tonesPrecomputed.common[0].cs1.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+285;0x011D;1;tonesPrecomputed.common[0].cs1.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+286;0x011E;1;tonesPrecomputed.common[0].cs1.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+287;0x011F;1;tonesPrecomputed.common[0].cs1.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+288;0x0120;1;tonesPrecomputed.common[0].cs2.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+289;0x0121;1;tonesPrecomputed.common[0].cs2.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+290;0x0122;1;tonesPrecomputed.common[0].cs2.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+291;0x0123;1;tonesPrecomputed.common[0].cs2.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+292;0x0124;1;tonesPrecomputed.common[0].cs2.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+293;0x0125;1;tonesPrecomputed.common[0].cs2.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+294;0x0126;1;tonesPrecomputed.common[0].cs2.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+295;0x0127;1;tonesPrecomputed.common[0].cs2.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+296;0x0128;1;tonesPrecomputed.common[0].cs2.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+297;0x0129;1;tonesPrecomputed.common[0].cs2.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+298;0x012A;1;tonesPrecomputed.common[0].cs2.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+299;0x012B;1;tonesPrecomputed.common[0].cs2.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+300;0x012C;1;tonesPrecomputed.common[0].cs3.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+301;0x012D;1;tonesPrecomputed.common[0].cs3.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+302;0x012E;1;tonesPrecomputed.common[0].cs3.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+303;0x012F;1;tonesPrecomputed.common[0].cs3.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+304;0x0130;1;tonesPrecomputed.common[0].cs3.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+305;0x0131;1;tonesPrecomputed.common[0].cs3.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+306;0x0132;1;tonesPrecomputed.common[0].cs3.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+307;0x0133;1;tonesPrecomputed.common[0].cs3.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+308;0x0134;1;tonesPrecomputed.common[0].cs3.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+309;0x0135;1;tonesPrecomputed.common[0].cs3.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+310;0x0136;1;tonesPrecomputed.common[0].cs3.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+311;0x0137;1;tonesPrecomputed.common[0].cs3.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+312;0x0138;1;tonesPrecomputed.common[0].cs4.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+313;0x0139;1;tonesPrecomputed.common[0].cs4.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+314;0x013A;1;tonesPrecomputed.common[0].cs4.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+315;0x013B;1;tonesPrecomputed.common[0].cs4.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+316;0x013C;1;tonesPrecomputed.common[0].cs4.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+317;0x013D;1;tonesPrecomputed.common[0].cs4.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+318;0x013E;1;tonesPrecomputed.common[0].cs4.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+319;0x013F;1;tonesPrecomputed.common[0].cs4.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+320;0x0140;1;tonesPrecomputed.common[0].cs4.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+321;0x0141;1;tonesPrecomputed.common[0].cs4.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+322;0x0142;1;tonesPrecomputed.common[0].cs4.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+323;0x0143;1;tonesPrecomputed.common[0].cs4.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+324;0x0144;1;tonesPrecomputed.common[0].unknown292_00;uint8_t;Conservar;JD-08.hpp;133;;;;;
+325;0x0145;1;tonesPrecomputed.common[0].unknown293_64;uint8_t;Conservar;JD-08.hpp;134;;;;;
+326;0x0146;1;tonesPrecomputed.common[0].unknown294_00;uint8_t;Conservar;JD-08.hpp;135;;;;;
+327;0x0147;1;tonesPrecomputed.common[0].unknown295_00;uint8_t;Conservar;JD-08.hpp;136;;;;;
+328;0x0148;1;tonesPrecomputed.common[0].unknown296_00;uint8_t;Conservar;JD-08.hpp;137;;;;;
+329;0x0149;1;tonesPrecomputed.common[0].unknown297_00;uint8_t;Conservar;JD-08.hpp;138;;;;;
+330;0x014A;1;tonesPrecomputed.common[0].unknown298_00;uint8_t;Conservar;JD-08.hpp;139;;;;;
+331;0x014B;1;tonesPrecomputed.common[0].unknown299_00;uint8_t;Conservar;JD-08.hpp;140;;;;;
+332;0x014C;1;tonesPrecomputed.common[0].unknown300_00;uint8_t;Conservar;JD-08.hpp;141;;;;;
+333;0x014D;1;tonesPrecomputed.common[0].unknown301_00;uint8_t;Conservar;JD-08.hpp;142;;;;;
+334;0x014E;1;tonesPrecomputed.common[0].unknown302_00;uint8_t;Conservar;JD-08.hpp;143;;;;;
+335;0x014F;1;tonesPrecomputed.common[0].unknown303_00;uint8_t;Conservar;JD-08.hpp;144;;;;;
+336;0x0150;1;tonesPrecomputed.common[0].unknown304_00;uint8_t;Conservar;JD-08.hpp;145;;;;;
+337;0x0151;1;tonesPrecomputed.common[0].unknown305_00;uint8_t;Conservar;JD-08.hpp;146;;;;;
+338;0x0152;1;tonesPrecomputed.common[0].unknown306_00;uint8_t;Conservar;JD-08.hpp;147;;;;;
+339;0x0153;1;tonesPrecomputed.common[0].unknown307_00;uint8_t;Conservar;JD-08.hpp;148;;;;;
+340;0x0154;1;tonesPrecomputed.common[1].tvaLevel;uint8_t;Precalculado;JD-08.hpp;68;;;;;
+341;0x0155;1;tonesPrecomputed.common[1].unknown185_00;uint8_t;Conservar;JD-08.hpp;69;;;;;
+342;0x0156;1;tonesPrecomputed.common[1].pitchCoarse;uint8_t;Precalculado;JD-08.hpp;70;;;;;
+343;0x0157;1;tonesPrecomputed.common[1].pitchFine;uint8_t;Precalculado;JD-08.hpp;71;;;;;
+344;0x0158;2;tonesPrecomputed.common[1].pitchRandom;uint16le;Precalculado;JD-08.hpp;73;;;;;
+346;0x015A;1;tonesPrecomputed.common[1].unknown190_00;uint8_t;Conservar;JD-08.hpp;75;;;;;
+347;0x015B;1;tonesPrecomputed.common[1].unknown191_00;uint8_t;Conservar;JD-08.hpp;76;;;;;
+348;0x015C;1;tonesPrecomputed.common[1].unknown192_00;uint8_t;Conservar;JD-08.hpp;77;;;;;
+349;0x015D;1;tonesPrecomputed.common[1].unknown193_00;uint8_t;Conservar;JD-08.hpp;78;;;;;
+350;0x015E;1;tonesPrecomputed.common[1].unknown194_01;uint8_t;Conservar;JD-08.hpp;79;;;;;
+351;0x015F;1;tonesPrecomputed.common[1].unknown195_00;uint8_t;Conservar;JD-08.hpp;80;;;;;
+352;0x0160;1;tonesPrecomputed.common[1].unknown196_00;uint8_t;Conservar;JD-08.hpp;81;;;;;
+353;0x0161;1;tonesPrecomputed.common[1].unknown197_0C;uint8_t;Conservar;JD-08.hpp;82;;;;;
+354;0x0162;1;tonesPrecomputed.common[1].unknown198_00;uint8_t;Conservar;JD-08.hpp;83;;;;;
+355;0x0163;1;tonesPrecomputed.common[1].unknown199_00;uint8_t;Conservar;JD-08.hpp;84;;;;;
+356;0x0164;1;tonesPrecomputed.common[1].unknown200_00;uint8_t;Conservar;JD-08.hpp;85;;;;;
+357;0x0165;1;tonesPrecomputed.common[1].unknown201_00;uint8_t;Conservar;JD-08.hpp;86;;;;;
+358;0x0166;1;tonesPrecomputed.common[1].benderSwitch;uint8_t;Precalculado;JD-08.hpp;87;;;;;
+359;0x0167;1;tonesPrecomputed.common[1].unknown203_01;uint8_t;Conservar;JD-08.hpp;88;;;;;
+360;0x0168;1;tonesPrecomputed.common[1].holdControl;uint8_t;Precalculado;JD-08.hpp;89;;;;;
+361;0x0169;1;tonesPrecomputed.common[1].unknown205_00;uint8_t;Conservar;JD-08.hpp;90;;;;;
+362;0x016A;1;tonesPrecomputed.common[1].unknown206_01;uint8_t;Conservar;JD-08.hpp;91;;;;;
+363;0x016B;1;tonesPrecomputed.common[1].unknown207_00;uint8_t;Conservar;JD-08.hpp;92;;;;;
+364;0x016C;1;tonesPrecomputed.common[1].unknown208_FD;uint8_t;Conservar;JD-08.hpp;93;;;;;
+365;0x016D;1;tonesPrecomputed.common[1].unknown209_2A;uint8_t;Conservar;JD-08.hpp;94;;;;;
+366;0x016E;1;tonesPrecomputed.common[1].waveformLSB;uint8_t;Precalculado;JD-08.hpp;95;;;;;
+367;0x016F;1;tonesPrecomputed.common[1].unknown211_00;uint8_t;Conservar;JD-08.hpp;96;;;;;
+368;0x0170;1;tonesPrecomputed.common[1].unknown212_00;uint8_t;Conservar;JD-08.hpp;97;;;;;
+369;0x0171;1;tonesPrecomputed.common[1].unknown213_00;uint8_t;Conservar;JD-08.hpp;98;;;;;
+370;0x0172;1;tonesPrecomputed.common[1].gain;uint8_t;Precalculado;JD-08.hpp;99;;;;;
+371;0x0173;1;tonesPrecomputed.common[1].unknown215_00;uint8_t;Conservar;JD-08.hpp;100;;;;;
+372;0x0174;1;tonesPrecomputed.common[1].unknown216_01;uint8_t;Conservar;JD-08.hpp;101;;;;;
+373;0x0175;1;tonesPrecomputed.common[1].unknown217_00;uint8_t;Conservar;JD-08.hpp;102;;;;;
+374;0x0176;2;tonesPrecomputed.common[1].pitchKeyFollow;uint16le;Precalculado;JD-08.hpp;104;;;;;
+376;0x0178;1;tonesPrecomputed.common[1].unknown220_00;uint8_t;Conservar;JD-08.hpp;106;;;;;
+377;0x0179;1;tonesPrecomputed.common[1].filterType;uint8_t;Precalculado;JD-08.hpp;107;;;;;
+378;0x017A;1;tonesPrecomputed.common[1].unknown222_00;uint8_t;Conservar;JD-08.hpp;108;;;;;
+379;0x017B;1;tonesPrecomputed.common[1].unknown223_00;uint8_t;Conservar;JD-08.hpp;109;;;;;
+380;0x017C;2;tonesPrecomputed.common[1].cutoff;uint16le;Precalculado;JD-08.hpp;111;;;;;
+382;0x017E;2;tonesPrecomputed.common[1].filterKeyFollow;uint16le;Precalculado;JD-08.hpp;112;;;;;
+384;0x0180;2;tonesPrecomputed.common[1].velocityCurveTVF;uint16le;Precalculado;JD-08.hpp;113;;;;;
+386;0x0182;2;tonesPrecomputed.common[1].resonance;uint16le;Precalculado;JD-08.hpp;114;;;;;
+388;0x0184;1;tonesPrecomputed.common[1].unknown232_00;uint8_t;Conservar;JD-08.hpp;116;;;;;
+389;0x0185;1;tonesPrecomputed.common[1].tvaBiasLevel;uint8_t;Precalculado;JD-08.hpp;117;;;;;
+390;0x0186;1;tonesPrecomputed.common[1].tvaBiasPoint;uint8_t;Precalculado;JD-08.hpp;118;;;;;
+391;0x0187;1;tonesPrecomputed.common[1].tvaBiasDirection;uint8_t;Precalculado;JD-08.hpp;119;;;;;
+392;0x0188;1;tonesPrecomputed.common[1].velocityCurveTVA;uint8_t;Precalculado;JD-08.hpp;120;;;;;
+393;0x0189;1;tonesPrecomputed.common[1].tvaVelo;uint8_t;Precalculado;JD-08.hpp;121;;;;;
+394;0x018A;1;tonesPrecomputed.common[1].pitchTimeKF;uint8_t;Precalculado;JD-08.hpp;122;;;;;
+395;0x018B;1;tonesPrecomputed.common[1].tvfTimeKF;uint8_t;Precalculado;JD-08.hpp;123;;;;;
+396;0x018C;1;tonesPrecomputed.common[1].tvaTimeKF;uint8_t;Precalculado;JD-08.hpp;124;;;;;
+397;0x018D;1;tonesPrecomputed.common[1].unknown241_0A;uint8_t;Conservar;JD-08.hpp;125;;;;;
+398;0x018E;1;tonesPrecomputed.common[1].unknown242_00;uint8_t;Conservar;JD-08.hpp;126;;;;;
+399;0x018F;1;tonesPrecomputed.common[1].unknown243_00;uint8_t;Conservar;JD-08.hpp;127;;;;;
+400;0x0190;1;tonesPrecomputed.common[1].cs1.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+401;0x0191;1;tonesPrecomputed.common[1].cs1.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+402;0x0192;1;tonesPrecomputed.common[1].cs1.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+403;0x0193;1;tonesPrecomputed.common[1].cs1.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+404;0x0194;1;tonesPrecomputed.common[1].cs1.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+405;0x0195;1;tonesPrecomputed.common[1].cs1.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+406;0x0196;1;tonesPrecomputed.common[1].cs1.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+407;0x0197;1;tonesPrecomputed.common[1].cs1.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+408;0x0198;1;tonesPrecomputed.common[1].cs1.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+409;0x0199;1;tonesPrecomputed.common[1].cs1.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+410;0x019A;1;tonesPrecomputed.common[1].cs1.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+411;0x019B;1;tonesPrecomputed.common[1].cs1.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+412;0x019C;1;tonesPrecomputed.common[1].cs2.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+413;0x019D;1;tonesPrecomputed.common[1].cs2.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+414;0x019E;1;tonesPrecomputed.common[1].cs2.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+415;0x019F;1;tonesPrecomputed.common[1].cs2.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+416;0x01A0;1;tonesPrecomputed.common[1].cs2.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+417;0x01A1;1;tonesPrecomputed.common[1].cs2.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+418;0x01A2;1;tonesPrecomputed.common[1].cs2.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+419;0x01A3;1;tonesPrecomputed.common[1].cs2.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+420;0x01A4;1;tonesPrecomputed.common[1].cs2.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+421;0x01A5;1;tonesPrecomputed.common[1].cs2.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+422;0x01A6;1;tonesPrecomputed.common[1].cs2.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+423;0x01A7;1;tonesPrecomputed.common[1].cs2.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+424;0x01A8;1;tonesPrecomputed.common[1].cs3.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+425;0x01A9;1;tonesPrecomputed.common[1].cs3.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+426;0x01AA;1;tonesPrecomputed.common[1].cs3.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+427;0x01AB;1;tonesPrecomputed.common[1].cs3.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+428;0x01AC;1;tonesPrecomputed.common[1].cs3.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+429;0x01AD;1;tonesPrecomputed.common[1].cs3.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+430;0x01AE;1;tonesPrecomputed.common[1].cs3.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+431;0x01AF;1;tonesPrecomputed.common[1].cs3.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+432;0x01B0;1;tonesPrecomputed.common[1].cs3.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+433;0x01B1;1;tonesPrecomputed.common[1].cs3.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+434;0x01B2;1;tonesPrecomputed.common[1].cs3.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+435;0x01B3;1;tonesPrecomputed.common[1].cs3.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+436;0x01B4;1;tonesPrecomputed.common[1].cs4.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+437;0x01B5;1;tonesPrecomputed.common[1].cs4.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+438;0x01B6;1;tonesPrecomputed.common[1].cs4.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+439;0x01B7;1;tonesPrecomputed.common[1].cs4.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+440;0x01B8;1;tonesPrecomputed.common[1].cs4.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+441;0x01B9;1;tonesPrecomputed.common[1].cs4.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+442;0x01BA;1;tonesPrecomputed.common[1].cs4.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+443;0x01BB;1;tonesPrecomputed.common[1].cs4.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+444;0x01BC;1;tonesPrecomputed.common[1].cs4.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+445;0x01BD;1;tonesPrecomputed.common[1].cs4.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+446;0x01BE;1;tonesPrecomputed.common[1].cs4.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+447;0x01BF;1;tonesPrecomputed.common[1].cs4.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+448;0x01C0;1;tonesPrecomputed.common[1].unknown292_00;uint8_t;Conservar;JD-08.hpp;133;;;;;
+449;0x01C1;1;tonesPrecomputed.common[1].unknown293_64;uint8_t;Conservar;JD-08.hpp;134;;;;;
+450;0x01C2;1;tonesPrecomputed.common[1].unknown294_00;uint8_t;Conservar;JD-08.hpp;135;;;;;
+451;0x01C3;1;tonesPrecomputed.common[1].unknown295_00;uint8_t;Conservar;JD-08.hpp;136;;;;;
+452;0x01C4;1;tonesPrecomputed.common[1].unknown296_00;uint8_t;Conservar;JD-08.hpp;137;;;;;
+453;0x01C5;1;tonesPrecomputed.common[1].unknown297_00;uint8_t;Conservar;JD-08.hpp;138;;;;;
+454;0x01C6;1;tonesPrecomputed.common[1].unknown298_00;uint8_t;Conservar;JD-08.hpp;139;;;;;
+455;0x01C7;1;tonesPrecomputed.common[1].unknown299_00;uint8_t;Conservar;JD-08.hpp;140;;;;;
+456;0x01C8;1;tonesPrecomputed.common[1].unknown300_00;uint8_t;Conservar;JD-08.hpp;141;;;;;
+457;0x01C9;1;tonesPrecomputed.common[1].unknown301_00;uint8_t;Conservar;JD-08.hpp;142;;;;;
+458;0x01CA;1;tonesPrecomputed.common[1].unknown302_00;uint8_t;Conservar;JD-08.hpp;143;;;;;
+459;0x01CB;1;tonesPrecomputed.common[1].unknown303_00;uint8_t;Conservar;JD-08.hpp;144;;;;;
+460;0x01CC;1;tonesPrecomputed.common[1].unknown304_00;uint8_t;Conservar;JD-08.hpp;145;;;;;
+461;0x01CD;1;tonesPrecomputed.common[1].unknown305_00;uint8_t;Conservar;JD-08.hpp;146;;;;;
+462;0x01CE;1;tonesPrecomputed.common[1].unknown306_00;uint8_t;Conservar;JD-08.hpp;147;;;;;
+463;0x01CF;1;tonesPrecomputed.common[1].unknown307_00;uint8_t;Conservar;JD-08.hpp;148;;;;;
+464;0x01D0;1;tonesPrecomputed.common[2].tvaLevel;uint8_t;Precalculado;JD-08.hpp;68;;;;;
+465;0x01D1;1;tonesPrecomputed.common[2].unknown185_00;uint8_t;Conservar;JD-08.hpp;69;;;;;
+466;0x01D2;1;tonesPrecomputed.common[2].pitchCoarse;uint8_t;Precalculado;JD-08.hpp;70;;;;;
+467;0x01D3;1;tonesPrecomputed.common[2].pitchFine;uint8_t;Precalculado;JD-08.hpp;71;;;;;
+468;0x01D4;2;tonesPrecomputed.common[2].pitchRandom;uint16le;Precalculado;JD-08.hpp;73;;;;;
+470;0x01D6;1;tonesPrecomputed.common[2].unknown190_00;uint8_t;Conservar;JD-08.hpp;75;;;;;
+471;0x01D7;1;tonesPrecomputed.common[2].unknown191_00;uint8_t;Conservar;JD-08.hpp;76;;;;;
+472;0x01D8;1;tonesPrecomputed.common[2].unknown192_00;uint8_t;Conservar;JD-08.hpp;77;;;;;
+473;0x01D9;1;tonesPrecomputed.common[2].unknown193_00;uint8_t;Conservar;JD-08.hpp;78;;;;;
+474;0x01DA;1;tonesPrecomputed.common[2].unknown194_01;uint8_t;Conservar;JD-08.hpp;79;;;;;
+475;0x01DB;1;tonesPrecomputed.common[2].unknown195_00;uint8_t;Conservar;JD-08.hpp;80;;;;;
+476;0x01DC;1;tonesPrecomputed.common[2].unknown196_00;uint8_t;Conservar;JD-08.hpp;81;;;;;
+477;0x01DD;1;tonesPrecomputed.common[2].unknown197_0C;uint8_t;Conservar;JD-08.hpp;82;;;;;
+478;0x01DE;1;tonesPrecomputed.common[2].unknown198_00;uint8_t;Conservar;JD-08.hpp;83;;;;;
+479;0x01DF;1;tonesPrecomputed.common[2].unknown199_00;uint8_t;Conservar;JD-08.hpp;84;;;;;
+480;0x01E0;1;tonesPrecomputed.common[2].unknown200_00;uint8_t;Conservar;JD-08.hpp;85;;;;;
+481;0x01E1;1;tonesPrecomputed.common[2].unknown201_00;uint8_t;Conservar;JD-08.hpp;86;;;;;
+482;0x01E2;1;tonesPrecomputed.common[2].benderSwitch;uint8_t;Precalculado;JD-08.hpp;87;;;;;
+483;0x01E3;1;tonesPrecomputed.common[2].unknown203_01;uint8_t;Conservar;JD-08.hpp;88;;;;;
+484;0x01E4;1;tonesPrecomputed.common[2].holdControl;uint8_t;Precalculado;JD-08.hpp;89;;;;;
+485;0x01E5;1;tonesPrecomputed.common[2].unknown205_00;uint8_t;Conservar;JD-08.hpp;90;;;;;
+486;0x01E6;1;tonesPrecomputed.common[2].unknown206_01;uint8_t;Conservar;JD-08.hpp;91;;;;;
+487;0x01E7;1;tonesPrecomputed.common[2].unknown207_00;uint8_t;Conservar;JD-08.hpp;92;;;;;
+488;0x01E8;1;tonesPrecomputed.common[2].unknown208_FD;uint8_t;Conservar;JD-08.hpp;93;;;;;
+489;0x01E9;1;tonesPrecomputed.common[2].unknown209_2A;uint8_t;Conservar;JD-08.hpp;94;;;;;
+490;0x01EA;1;tonesPrecomputed.common[2].waveformLSB;uint8_t;Precalculado;JD-08.hpp;95;;;;;
+491;0x01EB;1;tonesPrecomputed.common[2].unknown211_00;uint8_t;Conservar;JD-08.hpp;96;;;;;
+492;0x01EC;1;tonesPrecomputed.common[2].unknown212_00;uint8_t;Conservar;JD-08.hpp;97;;;;;
+493;0x01ED;1;tonesPrecomputed.common[2].unknown213_00;uint8_t;Conservar;JD-08.hpp;98;;;;;
+494;0x01EE;1;tonesPrecomputed.common[2].gain;uint8_t;Precalculado;JD-08.hpp;99;;;;;
+495;0x01EF;1;tonesPrecomputed.common[2].unknown215_00;uint8_t;Conservar;JD-08.hpp;100;;;;;
+496;0x01F0;1;tonesPrecomputed.common[2].unknown216_01;uint8_t;Conservar;JD-08.hpp;101;;;;;
+497;0x01F1;1;tonesPrecomputed.common[2].unknown217_00;uint8_t;Conservar;JD-08.hpp;102;;;;;
+498;0x01F2;2;tonesPrecomputed.common[2].pitchKeyFollow;uint16le;Precalculado;JD-08.hpp;104;;;;;
+500;0x01F4;1;tonesPrecomputed.common[2].unknown220_00;uint8_t;Conservar;JD-08.hpp;106;;;;;
+501;0x01F5;1;tonesPrecomputed.common[2].filterType;uint8_t;Precalculado;JD-08.hpp;107;;;;;
+502;0x01F6;1;tonesPrecomputed.common[2].unknown222_00;uint8_t;Conservar;JD-08.hpp;108;;;;;
+503;0x01F7;1;tonesPrecomputed.common[2].unknown223_00;uint8_t;Conservar;JD-08.hpp;109;;;;;
+504;0x01F8;2;tonesPrecomputed.common[2].cutoff;uint16le;Precalculado;JD-08.hpp;111;;;;;
+506;0x01FA;2;tonesPrecomputed.common[2].filterKeyFollow;uint16le;Precalculado;JD-08.hpp;112;;;;;
+508;0x01FC;2;tonesPrecomputed.common[2].velocityCurveTVF;uint16le;Precalculado;JD-08.hpp;113;;;;;
+510;0x01FE;2;tonesPrecomputed.common[2].resonance;uint16le;Precalculado;JD-08.hpp;114;;;;;
+512;0x0200;1;tonesPrecomputed.common[2].unknown232_00;uint8_t;Conservar;JD-08.hpp;116;;;;;
+513;0x0201;1;tonesPrecomputed.common[2].tvaBiasLevel;uint8_t;Precalculado;JD-08.hpp;117;;;;;
+514;0x0202;1;tonesPrecomputed.common[2].tvaBiasPoint;uint8_t;Precalculado;JD-08.hpp;118;;;;;
+515;0x0203;1;tonesPrecomputed.common[2].tvaBiasDirection;uint8_t;Precalculado;JD-08.hpp;119;;;;;
+516;0x0204;1;tonesPrecomputed.common[2].velocityCurveTVA;uint8_t;Precalculado;JD-08.hpp;120;;;;;
+517;0x0205;1;tonesPrecomputed.common[2].tvaVelo;uint8_t;Precalculado;JD-08.hpp;121;;;;;
+518;0x0206;1;tonesPrecomputed.common[2].pitchTimeKF;uint8_t;Precalculado;JD-08.hpp;122;;;;;
+519;0x0207;1;tonesPrecomputed.common[2].tvfTimeKF;uint8_t;Precalculado;JD-08.hpp;123;;;;;
+520;0x0208;1;tonesPrecomputed.common[2].tvaTimeKF;uint8_t;Precalculado;JD-08.hpp;124;;;;;
+521;0x0209;1;tonesPrecomputed.common[2].unknown241_0A;uint8_t;Conservar;JD-08.hpp;125;;;;;
+522;0x020A;1;tonesPrecomputed.common[2].unknown242_00;uint8_t;Conservar;JD-08.hpp;126;;;;;
+523;0x020B;1;tonesPrecomputed.common[2].unknown243_00;uint8_t;Conservar;JD-08.hpp;127;;;;;
+524;0x020C;1;tonesPrecomputed.common[2].cs1.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+525;0x020D;1;tonesPrecomputed.common[2].cs1.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+526;0x020E;1;tonesPrecomputed.common[2].cs1.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+527;0x020F;1;tonesPrecomputed.common[2].cs1.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+528;0x0210;1;tonesPrecomputed.common[2].cs1.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+529;0x0211;1;tonesPrecomputed.common[2].cs1.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+530;0x0212;1;tonesPrecomputed.common[2].cs1.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+531;0x0213;1;tonesPrecomputed.common[2].cs1.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+532;0x0214;1;tonesPrecomputed.common[2].cs1.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+533;0x0215;1;tonesPrecomputed.common[2].cs1.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+534;0x0216;1;tonesPrecomputed.common[2].cs1.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+535;0x0217;1;tonesPrecomputed.common[2].cs1.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+536;0x0218;1;tonesPrecomputed.common[2].cs2.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+537;0x0219;1;tonesPrecomputed.common[2].cs2.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+538;0x021A;1;tonesPrecomputed.common[2].cs2.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+539;0x021B;1;tonesPrecomputed.common[2].cs2.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+540;0x021C;1;tonesPrecomputed.common[2].cs2.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+541;0x021D;1;tonesPrecomputed.common[2].cs2.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+542;0x021E;1;tonesPrecomputed.common[2].cs2.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+543;0x021F;1;tonesPrecomputed.common[2].cs2.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+544;0x0220;1;tonesPrecomputed.common[2].cs2.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+545;0x0221;1;tonesPrecomputed.common[2].cs2.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+546;0x0222;1;tonesPrecomputed.common[2].cs2.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+547;0x0223;1;tonesPrecomputed.common[2].cs2.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+548;0x0224;1;tonesPrecomputed.common[2].cs3.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+549;0x0225;1;tonesPrecomputed.common[2].cs3.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+550;0x0226;1;tonesPrecomputed.common[2].cs3.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+551;0x0227;1;tonesPrecomputed.common[2].cs3.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+552;0x0228;1;tonesPrecomputed.common[2].cs3.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+553;0x0229;1;tonesPrecomputed.common[2].cs3.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+554;0x022A;1;tonesPrecomputed.common[2].cs3.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+555;0x022B;1;tonesPrecomputed.common[2].cs3.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+556;0x022C;1;tonesPrecomputed.common[2].cs3.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+557;0x022D;1;tonesPrecomputed.common[2].cs3.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+558;0x022E;1;tonesPrecomputed.common[2].cs3.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+559;0x022F;1;tonesPrecomputed.common[2].cs3.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+560;0x0230;1;tonesPrecomputed.common[2].cs4.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+561;0x0231;1;tonesPrecomputed.common[2].cs4.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+562;0x0232;1;tonesPrecomputed.common[2].cs4.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+563;0x0233;1;tonesPrecomputed.common[2].cs4.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+564;0x0234;1;tonesPrecomputed.common[2].cs4.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+565;0x0235;1;tonesPrecomputed.common[2].cs4.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+566;0x0236;1;tonesPrecomputed.common[2].cs4.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+567;0x0237;1;tonesPrecomputed.common[2].cs4.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+568;0x0238;1;tonesPrecomputed.common[2].cs4.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+569;0x0239;1;tonesPrecomputed.common[2].cs4.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+570;0x023A;1;tonesPrecomputed.common[2].cs4.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+571;0x023B;1;tonesPrecomputed.common[2].cs4.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+572;0x023C;1;tonesPrecomputed.common[2].unknown292_00;uint8_t;Conservar;JD-08.hpp;133;;;;;
+573;0x023D;1;tonesPrecomputed.common[2].unknown293_64;uint8_t;Conservar;JD-08.hpp;134;;;;;
+574;0x023E;1;tonesPrecomputed.common[2].unknown294_00;uint8_t;Conservar;JD-08.hpp;135;;;;;
+575;0x023F;1;tonesPrecomputed.common[2].unknown295_00;uint8_t;Conservar;JD-08.hpp;136;;;;;
+576;0x0240;1;tonesPrecomputed.common[2].unknown296_00;uint8_t;Conservar;JD-08.hpp;137;;;;;
+577;0x0241;1;tonesPrecomputed.common[2].unknown297_00;uint8_t;Conservar;JD-08.hpp;138;;;;;
+578;0x0242;1;tonesPrecomputed.common[2].unknown298_00;uint8_t;Conservar;JD-08.hpp;139;;;;;
+579;0x0243;1;tonesPrecomputed.common[2].unknown299_00;uint8_t;Conservar;JD-08.hpp;140;;;;;
+580;0x0244;1;tonesPrecomputed.common[2].unknown300_00;uint8_t;Conservar;JD-08.hpp;141;;;;;
+581;0x0245;1;tonesPrecomputed.common[2].unknown301_00;uint8_t;Conservar;JD-08.hpp;142;;;;;
+582;0x0246;1;tonesPrecomputed.common[2].unknown302_00;uint8_t;Conservar;JD-08.hpp;143;;;;;
+583;0x0247;1;tonesPrecomputed.common[2].unknown303_00;uint8_t;Conservar;JD-08.hpp;144;;;;;
+584;0x0248;1;tonesPrecomputed.common[2].unknown304_00;uint8_t;Conservar;JD-08.hpp;145;;;;;
+585;0x0249;1;tonesPrecomputed.common[2].unknown305_00;uint8_t;Conservar;JD-08.hpp;146;;;;;
+586;0x024A;1;tonesPrecomputed.common[2].unknown306_00;uint8_t;Conservar;JD-08.hpp;147;;;;;
+587;0x024B;1;tonesPrecomputed.common[2].unknown307_00;uint8_t;Conservar;JD-08.hpp;148;;;;;
+588;0x024C;1;tonesPrecomputed.common[3].tvaLevel;uint8_t;Precalculado;JD-08.hpp;68;;;;;
+589;0x024D;1;tonesPrecomputed.common[3].unknown185_00;uint8_t;Conservar;JD-08.hpp;69;;;;;
+590;0x024E;1;tonesPrecomputed.common[3].pitchCoarse;uint8_t;Precalculado;JD-08.hpp;70;;;;;
+591;0x024F;1;tonesPrecomputed.common[3].pitchFine;uint8_t;Precalculado;JD-08.hpp;71;;;;;
+592;0x0250;2;tonesPrecomputed.common[3].pitchRandom;uint16le;Precalculado;JD-08.hpp;73;;;;;
+594;0x0252;1;tonesPrecomputed.common[3].unknown190_00;uint8_t;Conservar;JD-08.hpp;75;;;;;
+595;0x0253;1;tonesPrecomputed.common[3].unknown191_00;uint8_t;Conservar;JD-08.hpp;76;;;;;
+596;0x0254;1;tonesPrecomputed.common[3].unknown192_00;uint8_t;Conservar;JD-08.hpp;77;;;;;
+597;0x0255;1;tonesPrecomputed.common[3].unknown193_00;uint8_t;Conservar;JD-08.hpp;78;;;;;
+598;0x0256;1;tonesPrecomputed.common[3].unknown194_01;uint8_t;Conservar;JD-08.hpp;79;;;;;
+599;0x0257;1;tonesPrecomputed.common[3].unknown195_00;uint8_t;Conservar;JD-08.hpp;80;;;;;
+600;0x0258;1;tonesPrecomputed.common[3].unknown196_00;uint8_t;Conservar;JD-08.hpp;81;;;;;
+601;0x0259;1;tonesPrecomputed.common[3].unknown197_0C;uint8_t;Conservar;JD-08.hpp;82;;;;;
+602;0x025A;1;tonesPrecomputed.common[3].unknown198_00;uint8_t;Conservar;JD-08.hpp;83;;;;;
+603;0x025B;1;tonesPrecomputed.common[3].unknown199_00;uint8_t;Conservar;JD-08.hpp;84;;;;;
+604;0x025C;1;tonesPrecomputed.common[3].unknown200_00;uint8_t;Conservar;JD-08.hpp;85;;;;;
+605;0x025D;1;tonesPrecomputed.common[3].unknown201_00;uint8_t;Conservar;JD-08.hpp;86;;;;;
+606;0x025E;1;tonesPrecomputed.common[3].benderSwitch;uint8_t;Precalculado;JD-08.hpp;87;;;;;
+607;0x025F;1;tonesPrecomputed.common[3].unknown203_01;uint8_t;Conservar;JD-08.hpp;88;;;;;
+608;0x0260;1;tonesPrecomputed.common[3].holdControl;uint8_t;Precalculado;JD-08.hpp;89;;;;;
+609;0x0261;1;tonesPrecomputed.common[3].unknown205_00;uint8_t;Conservar;JD-08.hpp;90;;;;;
+610;0x0262;1;tonesPrecomputed.common[3].unknown206_01;uint8_t;Conservar;JD-08.hpp;91;;;;;
+611;0x0263;1;tonesPrecomputed.common[3].unknown207_00;uint8_t;Conservar;JD-08.hpp;92;;;;;
+612;0x0264;1;tonesPrecomputed.common[3].unknown208_FD;uint8_t;Conservar;JD-08.hpp;93;;;;;
+613;0x0265;1;tonesPrecomputed.common[3].unknown209_2A;uint8_t;Conservar;JD-08.hpp;94;;;;;
+614;0x0266;1;tonesPrecomputed.common[3].waveformLSB;uint8_t;Precalculado;JD-08.hpp;95;;;;;
+615;0x0267;1;tonesPrecomputed.common[3].unknown211_00;uint8_t;Conservar;JD-08.hpp;96;;;;;
+616;0x0268;1;tonesPrecomputed.common[3].unknown212_00;uint8_t;Conservar;JD-08.hpp;97;;;;;
+617;0x0269;1;tonesPrecomputed.common[3].unknown213_00;uint8_t;Conservar;JD-08.hpp;98;;;;;
+618;0x026A;1;tonesPrecomputed.common[3].gain;uint8_t;Precalculado;JD-08.hpp;99;;;;;
+619;0x026B;1;tonesPrecomputed.common[3].unknown215_00;uint8_t;Conservar;JD-08.hpp;100;;;;;
+620;0x026C;1;tonesPrecomputed.common[3].unknown216_01;uint8_t;Conservar;JD-08.hpp;101;;;;;
+621;0x026D;1;tonesPrecomputed.common[3].unknown217_00;uint8_t;Conservar;JD-08.hpp;102;;;;;
+622;0x026E;2;tonesPrecomputed.common[3].pitchKeyFollow;uint16le;Precalculado;JD-08.hpp;104;;;;;
+624;0x0270;1;tonesPrecomputed.common[3].unknown220_00;uint8_t;Conservar;JD-08.hpp;106;;;;;
+625;0x0271;1;tonesPrecomputed.common[3].filterType;uint8_t;Precalculado;JD-08.hpp;107;;;;;
+626;0x0272;1;tonesPrecomputed.common[3].unknown222_00;uint8_t;Conservar;JD-08.hpp;108;;;;;
+627;0x0273;1;tonesPrecomputed.common[3].unknown223_00;uint8_t;Conservar;JD-08.hpp;109;;;;;
+628;0x0274;2;tonesPrecomputed.common[3].cutoff;uint16le;Precalculado;JD-08.hpp;111;;;;;
+630;0x0276;2;tonesPrecomputed.common[3].filterKeyFollow;uint16le;Precalculado;JD-08.hpp;112;;;;;
+632;0x0278;2;tonesPrecomputed.common[3].velocityCurveTVF;uint16le;Precalculado;JD-08.hpp;113;;;;;
+634;0x027A;2;tonesPrecomputed.common[3].resonance;uint16le;Precalculado;JD-08.hpp;114;;;;;
+636;0x027C;1;tonesPrecomputed.common[3].unknown232_00;uint8_t;Conservar;JD-08.hpp;116;;;;;
+637;0x027D;1;tonesPrecomputed.common[3].tvaBiasLevel;uint8_t;Precalculado;JD-08.hpp;117;;;;;
+638;0x027E;1;tonesPrecomputed.common[3].tvaBiasPoint;uint8_t;Precalculado;JD-08.hpp;118;;;;;
+639;0x027F;1;tonesPrecomputed.common[3].tvaBiasDirection;uint8_t;Precalculado;JD-08.hpp;119;;;;;
+640;0x0280;1;tonesPrecomputed.common[3].velocityCurveTVA;uint8_t;Precalculado;JD-08.hpp;120;;;;;
+641;0x0281;1;tonesPrecomputed.common[3].tvaVelo;uint8_t;Precalculado;JD-08.hpp;121;;;;;
+642;0x0282;1;tonesPrecomputed.common[3].pitchTimeKF;uint8_t;Precalculado;JD-08.hpp;122;;;;;
+643;0x0283;1;tonesPrecomputed.common[3].tvfTimeKF;uint8_t;Precalculado;JD-08.hpp;123;;;;;
+644;0x0284;1;tonesPrecomputed.common[3].tvaTimeKF;uint8_t;Precalculado;JD-08.hpp;124;;;;;
+645;0x0285;1;tonesPrecomputed.common[3].unknown241_0A;uint8_t;Conservar;JD-08.hpp;125;;;;;
+646;0x0286;1;tonesPrecomputed.common[3].unknown242_00;uint8_t;Conservar;JD-08.hpp;126;;;;;
+647;0x0287;1;tonesPrecomputed.common[3].unknown243_00;uint8_t;Conservar;JD-08.hpp;127;;;;;
+648;0x0288;1;tonesPrecomputed.common[3].cs1.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+649;0x0289;1;tonesPrecomputed.common[3].cs1.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+650;0x028A;1;tonesPrecomputed.common[3].cs1.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+651;0x028B;1;tonesPrecomputed.common[3].cs1.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+652;0x028C;1;tonesPrecomputed.common[3].cs1.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+653;0x028D;1;tonesPrecomputed.common[3].cs1.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+654;0x028E;1;tonesPrecomputed.common[3].cs1.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+655;0x028F;1;tonesPrecomputed.common[3].cs1.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+656;0x0290;1;tonesPrecomputed.common[3].cs1.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+657;0x0291;1;tonesPrecomputed.common[3].cs1.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+658;0x0292;1;tonesPrecomputed.common[3].cs1.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+659;0x0293;1;tonesPrecomputed.common[3].cs1.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+660;0x0294;1;tonesPrecomputed.common[3].cs2.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+661;0x0295;1;tonesPrecomputed.common[3].cs2.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+662;0x0296;1;tonesPrecomputed.common[3].cs2.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+663;0x0297;1;tonesPrecomputed.common[3].cs2.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+664;0x0298;1;tonesPrecomputed.common[3].cs2.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+665;0x0299;1;tonesPrecomputed.common[3].cs2.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+666;0x029A;1;tonesPrecomputed.common[3].cs2.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+667;0x029B;1;tonesPrecomputed.common[3].cs2.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+668;0x029C;1;tonesPrecomputed.common[3].cs2.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+669;0x029D;1;tonesPrecomputed.common[3].cs2.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+670;0x029E;1;tonesPrecomputed.common[3].cs2.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+671;0x029F;1;tonesPrecomputed.common[3].cs2.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+672;0x02A0;1;tonesPrecomputed.common[3].cs3.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+673;0x02A1;1;tonesPrecomputed.common[3].cs3.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+674;0x02A2;1;tonesPrecomputed.common[3].cs3.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+675;0x02A3;1;tonesPrecomputed.common[3].cs3.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+676;0x02A4;1;tonesPrecomputed.common[3].cs3.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+677;0x02A5;1;tonesPrecomputed.common[3].cs3.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+678;0x02A6;1;tonesPrecomputed.common[3].cs3.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+679;0x02A7;1;tonesPrecomputed.common[3].cs3.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+680;0x02A8;1;tonesPrecomputed.common[3].cs3.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+681;0x02A9;1;tonesPrecomputed.common[3].cs3.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+682;0x02AA;1;tonesPrecomputed.common[3].cs3.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+683;0x02AB;1;tonesPrecomputed.common[3].cs3.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+684;0x02AC;1;tonesPrecomputed.common[3].cs4.source;uint8_t;Precalculado;JD-08.hpp;53;;;;;
+685;0x02AD;1;tonesPrecomputed.common[3].cs4.destination1;uint8_t;Precalculado;JD-08.hpp;54;;;;;
+686;0x02AE;1;tonesPrecomputed.common[3].cs4.depth1;uint8_t;Precalculado;JD-08.hpp;55;;;;;
+687;0x02AF;1;tonesPrecomputed.common[3].cs4.destination2;uint8_t;Precalculado;JD-08.hpp;56;;;;;
+688;0x02B0;1;tonesPrecomputed.common[3].cs4.depth2;uint8_t;Precalculado;JD-08.hpp;57;;;;;
+689;0x02B1;1;tonesPrecomputed.common[3].cs4.destination3;uint8_t;Precalculado;JD-08.hpp;58;;;;;
+690;0x02B2;1;tonesPrecomputed.common[3].cs4.depth3;uint8_t;Precalculado;JD-08.hpp;59;;;;;
+691;0x02B3;1;tonesPrecomputed.common[3].cs4.destination4;uint8_t;Precalculado;JD-08.hpp;60;;;;;
+692;0x02B4;1;tonesPrecomputed.common[3].cs4.depth4;uint8_t;Precalculado;JD-08.hpp;61;;;;;
+693;0x02B5;1;tonesPrecomputed.common[3].cs4.unknown253_00;uint8_t;Conservar;JD-08.hpp;62;;;;;
+694;0x02B6;1;tonesPrecomputed.common[3].cs4.unknown254_00;uint8_t;Conservar;JD-08.hpp;63;;;;;
+695;0x02B7;1;tonesPrecomputed.common[3].cs4.unknown255_00;uint8_t;Conservar;JD-08.hpp;64;;;;;
+696;0x02B8;1;tonesPrecomputed.common[3].unknown292_00;uint8_t;Conservar;JD-08.hpp;133;;;;;
+697;0x02B9;1;tonesPrecomputed.common[3].unknown293_64;uint8_t;Conservar;JD-08.hpp;134;;;;;
+698;0x02BA;1;tonesPrecomputed.common[3].unknown294_00;uint8_t;Conservar;JD-08.hpp;135;;;;;
+699;0x02BB;1;tonesPrecomputed.common[3].unknown295_00;uint8_t;Conservar;JD-08.hpp;136;;;;;
+700;0x02BC;1;tonesPrecomputed.common[3].unknown296_00;uint8_t;Conservar;JD-08.hpp;137;;;;;
+701;0x02BD;1;tonesPrecomputed.common[3].unknown297_00;uint8_t;Conservar;JD-08.hpp;138;;;;;
+702;0x02BE;1;tonesPrecomputed.common[3].unknown298_00;uint8_t;Conservar;JD-08.hpp;139;;;;;
+703;0x02BF;1;tonesPrecomputed.common[3].unknown299_00;uint8_t;Conservar;JD-08.hpp;140;;;;;
+704;0x02C0;1;tonesPrecomputed.common[3].unknown300_00;uint8_t;Conservar;JD-08.hpp;141;;;;;
+705;0x02C1;1;tonesPrecomputed.common[3].unknown301_00;uint8_t;Conservar;JD-08.hpp;142;;;;;
+706;0x02C2;1;tonesPrecomputed.common[3].unknown302_00;uint8_t;Conservar;JD-08.hpp;143;;;;;
+707;0x02C3;1;tonesPrecomputed.common[3].unknown303_00;uint8_t;Conservar;JD-08.hpp;144;;;;;
+708;0x02C4;1;tonesPrecomputed.common[3].unknown304_00;uint8_t;Conservar;JD-08.hpp;145;;;;;
+709;0x02C5;1;tonesPrecomputed.common[3].unknown305_00;uint8_t;Conservar;JD-08.hpp;146;;;;;
+710;0x02C6;1;tonesPrecomputed.common[3].unknown306_00;uint8_t;Conservar;JD-08.hpp;147;;;;;
+711;0x02C7;1;tonesPrecomputed.common[3].unknown307_00;uint8_t;Conservar;JD-08.hpp;148;;;;;
+712;0x02C8;1;tonesPrecomputed.pitchEnv[0].unknown680_33;uint8_t;Conservar;JD-08.hpp;154;;;;;
+713;0x02C9;1;tonesPrecomputed.pitchEnv[0].velo;uint8_t;Precalculado;JD-08.hpp;155;;;;;
+714;0x02CA;1;tonesPrecomputed.pitchEnv[0].timeVelo;uint8_t;Precalculado;JD-08.hpp;156;;;;;
+715;0x02CB;1;tonesPrecomputed.pitchEnv[0].unknown683_00;uint8_t;Conservar;JD-08.hpp;157;;;;;
+716;0x02CC;2;tonesPrecomputed.pitchEnv[0].time1;uint16le;Precalculado;JD-08.hpp;159;;;;;
+718;0x02CE;2;tonesPrecomputed.pitchEnv[0].time2;uint16le;Precalculado;JD-08.hpp;160;;;;;
+720;0x02D0;2;tonesPrecomputed.pitchEnv[0].unknown688_0000;uint16le;Conservar;JD-08.hpp;161;;;;;
+722;0x02D2;2;tonesPrecomputed.pitchEnv[0].time3;uint16le;Precalculado;JD-08.hpp;162;;;;;
+724;0x02D4;2;tonesPrecomputed.pitchEnv[0].level0;uint16le;Precalculado;JD-08.hpp;163;;;;;
+726;0x02D6;2;tonesPrecomputed.pitchEnv[0].level1;uint16le;Precalculado;JD-08.hpp;164;;;;;
+728;0x02D8;2;tonesPrecomputed.pitchEnv[0].unknown696_0000;uint16le;Conservar;JD-08.hpp;165;;;;;
+730;0x02DA;2;tonesPrecomputed.pitchEnv[0].unknown698_0000;uint16le;Conservar;JD-08.hpp;166;;;;;
+732;0x02DC;2;tonesPrecomputed.pitchEnv[0].level2;uint16le;Precalculado;JD-08.hpp;167;;;;;
+734;0x02DE;2;tonesPrecomputed.pitchEnv[0].unknown702_0001;uint16le;Conservar;JD-08.hpp;168;;;;;
+736;0x02E0;1;tonesPrecomputed.pitchEnv[1].unknown680_33;uint8_t;Conservar;JD-08.hpp;154;;;;;
+737;0x02E1;1;tonesPrecomputed.pitchEnv[1].velo;uint8_t;Precalculado;JD-08.hpp;155;;;;;
+738;0x02E2;1;tonesPrecomputed.pitchEnv[1].timeVelo;uint8_t;Precalculado;JD-08.hpp;156;;;;;
+739;0x02E3;1;tonesPrecomputed.pitchEnv[1].unknown683_00;uint8_t;Conservar;JD-08.hpp;157;;;;;
+740;0x02E4;2;tonesPrecomputed.pitchEnv[1].time1;uint16le;Precalculado;JD-08.hpp;159;;;;;
+742;0x02E6;2;tonesPrecomputed.pitchEnv[1].time2;uint16le;Precalculado;JD-08.hpp;160;;;;;
+744;0x02E8;2;tonesPrecomputed.pitchEnv[1].unknown688_0000;uint16le;Conservar;JD-08.hpp;161;;;;;
+746;0x02EA;2;tonesPrecomputed.pitchEnv[1].time3;uint16le;Precalculado;JD-08.hpp;162;;;;;
+748;0x02EC;2;tonesPrecomputed.pitchEnv[1].level0;uint16le;Precalculado;JD-08.hpp;163;;;;;
+750;0x02EE;2;tonesPrecomputed.pitchEnv[1].level1;uint16le;Precalculado;JD-08.hpp;164;;;;;
+752;0x02F0;2;tonesPrecomputed.pitchEnv[1].unknown696_0000;uint16le;Conservar;JD-08.hpp;165;;;;;
+754;0x02F2;2;tonesPrecomputed.pitchEnv[1].unknown698_0000;uint16le;Conservar;JD-08.hpp;166;;;;;
+756;0x02F4;2;tonesPrecomputed.pitchEnv[1].level2;uint16le;Precalculado;JD-08.hpp;167;;;;;
+758;0x02F6;2;tonesPrecomputed.pitchEnv[1].unknown702_0001;uint16le;Conservar;JD-08.hpp;168;;;;;
+760;0x02F8;1;tonesPrecomputed.pitchEnv[2].unknown680_33;uint8_t;Conservar;JD-08.hpp;154;;;;;
+761;0x02F9;1;tonesPrecomputed.pitchEnv[2].velo;uint8_t;Precalculado;JD-08.hpp;155;;;;;
+762;0x02FA;1;tonesPrecomputed.pitchEnv[2].timeVelo;uint8_t;Precalculado;JD-08.hpp;156;;;;;
+763;0x02FB;1;tonesPrecomputed.pitchEnv[2].unknown683_00;uint8_t;Conservar;JD-08.hpp;157;;;;;
+764;0x02FC;2;tonesPrecomputed.pitchEnv[2].time1;uint16le;Precalculado;JD-08.hpp;159;;;;;
+766;0x02FE;2;tonesPrecomputed.pitchEnv[2].time2;uint16le;Precalculado;JD-08.hpp;160;;;;;
+768;0x0300;2;tonesPrecomputed.pitchEnv[2].unknown688_0000;uint16le;Conservar;JD-08.hpp;161;;;;;
+770;0x0302;2;tonesPrecomputed.pitchEnv[2].time3;uint16le;Precalculado;JD-08.hpp;162;;;;;
+772;0x0304;2;tonesPrecomputed.pitchEnv[2].level0;uint16le;Precalculado;JD-08.hpp;163;;;;;
+774;0x0306;2;tonesPrecomputed.pitchEnv[2].level1;uint16le;Precalculado;JD-08.hpp;164;;;;;
+776;0x0308;2;tonesPrecomputed.pitchEnv[2].unknown696_0000;uint16le;Conservar;JD-08.hpp;165;;;;;
+778;0x030A;2;tonesPrecomputed.pitchEnv[2].unknown698_0000;uint16le;Conservar;JD-08.hpp;166;;;;;
+780;0x030C;2;tonesPrecomputed.pitchEnv[2].level2;uint16le;Precalculado;JD-08.hpp;167;;;;;
+782;0x030E;2;tonesPrecomputed.pitchEnv[2].unknown702_0001;uint16le;Conservar;JD-08.hpp;168;;;;;
+784;0x0310;1;tonesPrecomputed.pitchEnv[3].unknown680_33;uint8_t;Conservar;JD-08.hpp;154;;;;;
+785;0x0311;1;tonesPrecomputed.pitchEnv[3].velo;uint8_t;Precalculado;JD-08.hpp;155;;;;;
+786;0x0312;1;tonesPrecomputed.pitchEnv[3].timeVelo;uint8_t;Precalculado;JD-08.hpp;156;;;;;
+787;0x0313;1;tonesPrecomputed.pitchEnv[3].unknown683_00;uint8_t;Conservar;JD-08.hpp;157;;;;;
+788;0x0314;2;tonesPrecomputed.pitchEnv[3].time1;uint16le;Precalculado;JD-08.hpp;159;;;;;
+790;0x0316;2;tonesPrecomputed.pitchEnv[3].time2;uint16le;Precalculado;JD-08.hpp;160;;;;;
+792;0x0318;2;tonesPrecomputed.pitchEnv[3].unknown688_0000;uint16le;Conservar;JD-08.hpp;161;;;;;
+794;0x031A;2;tonesPrecomputed.pitchEnv[3].time3;uint16le;Precalculado;JD-08.hpp;162;;;;;
+796;0x031C;2;tonesPrecomputed.pitchEnv[3].level0;uint16le;Precalculado;JD-08.hpp;163;;;;;
+798;0x031E;2;tonesPrecomputed.pitchEnv[3].level1;uint16le;Precalculado;JD-08.hpp;164;;;;;
+800;0x0320;2;tonesPrecomputed.pitchEnv[3].unknown696_0000;uint16le;Conservar;JD-08.hpp;165;;;;;
+802;0x0322;2;tonesPrecomputed.pitchEnv[3].unknown698_0000;uint16le;Conservar;JD-08.hpp;166;;;;;
+804;0x0324;2;tonesPrecomputed.pitchEnv[3].level2;uint16le;Precalculado;JD-08.hpp;167;;;;;
+806;0x0326;2;tonesPrecomputed.pitchEnv[3].unknown702_0001;uint16le;Conservar;JD-08.hpp;168;;;;;
+808;0x0328;1;tonesPrecomputed.tvfEnv[0].envDepth;uint8_t;Precalculado;JD-08.hpp;174;;;;;
+809;0x0329;1;tonesPrecomputed.tvfEnv[0].velocityCurve;uint8_t;Precalculado;JD-08.hpp;175;;;;;
+810;0x032A;1;tonesPrecomputed.tvfEnv[0].velo;uint8_t;Precalculado;JD-08.hpp;176;;;;;
+811;0x032B;1;tonesPrecomputed.tvfEnv[0].timeVelo;uint8_t;Precalculado;JD-08.hpp;177;;;;;
+812;0x032C;2;tonesPrecomputed.tvfEnv[0].unknown780_0000;uint16le;Conservar;JD-08.hpp;179;;;;;
+814;0x032E;2;tonesPrecomputed.tvfEnv[0].time1;uint16le;Precalculado;JD-08.hpp;180;;;;;
+816;0x0330;2;tonesPrecomputed.tvfEnv[0].time2;uint16le;Precalculado;JD-08.hpp;181;;;;;
+818;0x0332;2;tonesPrecomputed.tvfEnv[0].time3;uint16le;Precalculado;JD-08.hpp;182;;;;;
+820;0x0334;2;tonesPrecomputed.tvfEnv[0].time4;uint16le;Precalculado;JD-08.hpp;183;;;;;
+822;0x0336;2;tonesPrecomputed.tvfEnv[0].unknown790_0000;uint16le;Conservar;JD-08.hpp;184;;;;;
+824;0x0338;2;tonesPrecomputed.tvfEnv[0].level1;uint16le;Precalculado;JD-08.hpp;185;;;;;
+826;0x033A;2;tonesPrecomputed.tvfEnv[0].level2;uint16le;Precalculado;JD-08.hpp;186;;;;;
+828;0x033C;2;tonesPrecomputed.tvfEnv[0].sustain;uint16le;Precalculado;JD-08.hpp;187;;;;;
+830;0x033E;2;tonesPrecomputed.tvfEnv[0].level4;uint16le;Precalculado;JD-08.hpp;188;;;;;
+832;0x0340;1;tonesPrecomputed.tvfEnv[1].envDepth;uint8_t;Precalculado;JD-08.hpp;174;;;;;
+833;0x0341;1;tonesPrecomputed.tvfEnv[1].velocityCurve;uint8_t;Precalculado;JD-08.hpp;175;;;;;
+834;0x0342;1;tonesPrecomputed.tvfEnv[1].velo;uint8_t;Precalculado;JD-08.hpp;176;;;;;
+835;0x0343;1;tonesPrecomputed.tvfEnv[1].timeVelo;uint8_t;Precalculado;JD-08.hpp;177;;;;;
+836;0x0344;2;tonesPrecomputed.tvfEnv[1].unknown780_0000;uint16le;Conservar;JD-08.hpp;179;;;;;
+838;0x0346;2;tonesPrecomputed.tvfEnv[1].time1;uint16le;Precalculado;JD-08.hpp;180;;;;;
+840;0x0348;2;tonesPrecomputed.tvfEnv[1].time2;uint16le;Precalculado;JD-08.hpp;181;;;;;
+842;0x034A;2;tonesPrecomputed.tvfEnv[1].time3;uint16le;Precalculado;JD-08.hpp;182;;;;;
+844;0x034C;2;tonesPrecomputed.tvfEnv[1].time4;uint16le;Precalculado;JD-08.hpp;183;;;;;
+846;0x034E;2;tonesPrecomputed.tvfEnv[1].unknown790_0000;uint16le;Conservar;JD-08.hpp;184;;;;;
+848;0x0350;2;tonesPrecomputed.tvfEnv[1].level1;uint16le;Precalculado;JD-08.hpp;185;;;;;
+850;0x0352;2;tonesPrecomputed.tvfEnv[1].level2;uint16le;Precalculado;JD-08.hpp;186;;;;;
+852;0x0354;2;tonesPrecomputed.tvfEnv[1].sustain;uint16le;Precalculado;JD-08.hpp;187;;;;;
+854;0x0356;2;tonesPrecomputed.tvfEnv[1].level4;uint16le;Precalculado;JD-08.hpp;188;;;;;
+856;0x0358;1;tonesPrecomputed.tvfEnv[2].envDepth;uint8_t;Precalculado;JD-08.hpp;174;;;;;
+857;0x0359;1;tonesPrecomputed.tvfEnv[2].velocityCurve;uint8_t;Precalculado;JD-08.hpp;175;;;;;
+858;0x035A;1;tonesPrecomputed.tvfEnv[2].velo;uint8_t;Precalculado;JD-08.hpp;176;;;;;
+859;0x035B;1;tonesPrecomputed.tvfEnv[2].timeVelo;uint8_t;Precalculado;JD-08.hpp;177;;;;;
+860;0x035C;2;tonesPrecomputed.tvfEnv[2].unknown780_0000;uint16le;Conservar;JD-08.hpp;179;;;;;
+862;0x035E;2;tonesPrecomputed.tvfEnv[2].time1;uint16le;Precalculado;JD-08.hpp;180;;;;;
+864;0x0360;2;tonesPrecomputed.tvfEnv[2].time2;uint16le;Precalculado;JD-08.hpp;181;;;;;
+866;0x0362;2;tonesPrecomputed.tvfEnv[2].time3;uint16le;Precalculado;JD-08.hpp;182;;;;;
+868;0x0364;2;tonesPrecomputed.tvfEnv[2].time4;uint16le;Precalculado;JD-08.hpp;183;;;;;
+870;0x0366;2;tonesPrecomputed.tvfEnv[2].unknown790_0000;uint16le;Conservar;JD-08.hpp;184;;;;;
+872;0x0368;2;tonesPrecomputed.tvfEnv[2].level1;uint16le;Precalculado;JD-08.hpp;185;;;;;
+874;0x036A;2;tonesPrecomputed.tvfEnv[2].level2;uint16le;Precalculado;JD-08.hpp;186;;;;;
+876;0x036C;2;tonesPrecomputed.tvfEnv[2].sustain;uint16le;Precalculado;JD-08.hpp;187;;;;;
+878;0x036E;2;tonesPrecomputed.tvfEnv[2].level4;uint16le;Precalculado;JD-08.hpp;188;;;;;
+880;0x0370;1;tonesPrecomputed.tvfEnv[3].envDepth;uint8_t;Precalculado;JD-08.hpp;174;;;;;
+881;0x0371;1;tonesPrecomputed.tvfEnv[3].velocityCurve;uint8_t;Precalculado;JD-08.hpp;175;;;;;
+882;0x0372;1;tonesPrecomputed.tvfEnv[3].velo;uint8_t;Precalculado;JD-08.hpp;176;;;;;
+883;0x0373;1;tonesPrecomputed.tvfEnv[3].timeVelo;uint8_t;Precalculado;JD-08.hpp;177;;;;;
+884;0x0374;2;tonesPrecomputed.tvfEnv[3].unknown780_0000;uint16le;Conservar;JD-08.hpp;179;;;;;
+886;0x0376;2;tonesPrecomputed.tvfEnv[3].time1;uint16le;Precalculado;JD-08.hpp;180;;;;;
+888;0x0378;2;tonesPrecomputed.tvfEnv[3].time2;uint16le;Precalculado;JD-08.hpp;181;;;;;
+890;0x037A;2;tonesPrecomputed.tvfEnv[3].time3;uint16le;Precalculado;JD-08.hpp;182;;;;;
+892;0x037C;2;tonesPrecomputed.tvfEnv[3].time4;uint16le;Precalculado;JD-08.hpp;183;;;;;
+894;0x037E;2;tonesPrecomputed.tvfEnv[3].unknown790_0000;uint16le;Conservar;JD-08.hpp;184;;;;;
+896;0x0380;2;tonesPrecomputed.tvfEnv[3].level1;uint16le;Precalculado;JD-08.hpp;185;;;;;
+898;0x0382;2;tonesPrecomputed.tvfEnv[3].level2;uint16le;Precalculado;JD-08.hpp;186;;;;;
+900;0x0384;2;tonesPrecomputed.tvfEnv[3].sustain;uint16le;Precalculado;JD-08.hpp;187;;;;;
+902;0x0386;2;tonesPrecomputed.tvfEnv[3].level4;uint16le;Precalculado;JD-08.hpp;188;;;;;
+904;0x0388;1;tonesPrecomputed.tvaEnv[0].timeVelo;uint8_t;Precalculado;JD-08.hpp;194;;;;;
+905;0x0389;1;tonesPrecomputed.tvaEnv[0].unknown873_00;uint8_t;Conservar;JD-08.hpp;195;;;;;
+906;0x038A;2;tonesPrecomputed.tvaEnv[0].time1;uint16le;Precalculado;JD-08.hpp;197;;;;;
+908;0x038C;2;tonesPrecomputed.tvaEnv[0].time2;uint16le;Precalculado;JD-08.hpp;198;;;;;
+910;0x038E;2;tonesPrecomputed.tvaEnv[0].time3;uint16le;Precalculado;JD-08.hpp;199;;;;;
+912;0x0390;2;tonesPrecomputed.tvaEnv[0].time4;uint16le;Precalculado;JD-08.hpp;200;;;;;
+914;0x0392;2;tonesPrecomputed.tvaEnv[0].level1;uint16le;Precalculado;JD-08.hpp;201;;;;;
+916;0x0394;2;tonesPrecomputed.tvaEnv[0].level2;uint16le;Precalculado;JD-08.hpp;202;;;;;
+918;0x0396;2;tonesPrecomputed.tvaEnv[0].sustain;uint16le;Precalculado;JD-08.hpp;203;;;;;
+920;0x0398;1;tonesPrecomputed.tvaEnv[1].timeVelo;uint8_t;Precalculado;JD-08.hpp;194;;;;;
+921;0x0399;1;tonesPrecomputed.tvaEnv[1].unknown873_00;uint8_t;Conservar;JD-08.hpp;195;;;;;
+922;0x039A;2;tonesPrecomputed.tvaEnv[1].time1;uint16le;Precalculado;JD-08.hpp;197;;;;;
+924;0x039C;2;tonesPrecomputed.tvaEnv[1].time2;uint16le;Precalculado;JD-08.hpp;198;;;;;
+926;0x039E;2;tonesPrecomputed.tvaEnv[1].time3;uint16le;Precalculado;JD-08.hpp;199;;;;;
+928;0x03A0;2;tonesPrecomputed.tvaEnv[1].time4;uint16le;Precalculado;JD-08.hpp;200;;;;;
+930;0x03A2;2;tonesPrecomputed.tvaEnv[1].level1;uint16le;Precalculado;JD-08.hpp;201;;;;;
+932;0x03A4;2;tonesPrecomputed.tvaEnv[1].level2;uint16le;Precalculado;JD-08.hpp;202;;;;;
+934;0x03A6;2;tonesPrecomputed.tvaEnv[1].sustain;uint16le;Precalculado;JD-08.hpp;203;;;;;
+936;0x03A8;1;tonesPrecomputed.tvaEnv[2].timeVelo;uint8_t;Precalculado;JD-08.hpp;194;;;;;
+937;0x03A9;1;tonesPrecomputed.tvaEnv[2].unknown873_00;uint8_t;Conservar;JD-08.hpp;195;;;;;
+938;0x03AA;2;tonesPrecomputed.tvaEnv[2].time1;uint16le;Precalculado;JD-08.hpp;197;;;;;
+940;0x03AC;2;tonesPrecomputed.tvaEnv[2].time2;uint16le;Precalculado;JD-08.hpp;198;;;;;
+942;0x03AE;2;tonesPrecomputed.tvaEnv[2].time3;uint16le;Precalculado;JD-08.hpp;199;;;;;
+944;0x03B0;2;tonesPrecomputed.tvaEnv[2].time4;uint16le;Precalculado;JD-08.hpp;200;;;;;
+946;0x03B2;2;tonesPrecomputed.tvaEnv[2].level1;uint16le;Precalculado;JD-08.hpp;201;;;;;
+948;0x03B4;2;tonesPrecomputed.tvaEnv[2].level2;uint16le;Precalculado;JD-08.hpp;202;;;;;
+950;0x03B6;2;tonesPrecomputed.tvaEnv[2].sustain;uint16le;Precalculado;JD-08.hpp;203;;;;;
+952;0x03B8;1;tonesPrecomputed.tvaEnv[3].timeVelo;uint8_t;Precalculado;JD-08.hpp;194;;;;;
+953;0x03B9;1;tonesPrecomputed.tvaEnv[3].unknown873_00;uint8_t;Conservar;JD-08.hpp;195;;;;;
+954;0x03BA;2;tonesPrecomputed.tvaEnv[3].time1;uint16le;Precalculado;JD-08.hpp;197;;;;;
+956;0x03BC;2;tonesPrecomputed.tvaEnv[3].time2;uint16le;Precalculado;JD-08.hpp;198;;;;;
+958;0x03BE;2;tonesPrecomputed.tvaEnv[3].time3;uint16le;Precalculado;JD-08.hpp;199;;;;;
+960;0x03C0;2;tonesPrecomputed.tvaEnv[3].time4;uint16le;Precalculado;JD-08.hpp;200;;;;;
+962;0x03C2;2;tonesPrecomputed.tvaEnv[3].level1;uint16le;Precalculado;JD-08.hpp;201;;;;;
+964;0x03C4;2;tonesPrecomputed.tvaEnv[3].level2;uint16le;Precalculado;JD-08.hpp;202;;;;;
+966;0x03C6;2;tonesPrecomputed.tvaEnv[3].sustain;uint16le;Precalculado;JD-08.hpp;203;;;;;
+968;0x03C8;1;tonesPrecomputed.lfo[0].lfo1.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+969;0x03C9;1;tonesPrecomputed.lfo[0].lfo1.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+970;0x03CA;1;tonesPrecomputed.lfo[0].lfo1.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+971;0x03CB;1;tonesPrecomputed.lfo[0].lfo1.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+972;0x03CC;2;tonesPrecomputed.lfo[0].lfo1.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+974;0x03CE;1;tonesPrecomputed.lfo[0].lfo1.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+975;0x03CF;1;tonesPrecomputed.lfo[0].lfo1.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+976;0x03D0;2;tonesPrecomputed.lfo[0].lfo1.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+978;0x03D2;1;tonesPrecomputed.lfo[0].lfo1.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+979;0x03D3;1;tonesPrecomputed.lfo[0].lfo1.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+980;0x03D4;2;tonesPrecomputed.lfo[0].lfo1.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+982;0x03D6;1;tonesPrecomputed.lfo[0].lfo1.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+983;0x03D7;1;tonesPrecomputed.lfo[0].lfo1.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+984;0x03D8;1;tonesPrecomputed.lfo[0].lfo1.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+985;0x03D9;1;tonesPrecomputed.lfo[0].lfo1.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+986;0x03DA;34;tonesPrecomputed.lfo[0].lfo1.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1020;0x03FC;1;tonesPrecomputed.lfo[0].lfo2.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1021;0x03FD;1;tonesPrecomputed.lfo[0].lfo2.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1022;0x03FE;1;tonesPrecomputed.lfo[0].lfo2.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1023;0x03FF;1;tonesPrecomputed.lfo[0].lfo2.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1024;0x0400;2;tonesPrecomputed.lfo[0].lfo2.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1026;0x0402;1;tonesPrecomputed.lfo[0].lfo2.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1027;0x0403;1;tonesPrecomputed.lfo[0].lfo2.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1028;0x0404;2;tonesPrecomputed.lfo[0].lfo2.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1030;0x0406;1;tonesPrecomputed.lfo[0].lfo2.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1031;0x0407;1;tonesPrecomputed.lfo[0].lfo2.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1032;0x0408;2;tonesPrecomputed.lfo[0].lfo2.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1034;0x040A;1;tonesPrecomputed.lfo[0].lfo2.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1035;0x040B;1;tonesPrecomputed.lfo[0].lfo2.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1036;0x040C;1;tonesPrecomputed.lfo[0].lfo2.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1037;0x040D;1;tonesPrecomputed.lfo[0].lfo2.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1038;0x040E;34;tonesPrecomputed.lfo[0].lfo2.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1072;0x0430;1;tonesPrecomputed.lfo[1].lfo1.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1073;0x0431;1;tonesPrecomputed.lfo[1].lfo1.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1074;0x0432;1;tonesPrecomputed.lfo[1].lfo1.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1075;0x0433;1;tonesPrecomputed.lfo[1].lfo1.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1076;0x0434;2;tonesPrecomputed.lfo[1].lfo1.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1078;0x0436;1;tonesPrecomputed.lfo[1].lfo1.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1079;0x0437;1;tonesPrecomputed.lfo[1].lfo1.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1080;0x0438;2;tonesPrecomputed.lfo[1].lfo1.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1082;0x043A;1;tonesPrecomputed.lfo[1].lfo1.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1083;0x043B;1;tonesPrecomputed.lfo[1].lfo1.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1084;0x043C;2;tonesPrecomputed.lfo[1].lfo1.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1086;0x043E;1;tonesPrecomputed.lfo[1].lfo1.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1087;0x043F;1;tonesPrecomputed.lfo[1].lfo1.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1088;0x0440;1;tonesPrecomputed.lfo[1].lfo1.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1089;0x0441;1;tonesPrecomputed.lfo[1].lfo1.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1090;0x0442;34;tonesPrecomputed.lfo[1].lfo1.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1124;0x0464;1;tonesPrecomputed.lfo[1].lfo2.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1125;0x0465;1;tonesPrecomputed.lfo[1].lfo2.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1126;0x0466;1;tonesPrecomputed.lfo[1].lfo2.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1127;0x0467;1;tonesPrecomputed.lfo[1].lfo2.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1128;0x0468;2;tonesPrecomputed.lfo[1].lfo2.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1130;0x046A;1;tonesPrecomputed.lfo[1].lfo2.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1131;0x046B;1;tonesPrecomputed.lfo[1].lfo2.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1132;0x046C;2;tonesPrecomputed.lfo[1].lfo2.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1134;0x046E;1;tonesPrecomputed.lfo[1].lfo2.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1135;0x046F;1;tonesPrecomputed.lfo[1].lfo2.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1136;0x0470;2;tonesPrecomputed.lfo[1].lfo2.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1138;0x0472;1;tonesPrecomputed.lfo[1].lfo2.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1139;0x0473;1;tonesPrecomputed.lfo[1].lfo2.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1140;0x0474;1;tonesPrecomputed.lfo[1].lfo2.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1141;0x0475;1;tonesPrecomputed.lfo[1].lfo2.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1142;0x0476;34;tonesPrecomputed.lfo[1].lfo2.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1176;0x0498;1;tonesPrecomputed.lfo[2].lfo1.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1177;0x0499;1;tonesPrecomputed.lfo[2].lfo1.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1178;0x049A;1;tonesPrecomputed.lfo[2].lfo1.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1179;0x049B;1;tonesPrecomputed.lfo[2].lfo1.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1180;0x049C;2;tonesPrecomputed.lfo[2].lfo1.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1182;0x049E;1;tonesPrecomputed.lfo[2].lfo1.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1183;0x049F;1;tonesPrecomputed.lfo[2].lfo1.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1184;0x04A0;2;tonesPrecomputed.lfo[2].lfo1.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1186;0x04A2;1;tonesPrecomputed.lfo[2].lfo1.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1187;0x04A3;1;tonesPrecomputed.lfo[2].lfo1.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1188;0x04A4;2;tonesPrecomputed.lfo[2].lfo1.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1190;0x04A6;1;tonesPrecomputed.lfo[2].lfo1.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1191;0x04A7;1;tonesPrecomputed.lfo[2].lfo1.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1192;0x04A8;1;tonesPrecomputed.lfo[2].lfo1.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1193;0x04A9;1;tonesPrecomputed.lfo[2].lfo1.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1194;0x04AA;34;tonesPrecomputed.lfo[2].lfo1.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1228;0x04CC;1;tonesPrecomputed.lfo[2].lfo2.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1229;0x04CD;1;tonesPrecomputed.lfo[2].lfo2.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1230;0x04CE;1;tonesPrecomputed.lfo[2].lfo2.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1231;0x04CF;1;tonesPrecomputed.lfo[2].lfo2.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1232;0x04D0;2;tonesPrecomputed.lfo[2].lfo2.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1234;0x04D2;1;tonesPrecomputed.lfo[2].lfo2.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1235;0x04D3;1;tonesPrecomputed.lfo[2].lfo2.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1236;0x04D4;2;tonesPrecomputed.lfo[2].lfo2.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1238;0x04D6;1;tonesPrecomputed.lfo[2].lfo2.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1239;0x04D7;1;tonesPrecomputed.lfo[2].lfo2.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1240;0x04D8;2;tonesPrecomputed.lfo[2].lfo2.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1242;0x04DA;1;tonesPrecomputed.lfo[2].lfo2.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1243;0x04DB;1;tonesPrecomputed.lfo[2].lfo2.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1244;0x04DC;1;tonesPrecomputed.lfo[2].lfo2.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1245;0x04DD;1;tonesPrecomputed.lfo[2].lfo2.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1246;0x04DE;34;tonesPrecomputed.lfo[2].lfo2.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1280;0x0500;1;tonesPrecomputed.lfo[3].lfo1.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1281;0x0501;1;tonesPrecomputed.lfo[3].lfo1.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1282;0x0502;1;tonesPrecomputed.lfo[3].lfo1.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1283;0x0503;1;tonesPrecomputed.lfo[3].lfo1.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1284;0x0504;2;tonesPrecomputed.lfo[3].lfo1.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1286;0x0506;1;tonesPrecomputed.lfo[3].lfo1.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1287;0x0507;1;tonesPrecomputed.lfo[3].lfo1.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1288;0x0508;2;tonesPrecomputed.lfo[3].lfo1.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1290;0x050A;1;tonesPrecomputed.lfo[3].lfo1.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1291;0x050B;1;tonesPrecomputed.lfo[3].lfo1.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1292;0x050C;2;tonesPrecomputed.lfo[3].lfo1.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1294;0x050E;1;tonesPrecomputed.lfo[3].lfo1.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1295;0x050F;1;tonesPrecomputed.lfo[3].lfo1.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1296;0x0510;1;tonesPrecomputed.lfo[3].lfo1.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1297;0x0511;1;tonesPrecomputed.lfo[3].lfo1.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1298;0x0512;34;tonesPrecomputed.lfo[3].lfo1.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1332;0x0534;1;tonesPrecomputed.lfo[3].lfo2.waveform;uint8_t;Precalculado;JD-08.hpp;209;;;;;
+1333;0x0535;1;tonesPrecomputed.lfo[3].lfo2.tempoSync;uint8_t;Precalculado;JD-08.hpp;210;;;;;
+1334;0x0536;1;tonesPrecomputed.lfo[3].lfo2.rateWithTempoSync;uint8_t;Precalculado;JD-08.hpp;211;;;;;
+1335;0x0537;1;tonesPrecomputed.lfo[3].lfo2.unknown939_0F;uint8_t;Conservar;JD-08.hpp;212;;;;;
+1336;0x0538;2;tonesPrecomputed.lfo[3].lfo2.rate;uint16le;Precalculado;JD-08.hpp;214;;;;;
+1338;0x053A;1;tonesPrecomputed.lfo[3].lfo2.offset;uint8_t;Precalculado;JD-08.hpp;216;;;;;
+1339;0x053B;1;tonesPrecomputed.lfo[3].lfo2.delayOnRelease;uint8_t;Precalculado;JD-08.hpp;217;;;;;
+1340;0x053C;2;tonesPrecomputed.lfo[3].lfo2.delay;uint16le;Precalculado;JD-08.hpp;219;;;;;
+1342;0x053E;1;tonesPrecomputed.lfo[3].lfo2.unknown946_00;uint8_t;Conservar;JD-08.hpp;221;;;;;
+1343;0x053F;1;tonesPrecomputed.lfo[3].lfo2.negativeFade;uint8_t;Precalculado;JD-08.hpp;222;;;;;
+1344;0x0540;2;tonesPrecomputed.lfo[3].lfo2.fade;uint16le;Precalculado;JD-08.hpp;224;;;;;
+1346;0x0542;1;tonesPrecomputed.lfo[3].lfo2.keyTrigger;uint8_t;Precalculado;JD-08.hpp;226;;;;;
+1347;0x0543;1;tonesPrecomputed.lfo[3].lfo2.pitchToLFO;uint8_t;Precalculado;JD-08.hpp;227;;;;;
+1348;0x0544;1;tonesPrecomputed.lfo[3].lfo2.tvfToLFO;uint8_t;Precalculado;JD-08.hpp;228;;;;;
+1349;0x0545;1;tonesPrecomputed.lfo[3].lfo2.tvaToLFO;uint8_t;Precalculado;JD-08.hpp;229;;;;;
+1350;0x0546;34;tonesPrecomputed.lfo[3].lfo2.unknown;uint8_t[34];Conservar;JD-08.hpp;230;;;;;
+1384;0x0568;2;tonesPrecomputed.eq[0].lowGain;uint16le;Precalculado;JD-08.hpp;242;;;;;
+1386;0x056A;2;tonesPrecomputed.eq[0].midGain;uint16le;Precalculado;JD-08.hpp;243;;;;;
+1388;0x056C;2;tonesPrecomputed.eq[0].highGain;uint16le;Precalculado;JD-08.hpp;244;;;;;
+1390;0x056E;2;tonesPrecomputed.eq[0].lowFreq;uint16le;Precalculado;JD-08.hpp;245;;;;;
+1392;0x0570;2;tonesPrecomputed.eq[0].midFreq;uint16le;Precalculado;JD-08.hpp;246;;;;;
+1394;0x0572;2;tonesPrecomputed.eq[0].highFreq;uint16le;Precalculado;JD-08.hpp;247;;;;;
+1396;0x0574;1;tonesPrecomputed.eq[0].midQ;uint8_t;Precalculado;JD-08.hpp;249;;;;;
+1397;0x0575;1;tonesPrecomputed.eq[0].eqEnabled;uint8_t;Precalculado;JD-08.hpp;250;;;;;
+1398;0x0576;1;tonesPrecomputed.eq[0].unknown1366_00;uint8_t;Conservar;JD-08.hpp;251;;;;;
+1399;0x0577;1;tonesPrecomputed.eq[0].unknown1367_00;uint8_t;Conservar;JD-08.hpp;252;;;;;
+1400;0x0578;2;tonesPrecomputed.eq[1].lowGain;uint16le;Precalculado;JD-08.hpp;242;;;;;
+1402;0x057A;2;tonesPrecomputed.eq[1].midGain;uint16le;Precalculado;JD-08.hpp;243;;;;;
+1404;0x057C;2;tonesPrecomputed.eq[1].highGain;uint16le;Precalculado;JD-08.hpp;244;;;;;
+1406;0x057E;2;tonesPrecomputed.eq[1].lowFreq;uint16le;Precalculado;JD-08.hpp;245;;;;;
+1408;0x0580;2;tonesPrecomputed.eq[1].midFreq;uint16le;Precalculado;JD-08.hpp;246;;;;;
+1410;0x0582;2;tonesPrecomputed.eq[1].highFreq;uint16le;Precalculado;JD-08.hpp;247;;;;;
+1412;0x0584;1;tonesPrecomputed.eq[1].midQ;uint8_t;Precalculado;JD-08.hpp;249;;;;;
+1413;0x0585;1;tonesPrecomputed.eq[1].eqEnabled;uint8_t;Precalculado;JD-08.hpp;250;;;;;
+1414;0x0586;1;tonesPrecomputed.eq[1].unknown1366_00;uint8_t;Conservar;JD-08.hpp;251;;;;;
+1415;0x0587;1;tonesPrecomputed.eq[1].unknown1367_00;uint8_t;Conservar;JD-08.hpp;252;;;;;
+1416;0x0588;2;tonesPrecomputed.eq[2].lowGain;uint16le;Precalculado;JD-08.hpp;242;;;;;
+1418;0x058A;2;tonesPrecomputed.eq[2].midGain;uint16le;Precalculado;JD-08.hpp;243;;;;;
+1420;0x058C;2;tonesPrecomputed.eq[2].highGain;uint16le;Precalculado;JD-08.hpp;244;;;;;
+1422;0x058E;2;tonesPrecomputed.eq[2].lowFreq;uint16le;Precalculado;JD-08.hpp;245;;;;;
+1424;0x0590;2;tonesPrecomputed.eq[2].midFreq;uint16le;Precalculado;JD-08.hpp;246;;;;;
+1426;0x0592;2;tonesPrecomputed.eq[2].highFreq;uint16le;Precalculado;JD-08.hpp;247;;;;;
+1428;0x0594;1;tonesPrecomputed.eq[2].midQ;uint8_t;Precalculado;JD-08.hpp;249;;;;;
+1429;0x0595;1;tonesPrecomputed.eq[2].eqEnabled;uint8_t;Precalculado;JD-08.hpp;250;;;;;
+1430;0x0596;1;tonesPrecomputed.eq[2].unknown1366_00;uint8_t;Conservar;JD-08.hpp;251;;;;;
+1431;0x0597;1;tonesPrecomputed.eq[2].unknown1367_00;uint8_t;Conservar;JD-08.hpp;252;;;;;
+1432;0x0598;2;tonesPrecomputed.eq[3].lowGain;uint16le;Precalculado;JD-08.hpp;242;;;;;
+1434;0x059A;2;tonesPrecomputed.eq[3].midGain;uint16le;Precalculado;JD-08.hpp;243;;;;;
+1436;0x059C;2;tonesPrecomputed.eq[3].highGain;uint16le;Precalculado;JD-08.hpp;244;;;;;
+1438;0x059E;2;tonesPrecomputed.eq[3].lowFreq;uint16le;Precalculado;JD-08.hpp;245;;;;;
+1440;0x05A0;2;tonesPrecomputed.eq[3].midFreq;uint16le;Precalculado;JD-08.hpp;246;;;;;
+1442;0x05A2;2;tonesPrecomputed.eq[3].highFreq;uint16le;Precalculado;JD-08.hpp;247;;;;;
+1444;0x05A4;1;tonesPrecomputed.eq[3].midQ;uint8_t;Precalculado;JD-08.hpp;249;;;;;
+1445;0x05A5;1;tonesPrecomputed.eq[3].eqEnabled;uint8_t;Precalculado;JD-08.hpp;250;;;;;
+1446;0x05A6;1;tonesPrecomputed.eq[3].unknown1366_00;uint8_t;Conservar;JD-08.hpp;251;;;;;
+1447;0x05A7;1;tonesPrecomputed.eq[3].unknown1367_00;uint8_t;Conservar;JD-08.hpp;252;;;;;
+1448;0x05A8;1;tonesPrecomputed.unison;uint8_t;Precalculado;JD-08.hpp;264;;;;;
+1449;0x05A9;199;tonesPrecomputed.theRest;uint8_t[199];Conservar;JD-08.hpp;265;;;;;
+1648;0x0670;1;tone[0].common.layerEnabled;uint8_t;Tono;JD-08.hpp;273;111;LAYER;Sí;Sí;H · cotejar en hardware
+1649;0x0671;1;tone[0].common.layerSelected;uint8_t;Tono;JD-08.hpp;274;112;ACTIVE;Sí;Sí;H · cotejar en hardware
+1650;0x0672;1;tone[0].common.velocityCurve;uint8_t;Tono;JD-08.hpp;275;;;;;
+1651;0x0673;1;tone[0].common.holdControl;uint8_t;Tono;JD-08.hpp;276;;;;;
+1652;0x0674;1;tone[0].lfo1.waveform;uint8_t;Tono;JD-08.hpp;282;19;LFO1 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1653;0x0675;1;tone[0].lfo1.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1654;0x0676;1;tone[0].lfo1.rate;uint8_t;Tono;JD-08.hpp;284;14;LFO1 RATE;Sí;Sí;H · cotejar en hardware
+1655;0x0677;1;tone[0].lfo1.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;96;LFO1 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1656;0x0678;1;tone[0].lfo1.delay;uint8_t;Tono;JD-08.hpp;286;15;LFO1 DELAY;Sí;Sí;H · cotejar en hardware
+1657;0x0679;1;tone[0].lfo1.fade;int8_t;Tono;JD-08.hpp;288;16;LFO1 FADE;Sí;Sí;H · cotejar en hardware
+1658;0x067A;1;tone[0].lfo1.offset;uint8_t;Tono;JD-08.hpp;290;17;LFO1 OFFSET;Sí;Sí;H · cotejar en hardware
+1659;0x067B;1;tone[0].lfo1.keyTrigger;uint8_t;Tono;JD-08.hpp;291;18;LFO1 KEY TRG;Sí;Sí;H · cotejar en hardware
+1660;0x067C;1;tone[0].lfo2.waveform;uint8_t;Tono;JD-08.hpp;282;23;LFO2 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1661;0x067D;1;tone[0].lfo2.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1662;0x067E;1;tone[0].lfo2.rate;uint8_t;Tono;JD-08.hpp;284;20;LFO2 RATE;Sí;Sí;H · cotejar en hardware
+1663;0x067F;1;tone[0].lfo2.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;97;LFO2 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1664;0x0680;1;tone[0].lfo2.delay;uint8_t;Tono;JD-08.hpp;286;21;LFO2 DELAY;Sí;Sí;H · cotejar en hardware
+1665;0x0681;1;tone[0].lfo2.fade;int8_t;Tono;JD-08.hpp;288;22;LFO2 FADE;Sí;Sí;H · cotejar en hardware
+1666;0x0682;1;tone[0].lfo2.offset;uint8_t;Tono;JD-08.hpp;290;24;LFO2 OFFSET;Sí;Sí;H · cotejar en hardware
+1667;0x0683;1;tone[0].lfo2.keyTrigger;uint8_t;Tono;JD-08.hpp;291;25;LFO2 KEY TRG;Sí;Sí;H · cotejar en hardware
+1668;0x0684;1;tone[0].wg.waveformLSB;uint8_t;Tono;JD-08.hpp;297;72;WAVEFORM (TX: ENCODER) (RX: 0-108);Sí;Sí;H · cotejar en hardware
+1669;0x0685;1;tone[0].wg.unknown1637_00;uint8_t;Conservar;JD-08.hpp;298;;;;;
+1670;0x0686;1;tone[0].wg.unknown1638_00;uint8_t;Conservar;JD-08.hpp;299;;;;;
+1671;0x0687;1;tone[0].wg.gain;int8_t;Tono;JD-08.hpp;301;;;;;
+1672;0x0688;1;tone[0].wg.pitchCoarse;int8_t;Tono;JD-08.hpp;302;79;PITCH COARSE;Sí;Sí;H · cotejar en hardware
+1673;0x0689;1;tone[0].wg.pitchFine;int8_t;Tono;JD-08.hpp;303;80;PITCH FINE;Sí;Sí;H · cotejar en hardware
+1674;0x068A;1;tone[0].wg.pitchRandom;uint8_t;Tono;JD-08.hpp;305;81;PITCH RANDOM;Sí;Sí;H · cotejar en hardware
+1675;0x068B;1;tone[0].wg.keyFollow;uint8_t;Tono;JD-08.hpp;306;82;PITCH KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1676;0x068C;1;tone[0].wg.benderSwitch;uint8_t;Tono;JD-08.hpp;307;;;;;
+1677;0x068D;1;tone[0].wg.aTouchBend;int8_t;Tono;JD-08.hpp;309;;;;;
+1678;0x068E;1;tone[0].wg.lfo1Sens;int8_t;Tono;JD-08.hpp;310;83;WG LFO1 DEPTH;Sí;Sí;H · cotejar en hardware
+1679;0x068F;1;tone[0].wg.lfo2Sens;int8_t;Tono;JD-08.hpp;311;85;WG LFO2 DEPTH;Sí;Sí;H · cotejar en hardware
+1680;0x0690;1;tone[0].wg.leverSens;int8_t;Tono;JD-08.hpp;312;;;;;
+1681;0x0691;1;tone[0].wg.aTouchModSens;int8_t;Tono;JD-08.hpp;313;;;;;
+1682;0x0692;1;tone[0].pitchEnv.velo;int8_t;Tono;JD-08.hpp;319;;;;;
+1683;0x0693;1;tone[0].pitchEnv.timeVelo;int8_t;Tono;JD-08.hpp;320;;;;;
+1684;0x0694;1;tone[0].pitchEnv.timeKF;int8_t;Tono;JD-08.hpp;321;26;PITCH ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1685;0x0695;1;tone[0].pitchEnv.level0;int8_t;Tono;JD-08.hpp;322;27;PITCH ENVELOPE L0;Sí;Sí;H · cotejar en hardware
+1686;0x0696;1;tone[0].pitchEnv.level1;int8_t;Tono;JD-08.hpp;323;29;PITCH ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1687;0x0697;1;tone[0].pitchEnv.level2;int8_t;Tono;JD-08.hpp;324;35;PITCH ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1688;0x0698;1;tone[0].pitchEnv.time1;uint8_t;Tono;JD-08.hpp;326;28;PITCH ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1689;0x0699;1;tone[0].pitchEnv.time2;uint8_t;Tono;JD-08.hpp;327;30;PITCH ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1690;0x069A;1;tone[0].pitchEnv.time3;uint8_t;Tono;JD-08.hpp;328;31;PITCH ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1691;0x069B;1;tone[0].tvf.filterMode;uint8_t;Tono;JD-08.hpp;334;86;TVF FILTER MODE;Sí;Sí;H · cotejar en hardware
+1692;0x069C;1;tone[0].tvf.cutoffFreq;uint8_t;Tono;JD-08.hpp;335;3;TVF CUTOFF;Sí;Sí;H · cotejar en hardware
+1693;0x069D;1;tone[0].tvf.resonance;uint8_t;Tono;JD-08.hpp;336;9;TVF RESONANSE;Sí;Sí;H · cotejar en hardware
+1694;0x069E;1;tone[0].tvf.keyFollow;uint8_t;Tono;JD-08.hpp;337;89;TVF KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1695;0x069F;1;tone[0].tvf.aTouchSens;int8_t;Tono;JD-08.hpp;339;;;;;
+1696;0x06A0;1;tone[0].tvf.lfoSelect;uint8_t;Tono;JD-08.hpp;341;90;TVF LFO SELECT;Sí;Sí;H · cotejar en hardware
+1697;0x06A1;1;tone[0].tvf.lfoDepth;int8_t;Tono;JD-08.hpp;343;102;TVF LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1698;0x06A2;1;tone[0].tvf.envDepth;int8_t;Tono;JD-08.hpp;344;87;TVF ENVELOPE DEPTH;Sí;Sí;H · cotejar en hardware
+1699;0x06A3;1;tone[0].tvfEnv.velo;int8_t;Tono;JD-08.hpp;350;;;;;
+1700;0x06A4;1;tone[0].tvfEnv.timeVelo;int8_t;Tono;JD-08.hpp;351;;;;;
+1701;0x06A5;1;tone[0].tvfEnv.timeKF;int8_t;Tono;JD-08.hpp;352;46;FILTER ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1702;0x06A6;1;tone[0].tvfEnv.level1;uint8_t;Tono;JD-08.hpp;354;48;FILTER ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1703;0x06A7;1;tone[0].tvfEnv.level2;uint8_t;Tono;JD-08.hpp;355;51;FILTER ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1704;0x06A8;1;tone[0].tvfEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;356;53;FILTER ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1705;0x06A9;1;tone[0].tvfEnv.level4;uint8_t;Tono;JD-08.hpp;357;56;FILTER ENVELOPE L4;Sí;Sí;H · cotejar en hardware
+1706;0x06AA;1;tone[0].tvfEnv.time1;uint8_t;Tono;JD-08.hpp;358;47;FILTER ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1707;0x06AB;1;tone[0].tvfEnv.time2;uint8_t;Tono;JD-08.hpp;359;50;FILTER ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1708;0x06AC;1;tone[0].tvfEnv.time3;uint8_t;Tono;JD-08.hpp;360;52;FILTER ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1709;0x06AD;1;tone[0].tvfEnv.time4;uint8_t;Tono;JD-08.hpp;361;54;FILTER ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1710;0x06AE;1;tone[0].tva.biasDirection;uint8_t;Tono;JD-08.hpp;367;106;TVA BIAS DIRECTION;Sí;Sí;H · cotejar en hardware
+1711;0x06AF;1;tone[0].tva.biasPoint;uint8_t;Tono;JD-08.hpp;368;104;TVA BIAS POINT;Sí;Sí;H · cotejar en hardware
+1712;0x06B0;1;tone[0].tva.biasLevel;int8_t;Tono;JD-08.hpp;370;105;TVA BIAS LEVEL;Sí;Sí;H · cotejar en hardware
+1713;0x06B1;1;tone[0].tva.level;uint8_t;Tono;JD-08.hpp;372;103;TVA LEVEL;Sí;Sí;H · cotejar en hardware
+1714;0x06B2;1;tone[0].tva.aTouchSens;int8_t;Tono;JD-08.hpp;374;;;;;
+1715;0x06B3;1;tone[0].tva.lfoSelect;uint8_t;Tono;JD-08.hpp;376;107;TVA LFO SELECT;Sí;Sí;H · cotejar en hardware
+1716;0x06B4;1;tone[0].tva.lfoDepth;int8_t;Tono;JD-08.hpp;378;108;TVA LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1717;0x06B5;1;tone[0].tvaEnv.velo;int8_t;Tono;JD-08.hpp;384;;;;;
+1718;0x06B6;1;tone[0].tvaEnv.timeVelo;int8_t;Tono;JD-08.hpp;385;;;;;
+1719;0x06B7;1;tone[0].tvaEnv.timeKF;int8_t;Tono;JD-08.hpp;386;55;AMP ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1720;0x06B8;1;tone[0].tvaEnv.level1;uint8_t;Tono;JD-08.hpp;388;58;AMP ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1721;0x06B9;1;tone[0].tvaEnv.level2;uint8_t;Tono;JD-08.hpp;389;60;AMP ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1722;0x06BA;1;tone[0].tvaEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;390;62;AMP ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1723;0x06BB;1;tone[0].tvaEnv.time1;uint8_t;Tono;JD-08.hpp;391;57;AMP ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1724;0x06BC;1;tone[0].tvaEnv.time2;uint8_t;Tono;JD-08.hpp;392;59;AMP ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1725;0x06BD;1;tone[0].tvaEnv.time3;uint8_t;Tono;JD-08.hpp;393;61;AMP ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1726;0x06BE;1;tone[0].tvaEnv.time4;uint8_t;Tono;JD-08.hpp;394;63;AMP ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1727;0x06BF;1;tone[0].padding;uint8_t;Conservar;JD-08.hpp;406;;;;;
+1728;0x06C0;1;tone[1].common.layerEnabled;uint8_t;Tono;JD-08.hpp;273;111;LAYER;Sí;Sí;H · cotejar en hardware
+1729;0x06C1;1;tone[1].common.layerSelected;uint8_t;Tono;JD-08.hpp;274;112;ACTIVE;Sí;Sí;H · cotejar en hardware
+1730;0x06C2;1;tone[1].common.velocityCurve;uint8_t;Tono;JD-08.hpp;275;;;;;
+1731;0x06C3;1;tone[1].common.holdControl;uint8_t;Tono;JD-08.hpp;276;;;;;
+1732;0x06C4;1;tone[1].lfo1.waveform;uint8_t;Tono;JD-08.hpp;282;19;LFO1 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1733;0x06C5;1;tone[1].lfo1.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1734;0x06C6;1;tone[1].lfo1.rate;uint8_t;Tono;JD-08.hpp;284;14;LFO1 RATE;Sí;Sí;H · cotejar en hardware
+1735;0x06C7;1;tone[1].lfo1.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;96;LFO1 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1736;0x06C8;1;tone[1].lfo1.delay;uint8_t;Tono;JD-08.hpp;286;15;LFO1 DELAY;Sí;Sí;H · cotejar en hardware
+1737;0x06C9;1;tone[1].lfo1.fade;int8_t;Tono;JD-08.hpp;288;16;LFO1 FADE;Sí;Sí;H · cotejar en hardware
+1738;0x06CA;1;tone[1].lfo1.offset;uint8_t;Tono;JD-08.hpp;290;17;LFO1 OFFSET;Sí;Sí;H · cotejar en hardware
+1739;0x06CB;1;tone[1].lfo1.keyTrigger;uint8_t;Tono;JD-08.hpp;291;18;LFO1 KEY TRG;Sí;Sí;H · cotejar en hardware
+1740;0x06CC;1;tone[1].lfo2.waveform;uint8_t;Tono;JD-08.hpp;282;23;LFO2 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1741;0x06CD;1;tone[1].lfo2.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1742;0x06CE;1;tone[1].lfo2.rate;uint8_t;Tono;JD-08.hpp;284;20;LFO2 RATE;Sí;Sí;H · cotejar en hardware
+1743;0x06CF;1;tone[1].lfo2.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;97;LFO2 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1744;0x06D0;1;tone[1].lfo2.delay;uint8_t;Tono;JD-08.hpp;286;21;LFO2 DELAY;Sí;Sí;H · cotejar en hardware
+1745;0x06D1;1;tone[1].lfo2.fade;int8_t;Tono;JD-08.hpp;288;22;LFO2 FADE;Sí;Sí;H · cotejar en hardware
+1746;0x06D2;1;tone[1].lfo2.offset;uint8_t;Tono;JD-08.hpp;290;24;LFO2 OFFSET;Sí;Sí;H · cotejar en hardware
+1747;0x06D3;1;tone[1].lfo2.keyTrigger;uint8_t;Tono;JD-08.hpp;291;25;LFO2 KEY TRG;Sí;Sí;H · cotejar en hardware
+1748;0x06D4;1;tone[1].wg.waveformLSB;uint8_t;Tono;JD-08.hpp;297;72;WAVEFORM (TX: ENCODER) (RX: 0-108);Sí;Sí;H · cotejar en hardware
+1749;0x06D5;1;tone[1].wg.unknown1637_00;uint8_t;Conservar;JD-08.hpp;298;;;;;
+1750;0x06D6;1;tone[1].wg.unknown1638_00;uint8_t;Conservar;JD-08.hpp;299;;;;;
+1751;0x06D7;1;tone[1].wg.gain;int8_t;Tono;JD-08.hpp;301;;;;;
+1752;0x06D8;1;tone[1].wg.pitchCoarse;int8_t;Tono;JD-08.hpp;302;79;PITCH COARSE;Sí;Sí;H · cotejar en hardware
+1753;0x06D9;1;tone[1].wg.pitchFine;int8_t;Tono;JD-08.hpp;303;80;PITCH FINE;Sí;Sí;H · cotejar en hardware
+1754;0x06DA;1;tone[1].wg.pitchRandom;uint8_t;Tono;JD-08.hpp;305;81;PITCH RANDOM;Sí;Sí;H · cotejar en hardware
+1755;0x06DB;1;tone[1].wg.keyFollow;uint8_t;Tono;JD-08.hpp;306;82;PITCH KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1756;0x06DC;1;tone[1].wg.benderSwitch;uint8_t;Tono;JD-08.hpp;307;;;;;
+1757;0x06DD;1;tone[1].wg.aTouchBend;int8_t;Tono;JD-08.hpp;309;;;;;
+1758;0x06DE;1;tone[1].wg.lfo1Sens;int8_t;Tono;JD-08.hpp;310;83;WG LFO1 DEPTH;Sí;Sí;H · cotejar en hardware
+1759;0x06DF;1;tone[1].wg.lfo2Sens;int8_t;Tono;JD-08.hpp;311;85;WG LFO2 DEPTH;Sí;Sí;H · cotejar en hardware
+1760;0x06E0;1;tone[1].wg.leverSens;int8_t;Tono;JD-08.hpp;312;;;;;
+1761;0x06E1;1;tone[1].wg.aTouchModSens;int8_t;Tono;JD-08.hpp;313;;;;;
+1762;0x06E2;1;tone[1].pitchEnv.velo;int8_t;Tono;JD-08.hpp;319;;;;;
+1763;0x06E3;1;tone[1].pitchEnv.timeVelo;int8_t;Tono;JD-08.hpp;320;;;;;
+1764;0x06E4;1;tone[1].pitchEnv.timeKF;int8_t;Tono;JD-08.hpp;321;26;PITCH ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1765;0x06E5;1;tone[1].pitchEnv.level0;int8_t;Tono;JD-08.hpp;322;27;PITCH ENVELOPE L0;Sí;Sí;H · cotejar en hardware
+1766;0x06E6;1;tone[1].pitchEnv.level1;int8_t;Tono;JD-08.hpp;323;29;PITCH ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1767;0x06E7;1;tone[1].pitchEnv.level2;int8_t;Tono;JD-08.hpp;324;35;PITCH ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1768;0x06E8;1;tone[1].pitchEnv.time1;uint8_t;Tono;JD-08.hpp;326;28;PITCH ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1769;0x06E9;1;tone[1].pitchEnv.time2;uint8_t;Tono;JD-08.hpp;327;30;PITCH ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1770;0x06EA;1;tone[1].pitchEnv.time3;uint8_t;Tono;JD-08.hpp;328;31;PITCH ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1771;0x06EB;1;tone[1].tvf.filterMode;uint8_t;Tono;JD-08.hpp;334;86;TVF FILTER MODE;Sí;Sí;H · cotejar en hardware
+1772;0x06EC;1;tone[1].tvf.cutoffFreq;uint8_t;Tono;JD-08.hpp;335;3;TVF CUTOFF;Sí;Sí;H · cotejar en hardware
+1773;0x06ED;1;tone[1].tvf.resonance;uint8_t;Tono;JD-08.hpp;336;9;TVF RESONANSE;Sí;Sí;H · cotejar en hardware
+1774;0x06EE;1;tone[1].tvf.keyFollow;uint8_t;Tono;JD-08.hpp;337;89;TVF KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1775;0x06EF;1;tone[1].tvf.aTouchSens;int8_t;Tono;JD-08.hpp;339;;;;;
+1776;0x06F0;1;tone[1].tvf.lfoSelect;uint8_t;Tono;JD-08.hpp;341;90;TVF LFO SELECT;Sí;Sí;H · cotejar en hardware
+1777;0x06F1;1;tone[1].tvf.lfoDepth;int8_t;Tono;JD-08.hpp;343;102;TVF LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1778;0x06F2;1;tone[1].tvf.envDepth;int8_t;Tono;JD-08.hpp;344;87;TVF ENVELOPE DEPTH;Sí;Sí;H · cotejar en hardware
+1779;0x06F3;1;tone[1].tvfEnv.velo;int8_t;Tono;JD-08.hpp;350;;;;;
+1780;0x06F4;1;tone[1].tvfEnv.timeVelo;int8_t;Tono;JD-08.hpp;351;;;;;
+1781;0x06F5;1;tone[1].tvfEnv.timeKF;int8_t;Tono;JD-08.hpp;352;46;FILTER ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1782;0x06F6;1;tone[1].tvfEnv.level1;uint8_t;Tono;JD-08.hpp;354;48;FILTER ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1783;0x06F7;1;tone[1].tvfEnv.level2;uint8_t;Tono;JD-08.hpp;355;51;FILTER ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1784;0x06F8;1;tone[1].tvfEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;356;53;FILTER ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1785;0x06F9;1;tone[1].tvfEnv.level4;uint8_t;Tono;JD-08.hpp;357;56;FILTER ENVELOPE L4;Sí;Sí;H · cotejar en hardware
+1786;0x06FA;1;tone[1].tvfEnv.time1;uint8_t;Tono;JD-08.hpp;358;47;FILTER ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1787;0x06FB;1;tone[1].tvfEnv.time2;uint8_t;Tono;JD-08.hpp;359;50;FILTER ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1788;0x06FC;1;tone[1].tvfEnv.time3;uint8_t;Tono;JD-08.hpp;360;52;FILTER ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1789;0x06FD;1;tone[1].tvfEnv.time4;uint8_t;Tono;JD-08.hpp;361;54;FILTER ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1790;0x06FE;1;tone[1].tva.biasDirection;uint8_t;Tono;JD-08.hpp;367;106;TVA BIAS DIRECTION;Sí;Sí;H · cotejar en hardware
+1791;0x06FF;1;tone[1].tva.biasPoint;uint8_t;Tono;JD-08.hpp;368;104;TVA BIAS POINT;Sí;Sí;H · cotejar en hardware
+1792;0x0700;1;tone[1].tva.biasLevel;int8_t;Tono;JD-08.hpp;370;105;TVA BIAS LEVEL;Sí;Sí;H · cotejar en hardware
+1793;0x0701;1;tone[1].tva.level;uint8_t;Tono;JD-08.hpp;372;103;TVA LEVEL;Sí;Sí;H · cotejar en hardware
+1794;0x0702;1;tone[1].tva.aTouchSens;int8_t;Tono;JD-08.hpp;374;;;;;
+1795;0x0703;1;tone[1].tva.lfoSelect;uint8_t;Tono;JD-08.hpp;376;107;TVA LFO SELECT;Sí;Sí;H · cotejar en hardware
+1796;0x0704;1;tone[1].tva.lfoDepth;int8_t;Tono;JD-08.hpp;378;108;TVA LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1797;0x0705;1;tone[1].tvaEnv.velo;int8_t;Tono;JD-08.hpp;384;;;;;
+1798;0x0706;1;tone[1].tvaEnv.timeVelo;int8_t;Tono;JD-08.hpp;385;;;;;
+1799;0x0707;1;tone[1].tvaEnv.timeKF;int8_t;Tono;JD-08.hpp;386;55;AMP ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1800;0x0708;1;tone[1].tvaEnv.level1;uint8_t;Tono;JD-08.hpp;388;58;AMP ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1801;0x0709;1;tone[1].tvaEnv.level2;uint8_t;Tono;JD-08.hpp;389;60;AMP ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1802;0x070A;1;tone[1].tvaEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;390;62;AMP ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1803;0x070B;1;tone[1].tvaEnv.time1;uint8_t;Tono;JD-08.hpp;391;57;AMP ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1804;0x070C;1;tone[1].tvaEnv.time2;uint8_t;Tono;JD-08.hpp;392;59;AMP ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1805;0x070D;1;tone[1].tvaEnv.time3;uint8_t;Tono;JD-08.hpp;393;61;AMP ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1806;0x070E;1;tone[1].tvaEnv.time4;uint8_t;Tono;JD-08.hpp;394;63;AMP ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1807;0x070F;1;tone[1].padding;uint8_t;Conservar;JD-08.hpp;406;;;;;
+1808;0x0710;1;tone[2].common.layerEnabled;uint8_t;Tono;JD-08.hpp;273;111;LAYER;Sí;Sí;H · cotejar en hardware
+1809;0x0711;1;tone[2].common.layerSelected;uint8_t;Tono;JD-08.hpp;274;112;ACTIVE;Sí;Sí;H · cotejar en hardware
+1810;0x0712;1;tone[2].common.velocityCurve;uint8_t;Tono;JD-08.hpp;275;;;;;
+1811;0x0713;1;tone[2].common.holdControl;uint8_t;Tono;JD-08.hpp;276;;;;;
+1812;0x0714;1;tone[2].lfo1.waveform;uint8_t;Tono;JD-08.hpp;282;19;LFO1 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1813;0x0715;1;tone[2].lfo1.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1814;0x0716;1;tone[2].lfo1.rate;uint8_t;Tono;JD-08.hpp;284;14;LFO1 RATE;Sí;Sí;H · cotejar en hardware
+1815;0x0717;1;tone[2].lfo1.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;96;LFO1 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1816;0x0718;1;tone[2].lfo1.delay;uint8_t;Tono;JD-08.hpp;286;15;LFO1 DELAY;Sí;Sí;H · cotejar en hardware
+1817;0x0719;1;tone[2].lfo1.fade;int8_t;Tono;JD-08.hpp;288;16;LFO1 FADE;Sí;Sí;H · cotejar en hardware
+1818;0x071A;1;tone[2].lfo1.offset;uint8_t;Tono;JD-08.hpp;290;17;LFO1 OFFSET;Sí;Sí;H · cotejar en hardware
+1819;0x071B;1;tone[2].lfo1.keyTrigger;uint8_t;Tono;JD-08.hpp;291;18;LFO1 KEY TRG;Sí;Sí;H · cotejar en hardware
+1820;0x071C;1;tone[2].lfo2.waveform;uint8_t;Tono;JD-08.hpp;282;23;LFO2 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1821;0x071D;1;tone[2].lfo2.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1822;0x071E;1;tone[2].lfo2.rate;uint8_t;Tono;JD-08.hpp;284;20;LFO2 RATE;Sí;Sí;H · cotejar en hardware
+1823;0x071F;1;tone[2].lfo2.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;97;LFO2 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1824;0x0720;1;tone[2].lfo2.delay;uint8_t;Tono;JD-08.hpp;286;21;LFO2 DELAY;Sí;Sí;H · cotejar en hardware
+1825;0x0721;1;tone[2].lfo2.fade;int8_t;Tono;JD-08.hpp;288;22;LFO2 FADE;Sí;Sí;H · cotejar en hardware
+1826;0x0722;1;tone[2].lfo2.offset;uint8_t;Tono;JD-08.hpp;290;24;LFO2 OFFSET;Sí;Sí;H · cotejar en hardware
+1827;0x0723;1;tone[2].lfo2.keyTrigger;uint8_t;Tono;JD-08.hpp;291;25;LFO2 KEY TRG;Sí;Sí;H · cotejar en hardware
+1828;0x0724;1;tone[2].wg.waveformLSB;uint8_t;Tono;JD-08.hpp;297;72;WAVEFORM (TX: ENCODER) (RX: 0-108);Sí;Sí;H · cotejar en hardware
+1829;0x0725;1;tone[2].wg.unknown1637_00;uint8_t;Conservar;JD-08.hpp;298;;;;;
+1830;0x0726;1;tone[2].wg.unknown1638_00;uint8_t;Conservar;JD-08.hpp;299;;;;;
+1831;0x0727;1;tone[2].wg.gain;int8_t;Tono;JD-08.hpp;301;;;;;
+1832;0x0728;1;tone[2].wg.pitchCoarse;int8_t;Tono;JD-08.hpp;302;79;PITCH COARSE;Sí;Sí;H · cotejar en hardware
+1833;0x0729;1;tone[2].wg.pitchFine;int8_t;Tono;JD-08.hpp;303;80;PITCH FINE;Sí;Sí;H · cotejar en hardware
+1834;0x072A;1;tone[2].wg.pitchRandom;uint8_t;Tono;JD-08.hpp;305;81;PITCH RANDOM;Sí;Sí;H · cotejar en hardware
+1835;0x072B;1;tone[2].wg.keyFollow;uint8_t;Tono;JD-08.hpp;306;82;PITCH KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1836;0x072C;1;tone[2].wg.benderSwitch;uint8_t;Tono;JD-08.hpp;307;;;;;
+1837;0x072D;1;tone[2].wg.aTouchBend;int8_t;Tono;JD-08.hpp;309;;;;;
+1838;0x072E;1;tone[2].wg.lfo1Sens;int8_t;Tono;JD-08.hpp;310;83;WG LFO1 DEPTH;Sí;Sí;H · cotejar en hardware
+1839;0x072F;1;tone[2].wg.lfo2Sens;int8_t;Tono;JD-08.hpp;311;85;WG LFO2 DEPTH;Sí;Sí;H · cotejar en hardware
+1840;0x0730;1;tone[2].wg.leverSens;int8_t;Tono;JD-08.hpp;312;;;;;
+1841;0x0731;1;tone[2].wg.aTouchModSens;int8_t;Tono;JD-08.hpp;313;;;;;
+1842;0x0732;1;tone[2].pitchEnv.velo;int8_t;Tono;JD-08.hpp;319;;;;;
+1843;0x0733;1;tone[2].pitchEnv.timeVelo;int8_t;Tono;JD-08.hpp;320;;;;;
+1844;0x0734;1;tone[2].pitchEnv.timeKF;int8_t;Tono;JD-08.hpp;321;26;PITCH ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1845;0x0735;1;tone[2].pitchEnv.level0;int8_t;Tono;JD-08.hpp;322;27;PITCH ENVELOPE L0;Sí;Sí;H · cotejar en hardware
+1846;0x0736;1;tone[2].pitchEnv.level1;int8_t;Tono;JD-08.hpp;323;29;PITCH ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1847;0x0737;1;tone[2].pitchEnv.level2;int8_t;Tono;JD-08.hpp;324;35;PITCH ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1848;0x0738;1;tone[2].pitchEnv.time1;uint8_t;Tono;JD-08.hpp;326;28;PITCH ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1849;0x0739;1;tone[2].pitchEnv.time2;uint8_t;Tono;JD-08.hpp;327;30;PITCH ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1850;0x073A;1;tone[2].pitchEnv.time3;uint8_t;Tono;JD-08.hpp;328;31;PITCH ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1851;0x073B;1;tone[2].tvf.filterMode;uint8_t;Tono;JD-08.hpp;334;86;TVF FILTER MODE;Sí;Sí;H · cotejar en hardware
+1852;0x073C;1;tone[2].tvf.cutoffFreq;uint8_t;Tono;JD-08.hpp;335;3;TVF CUTOFF;Sí;Sí;H · cotejar en hardware
+1853;0x073D;1;tone[2].tvf.resonance;uint8_t;Tono;JD-08.hpp;336;9;TVF RESONANSE;Sí;Sí;H · cotejar en hardware
+1854;0x073E;1;tone[2].tvf.keyFollow;uint8_t;Tono;JD-08.hpp;337;89;TVF KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1855;0x073F;1;tone[2].tvf.aTouchSens;int8_t;Tono;JD-08.hpp;339;;;;;
+1856;0x0740;1;tone[2].tvf.lfoSelect;uint8_t;Tono;JD-08.hpp;341;90;TVF LFO SELECT;Sí;Sí;H · cotejar en hardware
+1857;0x0741;1;tone[2].tvf.lfoDepth;int8_t;Tono;JD-08.hpp;343;102;TVF LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1858;0x0742;1;tone[2].tvf.envDepth;int8_t;Tono;JD-08.hpp;344;87;TVF ENVELOPE DEPTH;Sí;Sí;H · cotejar en hardware
+1859;0x0743;1;tone[2].tvfEnv.velo;int8_t;Tono;JD-08.hpp;350;;;;;
+1860;0x0744;1;tone[2].tvfEnv.timeVelo;int8_t;Tono;JD-08.hpp;351;;;;;
+1861;0x0745;1;tone[2].tvfEnv.timeKF;int8_t;Tono;JD-08.hpp;352;46;FILTER ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1862;0x0746;1;tone[2].tvfEnv.level1;uint8_t;Tono;JD-08.hpp;354;48;FILTER ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1863;0x0747;1;tone[2].tvfEnv.level2;uint8_t;Tono;JD-08.hpp;355;51;FILTER ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1864;0x0748;1;tone[2].tvfEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;356;53;FILTER ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1865;0x0749;1;tone[2].tvfEnv.level4;uint8_t;Tono;JD-08.hpp;357;56;FILTER ENVELOPE L4;Sí;Sí;H · cotejar en hardware
+1866;0x074A;1;tone[2].tvfEnv.time1;uint8_t;Tono;JD-08.hpp;358;47;FILTER ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1867;0x074B;1;tone[2].tvfEnv.time2;uint8_t;Tono;JD-08.hpp;359;50;FILTER ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1868;0x074C;1;tone[2].tvfEnv.time3;uint8_t;Tono;JD-08.hpp;360;52;FILTER ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1869;0x074D;1;tone[2].tvfEnv.time4;uint8_t;Tono;JD-08.hpp;361;54;FILTER ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1870;0x074E;1;tone[2].tva.biasDirection;uint8_t;Tono;JD-08.hpp;367;106;TVA BIAS DIRECTION;Sí;Sí;H · cotejar en hardware
+1871;0x074F;1;tone[2].tva.biasPoint;uint8_t;Tono;JD-08.hpp;368;104;TVA BIAS POINT;Sí;Sí;H · cotejar en hardware
+1872;0x0750;1;tone[2].tva.biasLevel;int8_t;Tono;JD-08.hpp;370;105;TVA BIAS LEVEL;Sí;Sí;H · cotejar en hardware
+1873;0x0751;1;tone[2].tva.level;uint8_t;Tono;JD-08.hpp;372;103;TVA LEVEL;Sí;Sí;H · cotejar en hardware
+1874;0x0752;1;tone[2].tva.aTouchSens;int8_t;Tono;JD-08.hpp;374;;;;;
+1875;0x0753;1;tone[2].tva.lfoSelect;uint8_t;Tono;JD-08.hpp;376;107;TVA LFO SELECT;Sí;Sí;H · cotejar en hardware
+1876;0x0754;1;tone[2].tva.lfoDepth;int8_t;Tono;JD-08.hpp;378;108;TVA LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1877;0x0755;1;tone[2].tvaEnv.velo;int8_t;Tono;JD-08.hpp;384;;;;;
+1878;0x0756;1;tone[2].tvaEnv.timeVelo;int8_t;Tono;JD-08.hpp;385;;;;;
+1879;0x0757;1;tone[2].tvaEnv.timeKF;int8_t;Tono;JD-08.hpp;386;55;AMP ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1880;0x0758;1;tone[2].tvaEnv.level1;uint8_t;Tono;JD-08.hpp;388;58;AMP ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1881;0x0759;1;tone[2].tvaEnv.level2;uint8_t;Tono;JD-08.hpp;389;60;AMP ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1882;0x075A;1;tone[2].tvaEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;390;62;AMP ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1883;0x075B;1;tone[2].tvaEnv.time1;uint8_t;Tono;JD-08.hpp;391;57;AMP ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1884;0x075C;1;tone[2].tvaEnv.time2;uint8_t;Tono;JD-08.hpp;392;59;AMP ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1885;0x075D;1;tone[2].tvaEnv.time3;uint8_t;Tono;JD-08.hpp;393;61;AMP ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1886;0x075E;1;tone[2].tvaEnv.time4;uint8_t;Tono;JD-08.hpp;394;63;AMP ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1887;0x075F;1;tone[2].padding;uint8_t;Conservar;JD-08.hpp;406;;;;;
+1888;0x0760;1;tone[3].common.layerEnabled;uint8_t;Tono;JD-08.hpp;273;111;LAYER;Sí;Sí;H · cotejar en hardware
+1889;0x0761;1;tone[3].common.layerSelected;uint8_t;Tono;JD-08.hpp;274;112;ACTIVE;Sí;Sí;H · cotejar en hardware
+1890;0x0762;1;tone[3].common.velocityCurve;uint8_t;Tono;JD-08.hpp;275;;;;;
+1891;0x0763;1;tone[3].common.holdControl;uint8_t;Tono;JD-08.hpp;276;;;;;
+1892;0x0764;1;tone[3].lfo1.waveform;uint8_t;Tono;JD-08.hpp;282;19;LFO1 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1893;0x0765;1;tone[3].lfo1.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1894;0x0766;1;tone[3].lfo1.rate;uint8_t;Tono;JD-08.hpp;284;14;LFO1 RATE;Sí;Sí;H · cotejar en hardware
+1895;0x0767;1;tone[3].lfo1.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;96;LFO1 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1896;0x0768;1;tone[3].lfo1.delay;uint8_t;Tono;JD-08.hpp;286;15;LFO1 DELAY;Sí;Sí;H · cotejar en hardware
+1897;0x0769;1;tone[3].lfo1.fade;int8_t;Tono;JD-08.hpp;288;16;LFO1 FADE;Sí;Sí;H · cotejar en hardware
+1898;0x076A;1;tone[3].lfo1.offset;uint8_t;Tono;JD-08.hpp;290;17;LFO1 OFFSET;Sí;Sí;H · cotejar en hardware
+1899;0x076B;1;tone[3].lfo1.keyTrigger;uint8_t;Tono;JD-08.hpp;291;18;LFO1 KEY TRG;Sí;Sí;H · cotejar en hardware
+1900;0x076C;1;tone[3].lfo2.waveform;uint8_t;Tono;JD-08.hpp;282;23;LFO2 WAVEFORM;Sí;Sí;H · cotejar en hardware
+1901;0x076D;1;tone[3].lfo2.tempoSync;uint8_t;Tono;JD-08.hpp;283;;;;;
+1902;0x076E;1;tone[3].lfo2.rate;uint8_t;Tono;JD-08.hpp;284;20;LFO2 RATE;Sí;Sí;H · cotejar en hardware
+1903;0x076F;1;tone[3].lfo2.rateWithTempoSync;uint8_t;Tono;JD-08.hpp;285;97;LFO2 RATE (Rate sync);Sí;Sí;H · cotejar en hardware
+1904;0x0770;1;tone[3].lfo2.delay;uint8_t;Tono;JD-08.hpp;286;21;LFO2 DELAY;Sí;Sí;H · cotejar en hardware
+1905;0x0771;1;tone[3].lfo2.fade;int8_t;Tono;JD-08.hpp;288;22;LFO2 FADE;Sí;Sí;H · cotejar en hardware
+1906;0x0772;1;tone[3].lfo2.offset;uint8_t;Tono;JD-08.hpp;290;24;LFO2 OFFSET;Sí;Sí;H · cotejar en hardware
+1907;0x0773;1;tone[3].lfo2.keyTrigger;uint8_t;Tono;JD-08.hpp;291;25;LFO2 KEY TRG;Sí;Sí;H · cotejar en hardware
+1908;0x0774;1;tone[3].wg.waveformLSB;uint8_t;Tono;JD-08.hpp;297;72;WAVEFORM (TX: ENCODER) (RX: 0-108);Sí;Sí;H · cotejar en hardware
+1909;0x0775;1;tone[3].wg.unknown1637_00;uint8_t;Conservar;JD-08.hpp;298;;;;;
+1910;0x0776;1;tone[3].wg.unknown1638_00;uint8_t;Conservar;JD-08.hpp;299;;;;;
+1911;0x0777;1;tone[3].wg.gain;int8_t;Tono;JD-08.hpp;301;;;;;
+1912;0x0778;1;tone[3].wg.pitchCoarse;int8_t;Tono;JD-08.hpp;302;79;PITCH COARSE;Sí;Sí;H · cotejar en hardware
+1913;0x0779;1;tone[3].wg.pitchFine;int8_t;Tono;JD-08.hpp;303;80;PITCH FINE;Sí;Sí;H · cotejar en hardware
+1914;0x077A;1;tone[3].wg.pitchRandom;uint8_t;Tono;JD-08.hpp;305;81;PITCH RANDOM;Sí;Sí;H · cotejar en hardware
+1915;0x077B;1;tone[3].wg.keyFollow;uint8_t;Tono;JD-08.hpp;306;82;PITCH KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1916;0x077C;1;tone[3].wg.benderSwitch;uint8_t;Tono;JD-08.hpp;307;;;;;
+1917;0x077D;1;tone[3].wg.aTouchBend;int8_t;Tono;JD-08.hpp;309;;;;;
+1918;0x077E;1;tone[3].wg.lfo1Sens;int8_t;Tono;JD-08.hpp;310;83;WG LFO1 DEPTH;Sí;Sí;H · cotejar en hardware
+1919;0x077F;1;tone[3].wg.lfo2Sens;int8_t;Tono;JD-08.hpp;311;85;WG LFO2 DEPTH;Sí;Sí;H · cotejar en hardware
+1920;0x0780;1;tone[3].wg.leverSens;int8_t;Tono;JD-08.hpp;312;;;;;
+1921;0x0781;1;tone[3].wg.aTouchModSens;int8_t;Tono;JD-08.hpp;313;;;;;
+1922;0x0782;1;tone[3].pitchEnv.velo;int8_t;Tono;JD-08.hpp;319;;;;;
+1923;0x0783;1;tone[3].pitchEnv.timeVelo;int8_t;Tono;JD-08.hpp;320;;;;;
+1924;0x0784;1;tone[3].pitchEnv.timeKF;int8_t;Tono;JD-08.hpp;321;26;PITCH ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1925;0x0785;1;tone[3].pitchEnv.level0;int8_t;Tono;JD-08.hpp;322;27;PITCH ENVELOPE L0;Sí;Sí;H · cotejar en hardware
+1926;0x0786;1;tone[3].pitchEnv.level1;int8_t;Tono;JD-08.hpp;323;29;PITCH ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1927;0x0787;1;tone[3].pitchEnv.level2;int8_t;Tono;JD-08.hpp;324;35;PITCH ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1928;0x0788;1;tone[3].pitchEnv.time1;uint8_t;Tono;JD-08.hpp;326;28;PITCH ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1929;0x0789;1;tone[3].pitchEnv.time2;uint8_t;Tono;JD-08.hpp;327;30;PITCH ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1930;0x078A;1;tone[3].pitchEnv.time3;uint8_t;Tono;JD-08.hpp;328;31;PITCH ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1931;0x078B;1;tone[3].tvf.filterMode;uint8_t;Tono;JD-08.hpp;334;86;TVF FILTER MODE;Sí;Sí;H · cotejar en hardware
+1932;0x078C;1;tone[3].tvf.cutoffFreq;uint8_t;Tono;JD-08.hpp;335;3;TVF CUTOFF;Sí;Sí;H · cotejar en hardware
+1933;0x078D;1;tone[3].tvf.resonance;uint8_t;Tono;JD-08.hpp;336;9;TVF RESONANSE;Sí;Sí;H · cotejar en hardware
+1934;0x078E;1;tone[3].tvf.keyFollow;uint8_t;Tono;JD-08.hpp;337;89;TVF KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1935;0x078F;1;tone[3].tvf.aTouchSens;int8_t;Tono;JD-08.hpp;339;;;;;
+1936;0x0790;1;tone[3].tvf.lfoSelect;uint8_t;Tono;JD-08.hpp;341;90;TVF LFO SELECT;Sí;Sí;H · cotejar en hardware
+1937;0x0791;1;tone[3].tvf.lfoDepth;int8_t;Tono;JD-08.hpp;343;102;TVF LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1938;0x0792;1;tone[3].tvf.envDepth;int8_t;Tono;JD-08.hpp;344;87;TVF ENVELOPE DEPTH;Sí;Sí;H · cotejar en hardware
+1939;0x0793;1;tone[3].tvfEnv.velo;int8_t;Tono;JD-08.hpp;350;;;;;
+1940;0x0794;1;tone[3].tvfEnv.timeVelo;int8_t;Tono;JD-08.hpp;351;;;;;
+1941;0x0795;1;tone[3].tvfEnv.timeKF;int8_t;Tono;JD-08.hpp;352;46;FILTER ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1942;0x0796;1;tone[3].tvfEnv.level1;uint8_t;Tono;JD-08.hpp;354;48;FILTER ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1943;0x0797;1;tone[3].tvfEnv.level2;uint8_t;Tono;JD-08.hpp;355;51;FILTER ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1944;0x0798;1;tone[3].tvfEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;356;53;FILTER ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1945;0x0799;1;tone[3].tvfEnv.level4;uint8_t;Tono;JD-08.hpp;357;56;FILTER ENVELOPE L4;Sí;Sí;H · cotejar en hardware
+1946;0x079A;1;tone[3].tvfEnv.time1;uint8_t;Tono;JD-08.hpp;358;47;FILTER ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1947;0x079B;1;tone[3].tvfEnv.time2;uint8_t;Tono;JD-08.hpp;359;50;FILTER ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1948;0x079C;1;tone[3].tvfEnv.time3;uint8_t;Tono;JD-08.hpp;360;52;FILTER ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1949;0x079D;1;tone[3].tvfEnv.time4;uint8_t;Tono;JD-08.hpp;361;54;FILTER ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1950;0x079E;1;tone[3].tva.biasDirection;uint8_t;Tono;JD-08.hpp;367;106;TVA BIAS DIRECTION;Sí;Sí;H · cotejar en hardware
+1951;0x079F;1;tone[3].tva.biasPoint;uint8_t;Tono;JD-08.hpp;368;104;TVA BIAS POINT;Sí;Sí;H · cotejar en hardware
+1952;0x07A0;1;tone[3].tva.biasLevel;int8_t;Tono;JD-08.hpp;370;105;TVA BIAS LEVEL;Sí;Sí;H · cotejar en hardware
+1953;0x07A1;1;tone[3].tva.level;uint8_t;Tono;JD-08.hpp;372;103;TVA LEVEL;Sí;Sí;H · cotejar en hardware
+1954;0x07A2;1;tone[3].tva.aTouchSens;int8_t;Tono;JD-08.hpp;374;;;;;
+1955;0x07A3;1;tone[3].tva.lfoSelect;uint8_t;Tono;JD-08.hpp;376;107;TVA LFO SELECT;Sí;Sí;H · cotejar en hardware
+1956;0x07A4;1;tone[3].tva.lfoDepth;int8_t;Tono;JD-08.hpp;378;108;TVA LFO DEPTH;Sí;Sí;H · cotejar en hardware
+1957;0x07A5;1;tone[3].tvaEnv.velo;int8_t;Tono;JD-08.hpp;384;;;;;
+1958;0x07A6;1;tone[3].tvaEnv.timeVelo;int8_t;Tono;JD-08.hpp;385;;;;;
+1959;0x07A7;1;tone[3].tvaEnv.timeKF;int8_t;Tono;JD-08.hpp;386;55;AMP ENVELOPE TIME KEY FOLLOW;Sí;Sí;H · cotejar en hardware
+1960;0x07A8;1;tone[3].tvaEnv.level1;uint8_t;Tono;JD-08.hpp;388;58;AMP ENVELOPE L1;Sí;Sí;H · cotejar en hardware
+1961;0x07A9;1;tone[3].tvaEnv.level2;uint8_t;Tono;JD-08.hpp;389;60;AMP ENVELOPE L2;Sí;Sí;H · cotejar en hardware
+1962;0x07AA;1;tone[3].tvaEnv.sustainLevel;uint8_t;Tono;JD-08.hpp;390;62;AMP ENVELOPE SUSTAIN LEVEL;Sí;Sí;H · cotejar en hardware
+1963;0x07AB;1;tone[3].tvaEnv.time1;uint8_t;Tono;JD-08.hpp;391;57;AMP ENVELOPE T1;Sí;Sí;H · cotejar en hardware
+1964;0x07AC;1;tone[3].tvaEnv.time2;uint8_t;Tono;JD-08.hpp;392;59;AMP ENVELOPE T2;Sí;Sí;H · cotejar en hardware
+1965;0x07AD;1;tone[3].tvaEnv.time3;uint8_t;Tono;JD-08.hpp;393;61;AMP ENVELOPE T3;Sí;Sí;H · cotejar en hardware
+1966;0x07AE;1;tone[3].tvaEnv.time4;uint8_t;Tono;JD-08.hpp;394;63;AMP ENVELOPE T4;Sí;Sí;H · cotejar en hardware
+1967;0x07AF;1;tone[3].padding;uint8_t;Conservar;JD-08.hpp;406;;;;;
+1968;0x07B0;1;effectsGroupB.groupBsequence;uint8_t;Patch;JD-08.hpp;492;;;;;
+1969;0x07B1;1;effectsGroupB.delayEnabled;uint8_t;Patch;JD-08.hpp;493;;;;;
+1970;0x07B2;1;effectsGroupB.delayCenterTempoSync;uint8_t;Patch;JD-08.hpp;494;;;;;
+1971;0x07B3;1;effectsGroupB.delayCenterTap;uint8_t;Patch;JD-08.hpp;495;;;;;
+1972;0x07B4;1;effectsGroupB.delayCenterTapWithSync;uint8_t;Patch;JD-08.hpp;496;;;;;
+1973;0x07B5;1;effectsGroupB.delayLeftTempoSync;uint8_t;Patch;JD-08.hpp;497;;;;;
+1974;0x07B6;1;effectsGroupB.delayLeftTap;uint8_t;Patch;JD-08.hpp;498;;;;;
+1975;0x07B7;1;effectsGroupB.delayLeftTapWithSync;uint8_t;Patch;JD-08.hpp;499;;;;;
+1976;0x07B8;1;effectsGroupB.delayRightTempoSync;uint8_t;Patch;JD-08.hpp;500;;;;;
+1977;0x07B9;1;effectsGroupB.delayRightTap;uint8_t;Patch;JD-08.hpp;501;;;;;
+1978;0x07BA;1;effectsGroupB.delayRightTapWithSync;uint8_t;Patch;JD-08.hpp;502;;;;;
+1979;0x07BB;1;effectsGroupB.delayCenterLevel;uint8_t;Patch;JD-08.hpp;503;94;FX B DELAY C LEVEL;No;Sí;H · cotejar en hardware
+1980;0x07BC;1;effectsGroupB.delayLeftLevel;uint8_t;Patch;JD-08.hpp;504;92;FX B DELAY L LEVEL;No;Sí;H · cotejar en hardware
+1981;0x07BD;1;effectsGroupB.delayRightLevel;uint8_t;Patch;JD-08.hpp;505;95;FX B DELAY R LEVEL;No;Sí;H · cotejar en hardware
+1982;0x07BE;1;effectsGroupB.delayFeedback;uint8_t;Patch;JD-08.hpp;506;;;;;
+1983;0x07BF;1;effectsGroupB.chorusEnabled;uint8_t;Patch;JD-08.hpp;508;;;;;
+1984;0x07C0;1;effectsGroupB.chorusRate;uint8_t;Patch;JD-08.hpp;509;;;;;
+1985;0x07C1;1;effectsGroupB.chorusDepth;uint8_t;Patch;JD-08.hpp;510;;;;;
+1986;0x07C2;1;effectsGroupB.chorusDelayTime;uint8_t;Patch;JD-08.hpp;511;;;;;
+1987;0x07C3;1;effectsGroupB.chorusFeedback;uint8_t;Patch;JD-08.hpp;512;;;;;
+1988;0x07C4;1;effectsGroupB.chorusLevel;uint8_t;Patch;JD-08.hpp;513;93;FX B CHORUS LEVEL;No;Sí;H · cotejar en hardware
+1989;0x07C5;1;effectsGroupB.reverbEnabled;uint8_t;Patch;JD-08.hpp;515;;;;;
+1990;0x07C6;1;effectsGroupB.reverbType;uint8_t;Patch;JD-08.hpp;516;;;;;
+1991;0x07C7;1;effectsGroupB.reverbPreDelay;uint8_t;Patch;JD-08.hpp;517;;;;;
+1992;0x07C8;1;effectsGroupB.reverbEarlyRefLevel;uint8_t;Patch;JD-08.hpp;518;;;;;
+1993;0x07C9;1;effectsGroupB.reverbHFDamp;uint8_t;Patch;JD-08.hpp;519;;;;;
+1994;0x07CA;1;effectsGroupB.reverbTime;uint8_t;Patch;JD-08.hpp;520;13;FX B REVERB TIME;No;Sí;H · cotejar en hardware
+1995;0x07CB;1;effectsGroupB.reverbLevel;uint8_t;Patch;JD-08.hpp;521;91;FX B REVERB LEVEL;No;Sí;H · cotejar en hardware
+1996;0x07CC;1;effectsGroupB.effectsBalanceGroupB;uint8_t;Patch;JD-08.hpp;523;;;;;
+1997;0x07CD;1;effectsGroupB.effectsLevelGroupB;uint8_t;Patch;JD-08.hpp;524;12;FX B LEVEL;No;Sí;H · cotejar en hardware
+1998;0x07CE;1;effectsGroupB.padding1;uint8_t;Conservar;JD-08.hpp;526;;;;;
+1999;0x07CF;1;effectsGroupB.padding2;uint8_t;Conservar;JD-08.hpp;527;;;;;
+2000;0x07D0;1;common.patchLevel;uint8_t;Patch;JD-08.hpp;533;110;LEVEL;No;Sí;H · cotejar en hardware
+2001;0x07D1;1;common.keyRangeLowA;uint8_t;Patch;JD-08.hpp;534;;;;;
+2002;0x07D2;1;common.keyRangeHighA;uint8_t;Patch;JD-08.hpp;535;;;;;
+2003;0x07D3;1;common.keyRangeLowB;uint8_t;Patch;JD-08.hpp;536;;;;;
+2004;0x07D4;1;common.keyRangeHighB;uint8_t;Patch;JD-08.hpp;537;;;;;
+2005;0x07D5;1;common.keyRangeLowC;uint8_t;Patch;JD-08.hpp;538;;;;;
+2006;0x07D6;1;common.keyRangeHighC;uint8_t;Patch;JD-08.hpp;539;;;;;
+2007;0x07D7;1;common.keyRangeLowD;uint8_t;Patch;JD-08.hpp;540;;;;;
+2008;0x07D8;1;common.keyRangeHighD;uint8_t;Patch;JD-08.hpp;541;;;;;
+2009;0x07D9;1;common.benderRangeDown;uint8_t;Patch;JD-08.hpp;542;49;BENDER RANGE DOWN;No;Sí;H · cotejar en hardware
+2010;0x07DA;1;common.benderRangeUp;uint8_t;Patch;JD-08.hpp;543;41;BENDER RANGE UP;No;Sí;H · cotejar en hardware
+2011;0x07DB;1;common.aTouchBend;uint8_t;Patch;JD-08.hpp;544;;;;;
+2012;0x07DC;1;common.soloSW;uint8_t;Patch;JD-08.hpp;545;115;SOLO;Sí;Sí;H · cotejar en hardware
+2013;0x07DD;1;common.soloLegato;uint8_t;Patch;JD-08.hpp;546;116;LEGATO;No;Sí;H · cotejar en hardware
+2014;0x07DE;1;common.portamentoSW;uint8_t;Patch;JD-08.hpp;547;117;PORTAMENTO;Sí;Sí;H · cotejar en hardware
+2015;0x07DF;1;common.portamentoMode;uint8_t;Patch;JD-08.hpp;548;118;PORTAMENTO MODE;No;Sí;H · cotejar en hardware
+2016;0x07E0;1;common.portamentoTime;uint8_t;Patch;JD-08.hpp;549;5;PORTAMENTO TIME;No;Sí;H · cotejar en hardware
+2017;0x07E1;1;eq.midQ;uint8_t;Patch;JD-08.hpp;556;;;;;
+2018;0x07E2;2;eq.lowFreq;uint16le;Patch;JD-08.hpp;558;;;;;
+2020;0x07E4;2;eq.midFreq;uint16le;Patch;JD-08.hpp;559;;;;;
+2022;0x07E6;2;eq.highFreq;uint16le;Patch;JD-08.hpp;560;;;;;
+2024;0x07E8;2;eq.lowGain;uint16le;Patch;JD-08.hpp;561;;;;;
+2026;0x07EA;2;eq.midGain;uint16le;Patch;JD-08.hpp;562;;;;;
+2028;0x07EC;2;eq.highGain;uint16le;Patch;JD-08.hpp;563;;;;;
+2030;0x07EE;1;eq.eqEnabled;uint8_t;Patch;JD-08.hpp;565;;;;;
+2031;0x07EF;1;unison;uint8_t;Patch;JD-08.hpp;578;119;UNISON;No;Sí;H · cotejar en hardware
+2032;0x07F0;16;SVD.suffix;bytes;Conservar;SVZ.cpp;496;;;;;
