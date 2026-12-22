@@ -1,6 +1,6 @@
 # Validación SysEx · Plan de pruebas y trazas
 
-[Secuencias y recuperación](transacciones-sysex-d110-jv2080.md) · [Puertos, colas e identidad](puertos-colas-identidad-midi.md) · [Trazas sintéticas](trazas-sysex-d110-jv2080.md)
+[Entorno de pruebas MIDI](entorno-laboratorio-midi.md) · [Secuencias y recuperación](transacciones-sysex-d110-jv2080.md) · [Puertos, colas e identidad](puertos-colas-identidad-midi.md) · [Trazas sintéticas](trazas-sysex-d110-jv2080.md)
 
 Este plan define pruebas futuras para el D-110 y el JV-2080. No constituye una implementación, una captura real ni una certificación. Las expectativas dependen de los perfiles, capacidades y dudas ya documentados. No se modifican descriptores ni se habilitan operaciones mediante este documento.
 
