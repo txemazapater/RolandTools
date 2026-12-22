@@ -15,3 +15,5 @@ Las fichas incluyen parámetros de diferentes ámbitos, por lo que las cifras no
 La sintaxis JSON, las referencias internas y la continuidad de los principales bloques de direcciones se han revisado automáticamente. No se ha contrastado cada fila de los manuales escaneados con su ficha ni se ha probado comunicación MIDI. Quedan pendientes las tablas específicas de algoritmos EFX del JV-2080, la interpretación de campos con escalas o etiquetas incompletas, el comportamiento de operaciones especiales del D-110 y la verificación de los campos, escalas y dependencias del JD-08 con backups y hardware. Los parámetros ajenos al mapa MIDI pueden requerir una extracción adicional de los manuales escaneados.
 
 La revisión 0.1 de cutoff se conserva como ejemplo independiente. No hay intérprete de descriptores ni aplicación MIDI en esta entrega.
+
+[Revisión de parámetros pendientes](revision-parametros.md). Las cifras de esta tabla corresponden a la primera versión 0.2 y no reflejan necesariamente revisiones posteriores.
