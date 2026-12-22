@@ -1,6 +1,6 @@
 # Transacciones SysEx, respuestas y recuperación · D-110 y JV-2080
 
-[Puertos e identidad MIDI](puertos-colas-identidad-midi.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Cutoff en los tres Roland](cutoff.md) · [D-110](../../models/roland/d-110/README.md) · [JV-2080](../../models/roland/jv-2080/README.md)
+[Plan de pruebas y trazas](pruebas-trazas-sysex.md) · [Puertos e identidad MIDI](puertos-colas-identidad-midi.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Cutoff en los tres Roland](cutoff.md) · [D-110](../../models/roland/d-110/README.md) · [JV-2080](../../models/roland/jv-2080/README.md)
 
 Propuesta de diseño para los perfiles MIDI existentes. Distingue la transferencia de mensajes, una transacción de aplicación, el valor atribuido y la persistencia. Los ejemplos son datos de diseño, no envíos realizados. Se mantienen pendientes la validación física, el backend y las decisiones indicadas al final.
 

@@ -14,6 +14,7 @@ This repository currently contains documentation and research for three Roland i
 - [Container, views, sessions and MIDI transport (Spanish)](docs/descriptors/contenedor-vistas-sesiones-transporte.md)
 - [Shared MIDI ports, queues and device identity (Spanish)](docs/descriptors/puertos-colas-identidad-midi.md)
 - [SysEx transactions and recovery for D-110 and JV-2080 (Spanish)](docs/descriptors/transacciones-sysex-d110-jv2080.md)
+- [SysEx test plan and synthetic traces (Spanish)](docs/descriptors/pruebas-trazas-sysex.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |
