@@ -19,6 +19,7 @@ This repository currently contains documentation and research for three Roland i
 - [MIDI trace and simulator scenario formats (Spanish)](docs/descriptors/formato-trazas-escenarios-midi.md)
 - [Lazarus bindable controls and designed surfaces (Spanish)](docs/descriptors/componentes-vinculables-lazarus.md)
 - [Runtime resolution of visual bindings (Spanish)](docs/descriptors/resolucion-vinculos-ejecucion.md)
+- [View subscriptions and session state synchronization (Spanish)](docs/descriptors/suscripciones-sincronizacion-sesiones.md)
 - [Cross-model examples and acceptance cases (Spanish)](docs/descriptors/comparison.md)
 
 | Model | Device profile | MIDI reference with original appendices |
