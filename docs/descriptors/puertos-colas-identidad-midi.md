@@ -1,6 +1,6 @@
 # Puertos MIDI, colas e identificación · Propuesta de diseño
 
-[Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Parámetros y bindings](parameters.md) · [D-110](../../models/roland/d-110/README.md) · [JV-2080](../../models/roland/jv-2080/README.md) · [JD-08](../../models/roland/jd-08/README.md)
+[Transacciones SysEx D-110 y JV-2080](transacciones-sysex-d110-jv2080.md) · [Contenedor y sesiones](contenedor-vistas-sesiones-transporte.md) · [Parámetros y bindings](parameters.md) · [D-110](../../models/roland/d-110/README.md) · [JV-2080](../../models/roland/jv-2080/README.md) · [JD-08](../../models/roland/jd-08/README.md)
 
 Esta propuesta desarrolla el transporte para los tres modelos. Los límites de sus perfiles proceden de las fichas y manuales del proyecto. Las reglas de gestión de sesiones, colas y diagnóstico son decisiones de diseño pendientes de implementación y verificación. Ningún ejemplo demuestra que el equipo esté conectado o que una ruta física exista.
 
